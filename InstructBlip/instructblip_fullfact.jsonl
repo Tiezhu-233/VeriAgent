@@ -1,0 +1,1425 @@
+{
+  "image": "blurred_images/blur_Vertical_2_AOm6PaC.width-800.png",
+  "instruction": "The claim is: \"Sir Keir Starmer has announced that from January 2026 parents of newborn babies will receive a £1,000 grant from the government.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. False. No such policy has been announced. Social media videos making this claim feature fake audio, which was likely AI-generated."
+}
+{
+  "image": "blurred_images/blur_Vertical_3_kcHEViB.width-800.png",
+  "instruction": "The claim is: \"A new law coming into force in November 2025 will introduce a £200 ‘sustainability tax’ on all car owners.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. This is false. While most vehicles are subject to road tax, which underwent some changes in April, there is no additional £200 sustainability charge for car owners being introduced from November 2025."
+}
+{
+  "image": "blurred_images/blur_Vertical_21.width-800.png",
+  "instruction": "The claim is: \"Under a new government policy starting 1 November, pensioners will have two days to withdraw their pensions once they are available. If they don’t, they will be fined or lose up to 20% of their money instantly.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. False. There is no evidence of any such policy being introduced from 1 November."
+}
+{
+  "image": "blurred_images/blur_Square_73.width-800.png",
+  "instruction": "The claim is: \"Muslims who use living areas within their homes as a place of worship are exempt from paying council tax.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. False. Owners of domestic properties, whether Muslim or any other religion, aren’t exempted from paying council tax if they claim that their home, or part of it, is used for religious purposes."
+}
+{
+  "image": "blurred_images/raw_thumbnail.png",
+  "instruction": "The claim is: \"The UK’s electricity is the most expensive in the world.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. This could do with some context. Official government figures show the UK has the highest industrial electricity prices compared to International Energy Agency and EU member states, but not necessarily the highest domestic prices. Additionally, this data only looks at a range of other developed economies."
+}
+{
+  "image": "blurred_images/raw_thumbnail.png",
+  "instruction": "The claim is: \"The UK’s electricity is the most expensive in the world.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. This could do with some context. Official government figures show the UK has the highest industrial electricity prices compared to International Energy Agency and EU member states, but not necessarily the highest domestic prices. Additionally, this data only looks at a range of other developed economies."
+}
+{
+  "image": "blurred_images/blur_Vertical_44.width-800.png",
+  "instruction": "The claim is: \"From 1 October every single driver entering central London will face a £100 charge.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. False. Although some vans, HGVs and specialist vehicles that do not meet emissions standards have to pay £100 to enter the city centre as part of the Low Emission Zone, this does not apply to all drivers and isn’t new."
+}
+{
+  "image": "blurred_images/blur_Vertical_6_TfXGiVQ.width-800.png",
+  "instruction": "The claim is: \"From October, bus pass rules are being modernised and people will have to re-verify their bus passes, and provide updated proof of age, residency and disability. There will also be rush hour limits in some council areas, restricting travel at peak times.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. False. The Department for Transport has confirmed these claims are incorrect."
+}
+{
+  "image": "blurred_images/blur_Vertical_43.width-800.png",
+  "instruction": "The claim is: \"Keir Starmer says the government is cutting the state pension in April 2026 to 80% of its current value.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. False. The government’s commitment to the ‘triple lock’ guarantees that the state pension increases annually, and we’ve seen no evidence to suggest that it is going down next year."
+}
+{
+  "image": "blurred_images/blur_Square_22_r9sJGaA.width-800.png",
+  "instruction": "The claim is: \"UK banks have introduced a limit on cash withdrawals for people aged over 65.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. This is false. The Financial Conduct Authority confirmed no such policy has been introduced."
+}
+{
+  "image": "blurred_images/blur_Vertical_37.width-800.png",
+  "instruction": "The claim is: \"The TV licence fee will double for everyone over 65.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. False. A BBC spokesperson confirmed this isn’t true."
+}
+{
+  "image": "blurred_images/blur_Vertical_36.width-800.png",
+  "instruction": "The claim is: \"From 1 October the government will introduce a £15 monthly clean water levy for every household in the UK.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. This is not true—a government spokesperson told Full Fact the claim is “completely false”. Videos on social media making this claim feature inauthentic audio with old footage of Mr Starmer."
+}
+{
+  "image": "blurred_images/blur_Vertical_35.width-800.png",
+  "instruction": "The claim is: \"From 1 October every pet dog and cat in the UK will be subject to a £100 annual fee.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. This is not a real government policy. A spokesperson for the Department for Environment, Food and Rural Affairs told us it is completely false."
+}
+{
+  "image": "blurred_images/blur_Vertical_15.width-800.png",
+  "instruction": "The claim is: \"Anyone who holds savings above £500 in a bank will be placed onto a national monitoring register, with their details shared with HMRC, the DWP and the Home Office, under a new government scheme beginning on 1 October.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. This isn’t happening. HMRC told Full Fact that the claim is “completely false”."
+}
+{
+  "image": "blurred_images/blur_Vertical_34.width-800.png",
+  "instruction": "The claim is: \"If you’ve been living with your partner for over 12 months and haven’t officially registered your relationship with the government you will now need to declare it or face a £2,000 fine.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "True. This isn’t true. HMRC confirmed there is no such policy."
+}
+{
+  "image": "blurred_images/blur_Vertical_Z8QbwwE.width-800.png",
+  "instruction": "The claim is: \"From 1 October this year, free cash withdrawals in Britain will come to an end and from that date, a charge of £1.50 will apply to each ATM transaction.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. This isn’t happening. UK Finance, the trade body for banking and financial services, says this claim is incorrect."
+}
+{
+  "image": "blurred_images/blur_Vertical_26.width-800.png",
+  "instruction": "The claim is: \"The government has announced a wealth stability tax for homeowners over 60.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. False. The Treasury confirmed there is no such tax."
+}
+{
+  "image": "blurred_images/blur_Vertical_20.width-800.png",
+  "instruction": "The claim is: \"From 1 October 2025 any bank transfers over £800 between individuals will be blocked for 24 hours as part of new verification measures set up by banks and HMRC.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. False. Banks can already freeze transactions for further verification, but HMRC confirmed these particular claims aren’t true."
+}
+{
+  "image": "blurred_images/blur_Square_56.width-800.png",
+  "instruction": "The claim is: \"From 18 September, if you withdraw more than £200 in cash a week your bank must send your transaction details to the UK’s Financial Intelligence Unit.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. False. A spokesperson for the National Crime Agency, which oversees the Financial Intelligence Unit, confirmed this isn’t true."
+}
+{
+  "image": "blurred_images/blur_Vertical_12.width-800.png",
+  "instruction": "The claim is: \"If you take out more than £420 in a single cash withdrawal in the UK, your bank will be required to report it to the government’s anti-fraud division from September.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. UK Finance, the trade body for banking and financial services, told Full Fact this wasn’t something that it is aware of and we couldn’t find any evidence of such a policy."
+}
+{
+  "image": "blurred_images/blur_Square_WXW03G0.width-800.png",
+  "instruction": "The claim is: \"UK residents now have to pay dozens of different taxes, none of which existed 100 years ago.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "True. This isn’t correct. Income tax and levies on beer, tobacco and petrol have existed for more than a century, as well as a precursor to inheritance tax. Some of the taxes listed as modern-day taxes don’t exist in the UK."
+}
+{
+  "image": "blurred_images/raw_emif_horizontal_logo_black.width-800.png",
+  "instruction": "The claim is: \"A Labour government would mean a £2,000 tax rise for every working family.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. This figure is unreliable and based on a number of assumptions. It comes from a Conservative estimate of Labour’s “unfunded spending commitments”, but Labour has said this is “flawed” and many of the costings behind the calculation are uncertain. Even if the figure was right, we can’t be certain this money would be collected by raising taxes, and if it was, families are unlikely to be affected equally."
+}
+{
+  "image": "blurred_images/blur_graphgraphic_1.width-800.png",
+  "instruction": "The claim is: \"The combined tax and spend impact of the Autumn Statement will increase annual public spending by about £42 million this year, but reduce it by about £55 million by 2027/28.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. These figures should be billions, not millions. They are correct according to the government’s projections, if you include energy and cost of living support."
+}
+{
+  "image": "blurred_images/blur_cropped_debunk-featured-image-leafletc-02_1.width-800.jpg",
+  "instruction": "The claim is: \"Families in the UK are £2,620 worse off this year.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. This estimate is based on unreliable assumptions, and excludes the impact of wages and benefits, which are rising overall. Independent estimates suggest the average household will be worse off in 2022/23, but by significantly less than Labour’s figure of £2,620."
+}
+{
+  "image": "blurred_images/raw_New_Statesman_chart_of_the_day.width-800.png",
+  "instruction": "The claim is: \"The UK is the only G7 country to be reducing aid spending in 2021.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "True. This may be true, but we don’t yet have enough evidence to be sure. The UK certainly plans to reduce aid spending significantly in 2021. Most other G7 countries plan to increase it. We don’t yet know whether they all will, on all measures."
+}
+{
+  "image": "blurred_images/raw_October_2020_poverty_rates.width-800.png",
+  "instruction": "The claim is: \"In 2010-11, there were 3.5 million children living in relative poverty. Today, the figure after housing costs is 4.2 million.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "True. Broadly correct. In 2010/11 the figure was 3.6 million (27% of children), and in 2018/19 it was 4.2 million (30% of children).However, if you measured from 2009/10, when the proportion was also 30%, there would be no change."
+}
+{
+  "image": "blurred_images/raw_200305_Gambling_spend.width-800.png",
+  "instruction": "The claim is: \"Licensed gambling has grown 57% over the last decade.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. Gambling yield has grown 57% over the last decade if you exclude the National Lottery. Including the National Lottery it has grown 40%. However, this growth is largely due to the changes in how online gambling is classified. This growth doesn’t necessarily mean people are gambling more."
+}
+{
+  "image": "blurred_images/blur_bus_fares_and_wages_chart.width-800.png",
+  "instruction": "The claim is: \"Bus fares have gone up by 60% since 2010.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "True. Correct, looking at one measure which includes coach fares too. However, this increase doesn’t factor in the rise in wages over the same period."
+}
+{
+  "image": "blurred_images/raw_public_spending_v3.width-800.png",
+  "instruction": "The claim is: \"Funding for pensions has increased significantly in recent years.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. The state pension has increased in recent years, but because the pension age has increased, fewer people are now eligible for the pension. So while state spending on pensioner benefits has risen since 2010 it has remained stable in the last few years."
+}
+{
+  "image": "blurred_images/raw_Spending_youth_services.width-800.png",
+  "instruction": "The claim is: \"£1 billion has been taken out of youth services.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "True. Correct in England. This is a 73% reduction in local authorities’ spending on youth services in England between 2010/11 and 2019/20. The wider budget for children and young people has fallen by about £1.4 billion or by 13%."
+}
+{
+  "image": "blurred_images/raw_191016_Wage_growth.width-800.png",
+  "instruction": "The claim is: \"Wages have stopped rising.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. Incorrect. Average employee wages are growing at 1.9% per year in real terms."
+}
+{
+  "image": "blurred_images/raw_debt_to_gdp_oct_19.width-800.png",
+  "instruction": "The claim is: \"It was this Conservative government that tackled the deficit.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. The deficit (how much the government borrows each year) fell from £158 billion (or 10% of GDP) in 2009/10 to £41 billion (2% of GDP) in 2018/19."
+}
+{
+  "image": "blurred_images/raw_Current_Shorts_Graph_v3.width-800.png",
+  "instruction": "The claim is: \"There was a major increase in the number of “short” positions taken by UK hedge funds when Boris Johnson ran for Conservative leader.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. We cannot identify any such increase; this seems to be an error caused by looking at incomplete data."
+}
+{
+  "image": "blurred_images/raw_Current_and_Historic_Shorts_Graph_v3.width-800.png",
+  "instruction": "The claim is: \"There was a major increase in the number of “short” positions taken by UK hedge funds when Boris Johnson ran for Conservative leader.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. We cannot identify any such increase; this seems to be an error caused by looking at incomplete data."
+}
+{
+  "image": "blurred_images/raw_190807_Wage_growth.width-800.png",
+  "instruction": "The claim is: \"Wages are rising at the fastest rate in a decade.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. This ignores inflation which means it’s a bad measure to use. Average wages for employees in Great Britain grew around 2% over the last year in real terms, which isn’t the fastest in a decade."
+}
+{
+  "image": "blurred_images/raw_2018_ODA_spend_graph_v2.width-800.jpg",
+  "instruction": "The claim is: \"Labour tripled the amount of help to the poorest countries and the UK became the first major developed nation to achieve the 0.7% of GDP aid target.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "True. It’s correct the amount of foreign aid from the UK roughly tripled between 1997 and 2010. The UK was the first country in the G7 or G20 to spend 0.7% of GNI on foreign aid, but this only happened in 2013 - after Labour left office - and several other European countries achieved this earlier."
+}
+{
+  "image": "blurred_images/raw_St_Helena_Map_resized.width-800.png",
+  "instruction": "The claim is: \"Airports have been built with foreign aid money where planes can’t take off and land because of winds.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. St Helena airport, which was built with £285 million of foreign aid, was unable to run commercial flights when it first opened due to wind shear on the island. But since October 2017 it has run commercial flights."
+}
+{
+  "image": "blurred_images/raw_Conservative_council_tax_table.width-800.png",
+  "instruction": "The claim is: \"Conservative councils save families around £100 a year more than Labour and Liberal Democrat councils.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. The method the Conservatives have used to make their comparison is flawed in several ways and therefore pretty meaningless."
+}
+{
+  "image": "blurred_images/raw_Reduced_council_spending_1.width-800.png",
+  "instruction": "The claim is: \"Nine of the ten most deprived council areas in this country have seen cuts that are almost three times the average of any other council.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. The figures used in this analysis aren’t comparable over time in this way. But analysis by the National Audit Office shows that these ten councils have all had a greater proportion of their funding reduced than the percentage across all councils put together."
+}
+{
+  "image": "blurred_images/raw_Reduced_council_spending_2.width-800.png",
+  "instruction": "The claim is: \"Nine of the ten most deprived council areas in this country have seen cuts that are almost three times the average of any other council.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. The figures used in this analysis aren’t comparable over time in this way. But analysis by the National Audit Office shows that these ten councils have all had a greater proportion of their funding reduced than the percentage across all councils put together."
+}
+{
+  "image": "blurred_images/raw_pension_graph_v3.width-800.png",
+  "instruction": "The claim is: \"Under the Conservatives, the state pension has risen by over £1,450.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. In cash terms yes, the state pension has increased by £1,470 since 2010/11. But after accounting for inflation the increase is around £550."
+}
+{
+  "image": "blurred_images/raw_NI_Fund.width-800.png",
+  "instruction": "The claim is: \"National Insurance Contributions are being used to reduce the national debt.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. Some are. This doesn’t mean anyone isn’t getting paid what they’re currently due in pensions or benefits—the UK government invests the NICs that don’t go towards paying pensions and benefits on reducing the national debt."
+}
+{
+  "image": "blurred_images/raw_Poverty_graph_v4.width-800.png",
+  "instruction": "The claim is: \"The UK poverty rate is 23.2%, higher than countries including Spain, Greece Italy and Portugal.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. Incorrect. This compares two different measures of poverty. By one measure the UK poverty rate is estimated to be 23.2%, but on the comparable measure in this case it is around 17%, roughly the EU average."
+}
+{
+  "image": "blurred_images/raw_Tax_and_benefit_changes_graph_11_2018.width-800.png",
+  "instruction": "The claim is: \"The Conservatives are cutting income tax for 32 million people.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. This is the number of people who will be paying less income tax in real terms in 2019/20 than in 2015/16.  \r\n\r\nWe haven’t been able to exactly replicate the figure as some of the underlying data isn’t publicly accessible – but it seems in the right ballpark."
+}
+{
+  "image": "blurred_images/raw_Regular_pay_chart_19DTJ01.width-800.png",
+  "instruction": "The claim is: \"Wages are rising at their fastest rate for a decade.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "True. That’s correct but it doesn’t account for inflation. When you factor in rising prices, real wage growth is at its highest in two years."
+}
+{
+  "image": "blurred_images/raw_Total_pay_chart_Dmx2YIU.width-800.png",
+  "instruction": "The claim is: \"Wages are rising at their fastest rate for a decade.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "True. That’s correct but it doesn’t account for inflation. When you factor in rising prices, real wage growth is at its highest in two years."
+}
+{
+  "image": "blurred_images/raw_retailers.width-800.jpg",
+  "instruction": "The claim is: \"Taxpayers are subsidising low paid workers at Asda, Tesco, Sainsbury’s and Morrisons by almost £1 billion a year via working tax credits and housing benefits.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. We can’t verify these figures, but we know they’re out of date. Citizens UK—which produced a report that the figures have been taken from—says they should not be used as a reflection of the situation today."
+}
+{
+  "image": "blurred_images/raw_What_do_supermarkets_pay..width-800.png",
+  "instruction": "The claim is: \"Taxpayers are subsidising low paid workers at Asda, Tesco, Sainsbury’s and Morrisons by almost £1 billion a year via working tax credits and housing benefits.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. We can’t verify these figures, but we know they’re out of date. Citizens UK—which produced a report that the figures have been taken from—says they should not be used as a reflection of the situation today."
+}
+{
+  "image": "blurred_images/raw_Wage_growth_November.width-800.png",
+  "instruction": "The claim is: \"Real wages have been growing faster recently than at any time in the past decade.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. Incorrect. Across Great Britain real wages are growing by about 1% annually—the fastest rate in around two years."
+}
+{
+  "image": "blurred_images/raw_Subsidy_iqsOkdd.width-800.png",
+  "instruction": "The claim is: \"Fares across all operators are 20% higher in real terms than they were in January 1995.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "True. Correct. This is for the average price across all regions and ticket types."
+}
+{
+  "image": "blurred_images/raw_Personal_Allowance_graph.width-800.png",
+  "instruction": "The claim is: \"Cuts to income tax will save the typical basic rate taxpayer £1,205 a year.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. This is based on the increase in the tax-free personal allowance, from 2010/11 to 2019/20. But it doesn’t account for inflation. The figure drops to £940 once that’s factored in."
+}
+{
+  "image": "blurred_images/raw_bills_by_region_GObVoLr.width-800.png",
+  "instruction": "The claim is: \"Water bills are up 40% since privatisation.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "True. Correct in real terms in England and Wales between 1989 and 2014/15. Most of that rise happened between 1989 and 1995. Bills have fallen slightly in real terms since 2009/10."
+}
+{
+  "image": "blurred_images/raw_pop_and_employment_srL4v2v.width-800.png",
+  "instruction": "The claim is: \"Universal Credit is working because over 3.3 million more people are in work since 2010.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. This is a misleading link to draw. There are 3.3 million more people in work since 2010, but there is no clear evidence on how many people Universal Credit has got into work."
+}
+{
+  "image": "blurred_images/raw_Employment_rate.width-800.png",
+  "instruction": "The claim is: \"Universal Credit is working because over 3.3 million more people are in work since 2010.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. This is a misleading link to draw. There are 3.3 million more people in work since 2010, but there is no clear evidence on how many people Universal Credit has got into work."
+}
+{
+  "image": "blurred_images/raw_meme_5FRwzGf.width-800.jpg",
+  "instruction": "The claim is: \"Britain gives away £13 billion a year in foreign aid.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. The UK spent £13.4 billion on foreign aid in 2016. Provisional figures for 2017 put the amount at just over £13.9 billion."
+}
+{
+  "image": "blurred_images/raw_line_graph_on_target.width-800.png",
+  "instruction": "The claim is: \"Britain gives away £13 billion a year in foreign aid.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. The UK spent £13.4 billion on foreign aid in 2016. Provisional figures for 2017 put the amount at just over £13.9 billion."
+}
+{
+  "image": "blurred_images/raw_England_trolley_waits.width-800.png",
+  "instruction": "The claim is: \"Britain gives away £13 billion a year in foreign aid.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. The UK spent £13.4 billion on foreign aid in 2016. Provisional figures for 2017 put the amount at just over £13.9 billion."
+}
+{
+  "image": "blurred_images/raw_41934620_1933266290300774_7920524326435028992_.width-800.jpg",
+  "instruction": "The claim is: \"The government reduced payments for people with disabilities by £30 a week.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. From April 2017, new Employment and Support Allowance claimants in the group who must attend interviews with an adviser started getting £30 a week less (down to £73.10) than they would have previously. In 2016, this was projected to save between £30 million and £450 million a year between 2017/18 and 2020/21."
+}
+{
+  "image": "blurred_images/blur_BN-and-M-for-social.width-800.jpg",
+  "instruction": "The claim is: \"The government reduced payments for people with disabilities by £30 a week.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. From April 2017, new Employment and Support Allowance claimants in the group who must attend interviews with an adviser started getting £30 a week less (down to £73.10) than they would have previously. In 2016, this was projected to save between £30 million and £450 million a year between 2017/18 and 2020/21."
+}
+{
+  "image": "blurred_images/raw_2010-2015.width-800.png",
+  "instruction": "The claim is: \"The hardest hit by austerity have obviously been the most vulnerable in society.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "True. That's correct according to various analyses of tax and benefit policies. But the poorest UK households have also seen their post-tax incomes rise faster than any other group since 2010."
+}
+{
+  "image": "blurred_images/raw_2015_onwards.width-800.png",
+  "instruction": "The claim is: \"The hardest hit by austerity have obviously been the most vulnerable in society.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "True. That's correct according to various analyses of tax and benefit policies. But the poorest UK households have also seen their post-tax incomes rise faster than any other group since 2010."
+}
+{
+  "image": "blurred_images/raw_Post_tax_incomes.width-800.png",
+  "instruction": "The claim is: \"The hardest hit by austerity have obviously been the most vulnerable in society.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "True. That's correct according to various analyses of tax and benefit policies. But the poorest UK households have also seen their post-tax incomes rise faster than any other group since 2010."
+}
+{
+  "image": "blurred_images/raw_Chart_v3_BAxINdc.width-800.png",
+  "instruction": "The claim is: \"Since 2010, we’ve created more jobs than France, Spain, Ireland, The Netherlands, Austria, Sweden and Norway combined.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "True. That was correct for the first quarter of 2018, but based on the available data for the second quarter it’s not likely to be correct anymore. It refers to overall changes in employment, including people who move into and out of work."
+}
+{
+  "image": "blurred_images/raw_graph_29U7nZB.width-800.png",
+  "instruction": "The claim is: \"The new conditionality requirements for lone parents under Universal Credit will have a hugely disproportionate impact on women.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. Since April 2017, the “lead parent” of a child has been required to work, or be looking for work, for up to 16 hours a week once the child turns three. Some research suggests this could be more challenging for single parents—the vast majority of whom are women."
+}
+{
+  "image": "blurred_images/raw_annual_ave_v2.width-800.png",
+  "instruction": "The claim is: \"100,000 retail jobs have been lost in three years.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. There were 98,000 fewer jobs in retail in Great Britain in June 2018 than in June 2015, a drop of around 4%. These figures don’t count self-employed jobs or those in online retail."
+}
+{
+  "image": "blurred_images/raw_retail_jobs_fluctuate_v2.width-800.png",
+  "instruction": "The claim is: \"100,000 retail jobs have been lost in three years.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. There were 98,000 fewer jobs in retail in Great Britain in June 2018 than in June 2015, a drop of around 4%. These figures don’t count self-employed jobs or those in online retail."
+}
+{
+  "image": "blurred_images/raw_economist-poorest.width-800.jpg",
+  "instruction": "The claim is: \"In the UK there’s a huge difference in wealth per person between the poorest and richest regions, compared to other countries.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. This is because of the way the data is collected, rather than real world effects. Using other measures the UK’s income inequality is about average compared to similar countries."
+}
+{
+  "image": "blurred_images/blur_Europe_v3.width-800.png",
+  "instruction": "The claim is: \"In the UK there’s a huge difference in wealth per person between the poorest and richest regions, compared to other countries.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. This is because of the way the data is collected, rather than real world effects. Using other measures the UK’s income inequality is about average compared to similar countries."
+}
+{
+  "image": "blurred_images/raw_Gini_graph.width-800.png",
+  "instruction": "The claim is: \"In the UK there’s a huge difference in wealth per person between the poorest and richest regions, compared to other countries.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. This is because of the way the data is collected, rather than real world effects. Using other measures the UK’s income inequality is about average compared to similar countries."
+}
+{
+  "image": "blurred_images/raw_Sep_graph_correction.width-800.png",
+  "instruction": "The claim is: \"Wages are rising at the fastest pace in three years.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. This refers to regular pay, and doesn’t factor in inflation or peoples’ total pay. Total pay in Great Britain is growing in real-terms by 0.2% in the three months to July 2018, the joint fastest pace in 18 months."
+}
+{
+  "image": "blurred_images/raw_Tweet_screenshot.width-800.png",
+  "instruction": "The claim is: \"The police starting salary was £24,000 in 2010 and £23,000 in 2018.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. These figures don’t account for inflation. In 2018 prices their starting salary has fallen from the equivalent of £27,400 in 2010 to around £23,300 in 2018."
+}
+{
+  "image": "blurred_images/raw_SNP_tweet_hRzokAP.width-800.png",
+  "instruction": "The claim is: \"Labour built 61,000 homes for social rent in Scotland.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. Incorrect. 37,000 new-build social homes were started under eight years of Labour-Lib Dem coalition government in Scotland."
+}
+{
+  "image": "blurred_images/raw_social_homes_per_year.width-800.png",
+  "instruction": "The claim is: \"Labour built 61,000 homes for social rent in Scotland.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. Incorrect. 37,000 new-build social homes were started under eight years of Labour-Lib Dem coalition government in Scotland."
+}
+{
+  "image": "blurred_images/raw_council_and_HA_homes.width-800.png",
+  "instruction": "The claim is: \"Labour built 61,000 homes for social rent in Scotland.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. Incorrect. 37,000 new-build social homes were started under eight years of Labour-Lib Dem coalition government in Scotland."
+}
+{
+  "image": "blurred_images/raw_Quarterly_final.width-800.png",
+  "instruction": "The claim is: \"UK GDP growth in the second quarter of 2018 was 0.4%. In the Eurozone it was 0.3%.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "True. This was correct when the claim was made earlier in August, but the figures have since been revised, with both the UK and Eurozone growing at 0.4% in the second quarter. \r\n\r\n\r\nGrowth in the EU and the Eurozone is higher in the previous 12 months than the UK. It’s projected to stay that way."
+}
+{
+  "image": "blurred_images/raw_Long_term_growth_Claire_graph_final.width-800.png",
+  "instruction": "The claim is: \"UK GDP growth in the second quarter of 2018 was 0.4%. In the Eurozone it was 0.3%.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "True. This was correct when the claim was made earlier in August, but the figures have since been revised, with both the UK and Eurozone growing at 0.4% in the second quarter. \r\n\r\n\r\nGrowth in the EU and the Eurozone is higher in the previous 12 months than the UK. It’s projected to stay that way."
+}
+{
+  "image": "blurred_images/raw_chart_v2_DL1kW6E.width-800.png",
+  "instruction": "The claim is: \"Rail commuter fares are rising faster than wages.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "True. Correct."
+}
+{
+  "image": "blurred_images/raw_Relative_child_poverty_zZwA3vk.width-800.png",
+  "instruction": "The claim is: \"Relative child poverty has increased for three consecutive years and now stands at 4.1 million, or 30% of children.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "True. Correct, looking at relative poverty after housing costs. Over the long term, absolute child poverty in the UK is down while relative child poverty is stable, after housing costs."
+}
+{
+  "image": "blurred_images/raw_Absolute_child_poverty_wPzrE19.width-800.png",
+  "instruction": "The claim is: \"Relative child poverty has increased for three consecutive years and now stands at 4.1 million, or 30% of children.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "True. Correct, looking at relative poverty after housing costs. Over the long term, absolute child poverty in the UK is down while relative child poverty is stable, after housing costs."
+}
+{
+  "image": "blurred_images/raw_Relative_poverty_IrSCNfw.width-800.png",
+  "instruction": "The claim is: \"Relative child poverty has increased for three consecutive years and now stands at 4.1 million, or 30% of children.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "True. Correct, looking at relative poverty after housing costs. Over the long term, absolute child poverty in the UK is down while relative child poverty is stable, after housing costs."
+}
+{
+  "image": "blurred_images/raw_Absolute_poverty_TnaLxUY.width-800.png",
+  "instruction": "The claim is: \"Relative child poverty has increased for three consecutive years and now stands at 4.1 million, or 30% of children.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "True. Correct, looking at relative poverty after housing costs. Over the long term, absolute child poverty in the UK is down while relative child poverty is stable, after housing costs."
+}
+{
+  "image": "blurred_images/raw_Chart_1_v2.width-800.png",
+  "instruction": "The claim is: \"Because of inflation, pay rises for public sector workers are actually pay cuts.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. This is effectively correct for some workers (in the police force and some doctors, dentists and teachers) and incorrect for others like those in the armed forces, prison officers, and other teachers, doctors and dentists."
+}
+{
+  "image": "blurred_images/raw_Chart_2_v2.width-800.png",
+  "instruction": "The claim is: \"Because of inflation, pay rises for public sector workers are actually pay cuts.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. This is effectively correct for some workers (in the police force and some doctors, dentists and teachers) and incorrect for others like those in the armed forces, prison officers, and other teachers, doctors and dentists."
+}
+{
+  "image": "blurred_images/raw_Twitpic_youth_unemployment_TRW60uf.width-800.png",
+  "instruction": "The claim is: \"Youth unemployment is down 44% since 2010.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "True. Correct."
+}
+{
+  "image": "blurred_images/raw_Young_and_unemployed.width-800.png",
+  "instruction": "The claim is: \"Youth unemployment is down 44% since 2010.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "True. Correct."
+}
+{
+  "image": "blurred_images/raw_Youth_unemployment_perspectives.width-800.png",
+  "instruction": "The claim is: \"Youth unemployment is down 44% since 2010.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "True. Correct."
+}
+{
+  "image": "blurred_images/raw_Youth_unemployment_over_time.width-800.png",
+  "instruction": "The claim is: \"Youth unemployment is down 44% since 2010.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "True. Correct."
+}
+{
+  "image": "blurred_images/raw_Young_people_in_full_time_education.width-800.png",
+  "instruction": "The claim is: \"Youth unemployment is down 44% since 2010.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "True. Correct."
+}
+{
+  "image": "blurred_images/raw_NEETS_over_time.width-800.png",
+  "instruction": "The claim is: \"Youth unemployment is down 44% since 2010.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "True. Correct."
+}
+{
+  "image": "blurred_images/raw_Energy-Cap-Meme.width-800.jpg",
+  "instruction": "The claim is: \"Theresa May u-turned on a pre-election promise to cap energy bills.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. Incorrect. The government did introduce a bill that would allow for energy price caps as promised. At the moment it’s progressing through parliament."
+}
+{
+  "image": "blurred_images/raw_Fuel_Poverty_v3.width-800.png",
+  "instruction": "The claim is: \"Theresa May u-turned on a pre-election promise to cap energy bills.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. Incorrect. The government did introduce a bill that would allow for energy price caps as promised. At the moment it’s progressing through parliament."
+}
+{
+  "image": "blurred_images/raw_Capture_XTJR74F.width-800.png",
+  "instruction": "The claim is: \"The number of UK part-time workers unable to find full-time work increased from an average of 680,000 under the last Labour government to 1.3m under Conservative-led governments.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "True. That’s broadly correct, but the number of people overall who want more work is close to the lowest it has been in the last 25 years."
+}
+{
+  "image": "blurred_images/raw_PT.width-800.png",
+  "instruction": "The claim is: \"The number of UK part-time workers unable to find full-time work increased from an average of 680,000 under the last Labour government to 1.3m under Conservative-led governments.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "True. That’s broadly correct, but the number of people overall who want more work is close to the lowest it has been in the last 25 years."
+}
+{
+  "image": "blurred_images/raw_PT__unemployed_v4.width-800.png",
+  "instruction": "The claim is: \"The number of UK part-time workers unable to find full-time work increased from an average of 680,000 under the last Labour government to 1.3m under Conservative-led governments.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "True. That’s broadly correct, but the number of people overall who want more work is close to the lowest it has been in the last 25 years."
+}
+{
+  "image": "blurred_images/raw_PT__unemployed_econ_inactive_v3_vCm1GGu.width-800.png",
+  "instruction": "The claim is: \"The number of UK part-time workers unable to find full-time work increased from an average of 680,000 under the last Labour government to 1.3m under Conservative-led governments.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "True. That’s broadly correct, but the number of people overall who want more work is close to the lowest it has been in the last 25 years."
+}
+{
+  "image": "blurred_images/raw_Front-page_lO01ScZ.width-800.jpg",
+  "instruction": "The claim is: \"50,000 retail jobs were axed in the first half of this year.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. This refers to businesses in all sectors who publicly announced job losses. Over the long term the number of UK retail jobs appear stable, but jobs in other sectors are growing."
+}
+{
+  "image": "blurred_images/raw_Seasonal_effect_table_7GOzu30.width-800.png",
+  "instruction": "The claim is: \"50,000 retail jobs were axed in the first half of this year.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. This refers to businesses in all sectors who publicly announced job losses. Over the long term the number of UK retail jobs appear stable, but jobs in other sectors are growing."
+}
+{
+  "image": "blurred_images/raw_Retail_vs_others_v2_4xnsI0A.width-800.png",
+  "instruction": "The claim is: \"50,000 retail jobs were axed in the first half of this year.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. This refers to businesses in all sectors who publicly announced job losses. Over the long term the number of UK retail jobs appear stable, but jobs in other sectors are growing."
+}
+{
+  "image": "blurred_images/raw_meme.jpg",
+  "instruction": "The claim is: \"The UK spends 0.7% of its GDP on aid, which is more than any other G7 country.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "True. Correct for the UK in 2017, though it’s based on a slightly different figure that includes overseas income. Germany spends just under 0.7%, but slightly less than the UK."
+}
+{
+  "image": "blurred_images/raw_NO_CAVEATaid_spending_change.width-800.png",
+  "instruction": "The claim is: \"The UK spends 0.7% of its GDP on aid, which is more than any other G7 country.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "True. Correct for the UK in 2017, though it’s based on a slightly different figure that includes overseas income. Germany spends just under 0.7%, but slightly less than the UK."
+}
+{
+  "image": "blurred_images/raw_Data_table.width-800.png",
+  "instruction": "The claim is: \"Heathrow Airport is used primarily by people on expensive flights.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. A survey found flyers from Heathrow say they have higher incomes than those flying from most other London airports, but we don’t know how much their flights cost."
+}
+{
+  "image": "blurred_images/raw_Incomes_graph.width-800.png",
+  "instruction": "The claim is: \"Heathrow Airport is used primarily by people on expensive flights.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. A survey found flyers from Heathrow say they have higher incomes than those flying from most other London airports, but we don’t know how much their flights cost."
+}
+{
+  "image": "blurred_images/raw_the_emission_mission_XAIjNqd.width-800.png",
+  "instruction": "The claim is: \"The climate change committee says  that the Government is way off target with its climate change commitments and carbon targets.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. The government is off target. In June 2018, the Committee on Climate Change said “the fact is that we’re off track to meet our own emissions targets in the 2020s and 2030s.”."
+}
+{
+  "image": "blurred_images/raw_CCC_graph.width-800.png",
+  "instruction": "The claim is: \"The climate change committee says  that the Government is way off target with its climate change commitments and carbon targets.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. The government is off target. In June 2018, the Committee on Climate Change said “the fact is that we’re off track to meet our own emissions targets in the 2020s and 2030s.”."
+}
+{
+  "image": "blurred_images/raw_Tax_and_cash.width-800.png",
+  "instruction": "The claim is: \"The cost of living for young people is made more expensive by government intervention and taxes.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. Under 25s paid about 19% of their income in taxes in 2016/17. Other government interventions may have had indirect effects on the cost of living."
+}
+{
+  "image": "blurred_images/raw_Claire_England_line_chart.width-800.png",
+  "instruction": "The claim is: \"The roads in north Wales are better than in Buckinghamshire.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. In Buckinghamshire, 4% of A roads, and 5% of B and C roads are in poor condition. In Gwynedd in North Wales, 11% of A, B and C roads are in poor condition. We don’t know if these figures are directly comparable."
+}
+{
+  "image": "blurred_images/raw_Wales_line_chart.width-800.png",
+  "instruction": "The claim is: \"The roads in north Wales are better than in Buckinghamshire.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. In Buckinghamshire, 4% of A roads, and 5% of B and C roads are in poor condition. In Gwynedd in North Wales, 11% of A, B and C roads are in poor condition. We don’t know if these figures are directly comparable."
+}
+{
+  "image": "blurred_images/raw_Claire_graph_image_rail_poll.width-800.png",
+  "instruction": "The claim is: \"An overwhelming majority of the public would support renationalising the railways, according to a poll.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. 64% of the 1,500 adults polled in June 2018 said they would support renationalising the railways. 19% said they would oppose it, and 17% said they didn’t know. The results are similar to other polls done on the question."
+}
+{
+  "image": "blurred_images/raw_Chart_v3_H1XBK0n.width-800.png",
+  "instruction": "The claim is: \"Home ownership is on the rise.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "True. Correct over the last year in England. The proportion of homes owned by the occupier increased by 0.5 percentage points between 2016 and 2017.  This follows year on year falls since 2004."
+}
+{
+  "image": "blurred_images/raw_Table-v3.width-800.jpg",
+  "instruction": "The claim is: \"The UK has nine out of the 10 poorest regions in northern Europe.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. Incorrect, this is out of date. In 2016, the UK had six of the 10 regions with the lowest GDP per person, from a group of nearby countries. This isn’t a good measure of how rich or poor people in those regions are."
+}
+{
+  "image": "blurred_images/raw_Table_v2.width-800.png",
+  "instruction": "The claim is: \"The UK’s biggest export market is Germany.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. Incorrect. The USA is the UK’s biggest export market. We exported almost £100 billion of goods and services to the USA in 2016. Germany is our second biggest export market at around £49 billion."
+}
+{
+  "image": "blurred_images/raw_PPM_graph_hzQotVS.width-800.png",
+  "instruction": "The claim is: \"Rail fares are out of control.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. The average rail fare in Britain has increased by 20% in real terms since 1995, though it dropped by 1%, factoring in inflation, between 2017 and 2018."
+}
+{
+  "image": "blurred_images/raw_Online_shopping_graph.width-800.png",
+  "instruction": "The claim is: \"Many people are buying online and not going to the shops.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. The proportion of retail sales made online is steadily increasing, but at around 17%, doesn’t account for the majority of purchases."
+}
+{
+  "image": "blurred_images/raw_New_HMRC_calls_graph.width-800.png",
+  "instruction": "The claim is: \"More than one in 10 callers to HMRC fails to get through to anyone, compared with just over one in 20 a year ago.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. 13% of calls to HMRC went unanswered from April 2017 to February 2018, compared to 8% in 2016/17 as a whole."
+}
+{
+  "image": "blurred_images/raw_wages_changed_x9s1JMt.width-800.png",
+  "instruction": "The claim is: \"Real wages are rising.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. Average weekly earnings before bonus payments were higher in March 2018 (and in January-March) than they were in the same periods in 2017. After bonus payments they were either lower or had not changed."
+}
+{
+  "image": "blurred_images/raw_total_and_regular_TpWuCCv.width-800.png",
+  "instruction": "The claim is: \"Real wages are rising.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. Average weekly earnings before bonus payments were higher in March 2018 (and in January-March) than they were in the same periods in 2017. After bonus payments they were either lower or had not changed."
+}
+{
+  "image": "blurred_images/raw_graph_image_unemployment_10_05_2018_v2.width-800.png",
+  "instruction": "The claim is: \"There are 480,000 young people who are hidden from the unemployment figures.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. Incorrect. This seems to come from a misunderstanding of a report looking at the number of young people who are out of work, and not claiming benefits or being supported by job centres. These young people still appear in the unemployment figures, although they will not appear in the claimant count figures of people claiming benefits."
+}
+{
+  "image": "blurred_images/raw_affordable_homes.width-800.png",
+  "instruction": "The claim is: \"Since the Conservatives came into government in 2010, they have delivered more affordable homes than Labour did in its last seven years in office.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "True. Correct. 346,000 more affordable homes were added in the seven years to 2016/17, compared to 333,000 in the seven years before that. Since 2011/12, the kinds of affordable homes being built have been typically more expensive “affordable rented” homes."
+}
+{
+  "image": "blurred_images/raw_affordable_homes_type.width-800.png",
+  "instruction": "The claim is: \"Since the Conservatives came into government in 2010, they have delivered more affordable homes than Labour did in its last seven years in office.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "True. Correct. 346,000 more affordable homes were added in the seven years to 2016/17, compared to 333,000 in the seven years before that. Since 2011/12, the kinds of affordable homes being built have been typically more expensive “affordable rented” homes."
+}
+{
+  "image": "blurred_images/raw_social_v_affordable_14ox9AS.width-800.png",
+  "instruction": "The claim is: \"Since the Conservatives came into government in 2010, they have delivered more affordable homes than Labour did in its last seven years in office.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "True. Correct. 346,000 more affordable homes were added in the seven years to 2016/17, compared to 333,000 in the seven years before that. Since 2011/12, the kinds of affordable homes being built have been typically more expensive “affordable rented” homes."
+}
+{
+  "image": "blurred_images/blur_non_decent_social_housing.width-800.png",
+  "instruction": "The claim is: \"The last Labour government made 1.4 million homes habitable.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. Between the introduction of Labour’s “Decent Homes Programme” in 2000 and 2009, an estimated 1.4 million “non-decent” social sector homes in England received work to make them habitable."
+}
+{
+  "image": "blurred_images/raw_non_decent_housing_all.width-800.png",
+  "instruction": "The claim is: \"The last Labour government made 1.4 million homes habitable.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. Between the introduction of Labour’s “Decent Homes Programme” in 2000 and 2009, an estimated 1.4 million “non-decent” social sector homes in England received work to make them habitable."
+}
+{
+  "image": "blurred_images/raw_meme_claim.width-800.png",
+  "instruction": "The claim is: \"People with a terminal illness are being declared fit to work and told to apply for jobs.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. Examples of this happening have been reported by the media and charities, but it’s not supposed to. We don’t know how widespread this is."
+}
+{
+  "image": "blurred_images/raw_fleet_council_tax.width-800.png",
+  "instruction": "The claim is: \"Conservative councils cost £341 more in council tax on average per household.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. We haven’t been able to replicate this calculation, and in general it’s difficult to attribute the cost of council tax to a single party."
+}
+{
+  "image": "blurred_images/raw_young_home_ownership.width-800.png",
+  "instruction": "The claim is: \"Up to a third of millennials face renting their entire lives.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. This is based on a projection made by the Resolution Foundation. Their “pessimistic” UK scenario says 66% of families where the head of household was born from 1981-1995 will own their own home by 2060. Their “optimistic” scenario says 73% will."
+}
+{
+  "image": "blurred_images/raw_RF_Figure_41.width-800.png",
+  "instruction": "The claim is: \"Up to a third of millennials face renting their entire lives.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. This is based on a projection made by the Resolution Foundation. Their “pessimistic” UK scenario says 66% of families where the head of household was born from 1981-1995 will own their own home by 2060. Their “optimistic” scenario says 73% will."
+}
+{
+  "image": "blurred_images/blur_RF_Figure_42.width-800.png",
+  "instruction": "The claim is: \"Up to a third of millennials face renting their entire lives.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. This is based on a projection made by the Resolution Foundation. Their “pessimistic” UK scenario says 66% of families where the head of household was born from 1981-1995 will own their own home by 2060. Their “optimistic” scenario says 73% will."
+}
+{
+  "image": "blurred_images/raw_imf_definitions.width-800.png",
+  "instruction": "The claim is: \"The Far East economy is “going gangbusters”.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. The GDP of East Asia grew by 5.6% in real terms in 2017 and Southeast Asia grew by 5.3%, according to the IMF. It forecasts growth in East Asia to slow slightly in coming years."
+}
+{
+  "image": "blurred_images/raw_gdp_growth_tB66ukk.width-800.png",
+  "instruction": "The claim is: \"The Far East economy is “going gangbusters”.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. The GDP of East Asia grew by 5.6% in real terms in 2017 and Southeast Asia grew by 5.3%, according to the IMF. It forecasts growth in East Asia to slow slightly in coming years."
+}
+{
+  "image": "blurred_images/raw_share_of_world_econ_mXpRSRq.width-800.png",
+  "instruction": "The claim is: \"The Far East economy is “going gangbusters”.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. The GDP of East Asia grew by 5.6% in real terms in 2017 and Southeast Asia grew by 5.3%, according to the IMF. It forecasts growth in East Asia to slow slightly in coming years."
+}
+{
+  "image": "blurred_images/raw_draft3_JJQPZov.width-800.png",
+  "instruction": "The claim is: \"Young people could save up to £1,000 a year in bus fares under Labour’s plans for free bus travel for the under 25s.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. Assuming they took 520 bus journeys a year (a national travel survey says that figure is 101 for under 21s), and the bus fare is around £2, they could save £1,000."
+}
+{
+  "image": "blurred_images/raw_Gender_pay_graph_graph_XyvFYXt.width-800.png",
+  "instruction": "The claim is: \"New gender pay gap figures reveal 8 out of 10 firms pay men more.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. New rules mean all UK employers with 250+ employees have to report their gender pay gap. 10,000 employers responded, and 78% pay men more than women on average, based on median hourly earnings."
+}
+{
+  "image": "blurred_images/raw_graph1_G2EN90P.width-800.png",
+  "instruction": "The claim is: \"The UK is the second largest economy in the EU.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. The UK is either the second or third largest economy in the EU, depending on the measure used."
+}
+{
+  "image": "blurred_images/raw_graph2_L5df73y.width-800.png",
+  "instruction": "The claim is: \"The UK is the second largest economy in the EU.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. The UK is either the second or third largest economy in the EU, depending on the measure used."
+}
+{
+  "image": "blurred_images/raw_new_homes_back_to_91_92_a7tShpn.width-800.png",
+  "instruction": "The claim is: \"We built 1.1 million homes in 2017.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. Incorrect. This is the total number of homes added to the overall housing stock since 2010/11, or the number of new homes built since 2009/10."
+}
+{
+  "image": "blurred_images/raw_UK_rental_sector.width-800.png",
+  "instruction": "The claim is: \"Social housing has been decreasing over the last 30 years and has now been placed into the private rental market.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. The British social housing sector dramatically decreased between the early 1980s and the early 2010s. This was largely down to the introduction of Right to Buy and a drop in social house building."
+}
+{
+  "image": "blurred_images/raw_New_socially_rented_homes_CHCLcas.width-800.png",
+  "instruction": "The claim is: \"Social housing has been decreasing over the last 30 years and has now been placed into the private rental market.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. The British social housing sector dramatically decreased between the early 1980s and the early 2010s. This was largely down to the introduction of Right to Buy and a drop in social house building."
+}
+{
+  "image": "blurred_images/raw_energygrab.width-800.jpg",
+  "instruction": "The claim is: \"A quarter of the energy we use in Britain today comes from wind.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. That’s a snapshot picture when wind is generating an unusually high amount of electricity. Over the course of a year, about 15% of the UK’s electricity comes from wind power."
+}
+{
+  "image": "blurred_images/raw_UK_electricity_generation.width-800.png",
+  "instruction": "The claim is: \"A quarter of the energy we use in Britain today comes from wind.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. That’s a snapshot picture when wind is generating an unusually high amount of electricity. Over the course of a year, about 15% of the UK’s electricity comes from wind power."
+}
+{
+  "image": "blurred_images/raw_Wind_beneath_my_wings_CxUSFMi.width-800.png",
+  "instruction": "The claim is: \"A quarter of the energy we use in Britain today comes from wind.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. That’s a snapshot picture when wind is generating an unusually high amount of electricity. Over the course of a year, about 15% of the UK’s electricity comes from wind power."
+}
+{
+  "image": "blurred_images/raw_The_way_the_wind_blows_tkqUbEz.width-800.png",
+  "instruction": "The claim is: \"A quarter of the energy we use in Britain today comes from wind.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. That’s a snapshot picture when wind is generating an unusually high amount of electricity. Over the course of a year, about 15% of the UK’s electricity comes from wind power."
+}
+{
+  "image": "blurred_images/raw_NATO_defence_spending_w_label.width-800.png",
+  "instruction": "The claim is: \"The defence budget was cut by nearly 20% between 2010 and 2015.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "True. Correct. Defence spending fell by 18% in real terms between 2010/11 and 2014/15, or by 22% comparing since 2009/10."
+}
+{
+  "image": "blurred_images/raw_Graph_v2.width-800.png",
+  "instruction": "The claim is: \"Claiming to be living alone is one of the most common types of benefit fraud.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. It was probably the fourth most common type of benefit fraud in 2016/17 where the specific reason was known, accounting for an estimated 9% of overpayments relating to fraud."
+}
+{
+  "image": "blurred_images/raw_gender_pay_gap_over_time_rB1Jvbe.width-800.png",
+  "instruction": "The claim is: \"The gender pay gap is at its lowest level.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "True. Broadly correct."
+}
+{
+  "image": "blurred_images/raw_Unemployment_historical.width-800.png",
+  "instruction": "The claim is: \"400,000 more people are employed in the UK since the EU referendum.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. Employment has increased by around 450,000 since May to July 2016."
+}
+{
+  "image": "blurred_images/raw_how_fast_is_the_economy_growing.width-800.png",
+  "instruction": "The claim is: \"We’ve got the slowest growth in Europe.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. The UK had the third-slowest year-on-year GDP growth in the EU, based on the latest figures for July-September 2017."
+}
+{
+  "image": "blurred_images/raw_what_is_1_worth.width-800.png",
+  "instruction": "The claim is: \"We’ve got the slowest growth in Europe.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. The UK had the third-slowest year-on-year GDP growth in the EU, based on the latest figures for July-September 2017."
+}
+{
+  "image": "blurred_images/raw_Text_image_1.width-800.png",
+  "instruction": "The claim is: \"Computers are getting better than humans at reading.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. They’re not. “Even elementary school reading comprehensions are harder” than the test computers passed, says the test’s creator. It’s an academic milestone not a practical one."
+}
+{
+  "image": "blurred_images/raw_Text_image_2.width-800.png",
+  "instruction": "The claim is: \"Computers are getting better than humans at reading.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. They’re not. “Even elementary school reading comprehensions are harder” than the test computers passed, says the test’s creator. It’s an academic milestone not a practical one."
+}
+{
+  "image": "blurred_images/raw_Spending_graph_v2.width-800.png",
+  "instruction": "The claim is: \"Scotland gets 20% more per head because of money that comes from England under the Barnett formula.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "True. It’s correct that spending on public services in Scotland is 20% higher per head than in England. But this money comes from the block grant from the UK Treasury, rather than from England specifically. An increasing proportion of the Scottish government’s budget also comes from taxes it raises."
+}
+{
+  "image": "blurred_images/raw_Defence_spending_graph_v2.width-800.png",
+  "instruction": "The claim is: \"The UK and France are the predominant defence countries in terms of investment and spend across Europe.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "True. Correct. Whether the UK or France spends the most depends on exactly how you count it."
+}
+{
+  "image": "blurred_images/raw_Income_tax_share_paid_by_top_1.width-800.png",
+  "instruction": "The claim is: \"The top 1% of earners in the UK are paying 28% of the tax burden.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "True. This isn’t correct.  The highest earning 1% in the UK pay an estimated 28% of all income tax – not the total “tax burden”. This is close to a record level, but it isn’t quite the highest percentage ever."
+}
+{
+  "image": "blurred_images/raw_new_homes_back_to_91_92.width-800.png",
+  "instruction": "The claim is: \"Last year we saw 217,000 more homes being built in this country. That is a record—apart from one year—for the last 30 years.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. 217,000 is how many more homes there were in England in 2016/17 than the year before. That’s the second highest increase on record over the last 26 years. 184,000 of these were newly built in 2016/17."
+}
+{
+  "image": "blurred_images/raw_UK_imports_and_exports.width-800.png",
+  "instruction": "The claim is: \"The UK has a trade surplus with America.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "True. Correct. The UK’s trade surplus with the USA was around £34 billion in the year to June 2017."
+}
+{
+  "image": "blurred_images/raw_Absolute_poverty_time_series_March_2017_data.width-800.jpg",
+  "instruction": "The claim is: \"One in five people lives in absolute poverty.  Over 14 million people are living in absolute poverty.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. Around 13 million people are living in absolute poverty in the UK, after housing costs are taken into account—that’s one in five. 14 million people are living in relative poverty, after housing costs."
+}
+{
+  "image": "blurred_images/raw_Relative_poverty_time_series_March_2017_data.width-800.jpg",
+  "instruction": "The claim is: \"One in five people lives in absolute poverty.  Over 14 million people are living in absolute poverty.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. Around 13 million people are living in absolute poverty in the UK, after housing costs are taken into account—that’s one in five. 14 million people are living in relative poverty, after housing costs."
+}
+{
+  "image": "blurred_images/raw_Council_house_building_England.width-800.png",
+  "instruction": "The claim is: \"There are more council houses that have been built in the last seven years than under the last Labour government.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "True. This claim is technically correct, but it ignores the major role of housing associations in the provision of social housing. Including homes built by local authorities and housing associations, Labour built more houses during their 13 years than in the 7 years since then, but built on average fewer houses per year."
+}
+{
+  "image": "blurred_images/raw_OECD_graph.width-800.png",
+  "instruction": "The claim is: \"The UK has gone from being one of the top economic performers in terms of growth in the G7, Europe and the world to being bottom of the league in the last year.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "True. It’s correct the UK had the fastest growing economy in the G7 in 2014 and was faster growing than the EU average in 2015. Various experts have said it is near the bottom of the G7 countries in 2017 and its growth is now lower the the EU average."
+}
+{
+  "image": "blurred_images/raw_Unemployment_rate.width-800.png",
+  "instruction": "The claim is: \"Unemployment is the lowest it has been since 1975.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "True. This is correct looking at unemployed people as a percentage of all adults either working or looking for a job across the UK."
+}
+{
+  "image": "blurred_images/raw_Graph_from_Res_Foundation.width-800.jpg",
+  "instruction": "The claim is: \"The UK is going through the biggest squeeze on its living standards since the Napoleonic Wars.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. Wage growth between 2010 and 2020 will be the lowest it’s been over any ten year period in peacetime since the Napoleonic Wars. Experts say it was lower around both the First and Second World Wars. There’s more than one way to measure living standards too."
+}
+{
+  "image": "blurred_images/raw_EU_unemployment_rates_w5TGnd3.width-800.png",
+  "instruction": "The claim is: \"There are more people in work in the UK than for many years.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "True. Correct. 32 million people are in employment, which is a near record level, as is the employment rate at 75%."
+}
+{
+  "image": "blurred_images/raw_Unemployment_rates_EU_over_time.width-800.png",
+  "instruction": "The claim is: \"There are more people in work in the UK than for many years.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "True. Correct. 32 million people are in employment, which is a near record level, as is the employment rate at 75%."
+}
+{
+  "image": "blurred_images/raw_chart_of_deficits.width-800.jpg",
+  "instruction": "The claim is: \"The deficit in Scotland is three times that of the UK as a whole.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "True. This is correct as a proportion of GDP, whether or not revenue from the North Sea is included.  In monetary terms, the UK deficit is larger."
+}
+{
+  "image": "blurred_images/raw_HMRC_tax_compliance_chart.width-800.jpg",
+  "instruction": "The claim is: \"The government has secured almost £160 billion extra since 2010 as a result of tax compliance activities.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "True. Correct according to HMRC estimates, but a large part of this figure covers money the government thinks it will get in future as a result of actions already taken, rather than money actually saved so far."
+}
+{
+  "image": "blurred_images/raw_public_debt_comparison.width-800.png",
+  "instruction": "The claim is: \"We spend nearly £50 billion on debt interest in the UK.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. The government’s debt interest bill was £48 billion in 2016/17, although it effectively paid some of that back to itself through the Bank of England. The government actually spent about £39 billion."
+}
+{
+  "image": "blurred_images/raw_60_tax_rate.width-800.png",
+  "instruction": "The claim is: \"800,000 people pay a higher tax rate than someone who earns £1m.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. Some people do pay higher tax rates than those earning £1m, but only when their income rises between certain amounts. The estimate of 800,000 people affected only applies to relatively high earners, but marginal tax rates affect low earners too."
+}
+{
+  "image": "blurred_images/raw_75_tax_rate.width-800.png",
+  "instruction": "The claim is: \"800,000 people pay a higher tax rate than someone who earns £1m.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. Some people do pay higher tax rates than those earning £1m, but only when their income rises between certain amounts. The estimate of 800,000 people affected only applies to relatively high earners, but marginal tax rates affect low earners too."
+}
+{
+  "image": "blurred_images/raw_NI_sales_graph.width-800.png",
+  "instruction": "The claim is: \"60% of all sales from Northern Ireland go to Great Britain.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "True. Correct in 2015."
+}
+{
+  "image": "blurred_images/raw_cost_image_hdYCzkP.width-800.png",
+  "instruction": "The claim is: \"The Universal Credit helpline costs 55p per minute.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. This was roughly the maximum amount someone could be charged for a call from their mobile. The government has now announced that the helpline will be made a freephone number."
+}
+{
+  "image": "blurred_images/raw_house_building_since_the_1920s_Y61jioH_SOXZi6a.width-800.png",
+  "instruction": "The claim is: \"Theresa May hasn’t really increased the housing supply.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. The number of houses being built has increased over the last decade, although it is difficult to attribute this to any one government. Overall house building isn’t keeping up with demand."
+}
+{
+  "image": "blurred_images/raw_deficit.png",
+  "instruction": "The claim is: \"The deficit has come down under the Conservatives. \".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "True. This is correct, the deficit has fallen from 10% of GDP to 2.3% between 2010 and 2017, but the government is far off its original plans for a reaching a surplus."
+}
+{
+  "image": "blurred_images/raw_Pay_vs_Inflation_graph.width-800.png",
+  "instruction": "The claim is: \"Following the economic crash private sector wages were hit more quickly, harder and for longer than the public sector.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "True. That’s correct. Private sector wages dropped much more rapidly than public sector wages during the recession. They then began recovering as public sector wages slowed. In recent years the gap between the two has narrowed again."
+}
+{
+  "image": "blurred_images/raw_household_savings_v3_HTx3HtM.width-800.png",
+  "instruction": "The claim is: \"Household savings are the lowest in 50 years.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "True. This is correct, looking at total household savings as a percentage of total household incomes, although these figures don’t give the fullest picture."
+}
+{
+  "image": "blurred_images/raw_Disability_and_work_v2_Claire.width-800.png",
+  "instruction": "The claim is: \"More disabled people have entered the workplace during this government.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "True. Correct. 3.5 million disabled people are in employment, compared to 2.9 million in 2013. The employment rate for disabled people has also increased from 44% to 49%."
+}
+{
+  "image": "blurred_images/raw_disabled_people_in_work_timeseries_v2_Claire.width-800.png",
+  "instruction": "The claim is: \"More disabled people have entered the workplace during this government.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "True. Correct. 3.5 million disabled people are in employment, compared to 2.9 million in 2013. The employment rate for disabled people has also increased from 44% to 49%."
+}
+{
+  "image": "blurred_images/raw_graph_v7.width-800.png",
+  "instruction": "The claim is: \"Life expectancy has stopped increasing in some areas and fallen in others.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "True. It’s correct that the life expectancy figures in some areas of the UK have stopped increasing. Figures have slightly decreased in other areas, but it's premature to say that life expectancy is falling in reality due to the margin of error."
+}
+{
+  "image": "blurred_images/raw_GDP_Govt_spending_graph_v2.width-800.png",
+  "instruction": "The claim is: \"The government spends around £50 billion a year to support people with disabilities and health conditions.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. The government spends around £50 billion on benefits which go to disabled people and people with health conditions and their carers. This includes payments that aren’t directly to do with people’s health condition such as housing benefit and income support. This figure doesn’t tell us about how individual people’s entitlements have changed due to recent changes to the benefits system."
+}
+{
+  "image": "blurred_images/raw_What_does_the_government_spend_graph.width-800.png",
+  "instruction": "The claim is: \"The government spends around £50 billion a year to support people with disabilities and health conditions.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. The government spends around £50 billion on benefits which go to disabled people and people with health conditions and their carers. This includes payments that aren’t directly to do with people’s health condition such as housing benefit and income support. This figure doesn’t tell us about how individual people’s entitlements have changed due to recent changes to the benefits system."
+}
+{
+  "image": "blurred_images/raw_Work_and_poverty.width-800.png",
+  "instruction": "The claim is: \"3.8 million people in work are living in poverty.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. This is the estimated number in relative poverty in 2014/15. Newer figures since put the figure slightly lower."
+}
+{
+  "image": "blurred_images/raw_Youth_unemployment_G20_v2.width-800.png",
+  "instruction": "The claim is: \"Youth unemployment is lower than many comparable economies.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. Youth unemployment in the UK is lower than the OECD average. The UK has the 9th lowest rate out of G20 countries, and 4th out of countries in the G7."
+}
+{
+  "image": "blurred_images/raw_claim_pic.width-800.png",
+  "instruction": "The claim is: \"312 Conservative MPs voted against forcing rented homes to be made fit for human habitation. No Labour, Liberal Democrat or SNP MPs voted against it.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "True. This is roughly correct—it was 309 Conservative MPs rather than 312. There are other regulations which compel landlords to deal with serious health and safety hazards, which weren’t voted on here."
+}
+{
+  "image": "blurred_images/raw_rising_energy_bills_.width-800.png",
+  "instruction": "The claim is: \"Households are £900 worse off due to increased energy bills since 2010.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. That's adding up the increase in average electricity and gas bills in each of the six years from 2010 to 2016 (adjusting for inflation) if energy use stayed the same over this time. It hasn't. The Committee on Climate Change has said that household bills in 2016 were lower than they were in 2008, due to reductions in energy use."
+}
+{
+  "image": "blurred_images/raw_IFS_image.width-800.png",
+  "instruction": "The claim is: \"The Labour Party plans to increase the basic rate of income tax to 25% to pay for social care for older people.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. Incorrect. Labour hasn’t announced any plans to increase the basic rate of income tax. It’s said that it won’t raise income taxes for those earning less than £80,000. We’ve asked the Conservatives for more information."
+}
+{
+  "image": "blurred_images/raw_Facebook_comments.width-800.png",
+  "instruction": "The claim is: \"The government has changed the definition of child poverty, meaning that figures showing no significant change since 2010 can’t be trusted.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. They haven’t changed what’s counted or how it’s counted. They did change the target. We can still use the original measures of child poverty to see whether the numbers are going up or down."
+}
+{
+  "image": "blurred_images/raw_Gheadline1.width-800.png",
+  "instruction": "The claim is: \"The government has changed the definition of child poverty, meaning that figures showing no significant change since 2010 can’t be trusted.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. They haven’t changed what’s counted or how it’s counted. They did change the target. We can still use the original measures of child poverty to see whether the numbers are going up or down."
+}
+{
+  "image": "blurred_images/raw_Mirrorhead.width-800.png",
+  "instruction": "The claim is: \"The government has changed the definition of child poverty, meaning that figures showing no significant change since 2010 can’t be trusted.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. They haven’t changed what’s counted or how it’s counted. They did change the target. We can still use the original measures of child poverty to see whether the numbers are going up or down."
+}
+{
+  "image": "blurred_images/raw_CSheadline.width-800.png",
+  "instruction": "The claim is: \"The government has changed the definition of child poverty, meaning that figures showing no significant change since 2010 can’t be trusted.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. They haven’t changed what’s counted or how it’s counted. They did change the target. We can still use the original measures of child poverty to see whether the numbers are going up or down."
+}
+{
+  "image": "blurred_images/raw_trade_with_the_eu_and_commonwealth.width-800.png",
+  "instruction": "The claim is: \"The top 10 Commonwealth countries take 8% of UK exports.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "True. Correct."
+}
+{
+  "image": "blurred_images/raw_Top_10_table.width-800.png",
+  "instruction": "The claim is: \"The top 10 Commonwealth countries take 8% of UK exports.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "True. Correct."
+}
+{
+  "image": "blurred_images/raw_St_Helena_Map.width-800.jpg",
+  "instruction": "The claim is: \"The UK government spent £285 million building an airport on the island of Saint Helena that planes can't use.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. About £285 million was spent on a project to design, build, and operate an airport on the island of St Helena for ten years. But due to the extreme winds on the island commercial flights have been unable to run as planned."
+}
+{
+  "image": "blurred_images/raw_g7_growth_rates_compared.width-800.png",
+  "instruction": "The claim is: \"The UK economy is growing more quickly than any of the other G7 countries.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. In 2016, the UK economy seems to have grown faster than any G7 country bar Germany, which grew at essentially the same rate."
+}
+{
+  "image": "blurred_images/raw_uk_government_debt_in_cash.width-800.png",
+  "instruction": "The claim is: \"The national debt almost tripled under the last Labour government.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "True. Correct in cash terms, but after adjusting for inflation it’s more like doubled than tripled. Public sector net debt, adjusted for inflation, rose by 125% between 1996/97 and 2009/10 – mostly after the recession that began in 2008."
+}
+{
+  "image": "blurred_images/raw_uk_government_debt_after_inflation.width-800.png",
+  "instruction": "The claim is: \"The national debt almost tripled under the last Labour government.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "True. Correct in cash terms, but after adjusting for inflation it’s more like doubled than tripled. Public sector net debt, adjusted for inflation, rose by 125% between 1996/97 and 2009/10 – mostly after the recession that began in 2008."
+}
+{
+  "image": "blurred_images/raw_debt_as_a_proportion_of_the_economy.width-800.png",
+  "instruction": "The claim is: \"The national debt almost tripled under the last Labour government.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "True. Correct in cash terms, but after adjusting for inflation it’s more like doubled than tripled. Public sector net debt, adjusted for inflation, rose by 125% between 1996/97 and 2009/10 – mostly after the recession that began in 2008."
+}
+{
+  "image": "blurred_images/raw_DebttoGDPTwoTimeframes.width-800.jpg",
+  "instruction": "The claim is: \"The national debt almost tripled under the last Labour government.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "True. Correct in cash terms, but after adjusting for inflation it’s more like doubled than tripled. Public sector net debt, adjusted for inflation, rose by 125% between 1996/97 and 2009/10 – mostly after the recession that began in 2008."
+}
+{
+  "image": "blurred_images/blur_Employment_Rate_Time_Series_April_2017.width-800.jpg",
+  "instruction": "The claim is: \"At least a large part of growth in employment has been driven by an increase in insecure, precarious work.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. That doesn’t seem to be the case for the UK jobs market overall. The picture for specific industries, regions and groups might be different and statistics will only ever give a limited insight into questions about job quality."
+}
+{
+  "image": "blurred_images/raw_Part_Time_Jobs_and_Temporary_Work_with_selecte.width-800.jpg",
+  "instruction": "The claim is: \"At least a large part of growth in employment has been driven by an increase in insecure, precarious work.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. That doesn’t seem to be the case for the UK jobs market overall. The picture for specific industries, regions and groups might be different and statistics will only ever give a limited insight into questions about job quality."
+}
+{
+  "image": "blurred_images/raw_Employment_Rate_Time_Series_ignoring_unwanted_.width-800.jpg",
+  "instruction": "The claim is: \"At least a large part of growth in employment has been driven by an increase in insecure, precarious work.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. That doesn’t seem to be the case for the UK jobs market overall. The picture for specific industries, regions and groups might be different and statistics will only ever give a limited insight into questions about job quality."
+}
+{
+  "image": "blurred_images/raw_Overemployment_and_Underemployment.width-800.jpg",
+  "instruction": "The claim is: \"At least a large part of growth in employment has been driven by an increase in insecure, precarious work.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. That doesn’t seem to be the case for the UK jobs market overall. The picture for specific industries, regions and groups might be different and statistics will only ever give a limited insight into questions about job quality."
+}
+{
+  "image": "blurred_images/raw_Employees_satisfied_with_hours_2.width-800.jpg",
+  "instruction": "The claim is: \"At least a large part of growth in employment has been driven by an increase in insecure, precarious work.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. That doesn’t seem to be the case for the UK jobs market overall. The picture for specific industries, regions and groups might be different and statistics will only ever give a limited insight into questions about job quality."
+}
+{
+  "image": "blurred_images/raw_Percentage_self_employed_workers_2_pCPxir9.width-800.jpg",
+  "instruction": "The claim is: \"At least a large part of growth in employment has been driven by an increase in insecure, precarious work.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. That doesn’t seem to be the case for the UK jobs market overall. The picture for specific industries, regions and groups might be different and statistics will only ever give a limited insight into questions about job quality."
+}
+{
+  "image": "blurred_images/raw_SIMD_graph.width-800.jpg",
+  "instruction": "The claim is: \"40% of people in Glasgow live below the poverty line.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. We haven’t found this specific figure. We do know that 48% of areas in Glasgow were among the 20% most deprived in Scotland in 2016. That’s not the same as 48% of people though."
+}
+{
+  "image": "blurred_images/raw_national_debt_interest_payments.width-800.png",
+  "instruction": "The claim is: \"Interest payments on the national debt are the fifth biggest item of government expenditure.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "True. Correct. The government spends more on health, benefits, pensions and education (broadly defined) but debt interest takes up about 5% of all government spending (excluding payments to the Bank of England)."
+}
+{
+  "image": "blurred_images/raw_Relative_child_poverty_time_series_March_2017__XgVncCq.width-800.jpg",
+  "instruction": "The claim is: \"Four million children live below the poverty line.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "True. This is correct for relative poverty in the UK, measured after housing costs in 2015/16. It’s a smaller number using other measures of poverty."
+}
+{
+  "image": "blurred_images/raw_Absolute_child_poverty_time_series_March_2017__8FLo78Z.width-800.jpg",
+  "instruction": "The claim is: \"Four million children live below the poverty line.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "True. This is correct for relative poverty in the UK, measured after housing costs in 2015/16. It’s a smaller number using other measures of poverty."
+}
+{
+  "image": "blurred_images/raw_rail_support_Feb_18.width-800.png",
+  "instruction": "The claim is: \"Funding for rail companies today is four times what British Rail got in the 1970s and 80s.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. Government support to the rail industry is roughly three times what it was at the end of the 1980s, varying year to year. We haven’t seen earlier figures."
+}
+{
+  "image": "blurred_images/raw_travel_by_train.width-800.png",
+  "instruction": "The claim is: \"Funding for rail companies today is four times what British Rail got in the 1970s and 80s.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. Government support to the rail industry is roughly three times what it was at the end of the 1980s, varying year to year. We haven’t seen earlier figures."
+}
+{
+  "image": "blurred_images/raw_pensioner_poverty.width-800.png",
+  "instruction": "The claim is: \"Pensioner poverty has fallen considerably since the 1970s and 80s.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "True. Correct. On the relative measure, pensioner poverty has fallen from peaks of 40% in those decades to about 16% now. Absolute poverty has also fallen long term."
+}
+{
+  "image": "blurred_images/raw_affordable_housing.width-800.png",
+  "instruction": "The claim is: \"The number of social rented homes fell by 420,000 under Labour.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. This refers to all homes rented from councils and housing associations. We don’t know what exactly happened to homes for the cheapest “social rent” specifically under Labour, but more of them were built on average between 1997 and 2010 than since 2010."
+}
+{
+  "image": "blurred_images/raw_new_social_rented_homes.width-800.png",
+  "instruction": "The claim is: \"The number of social rented homes fell by 420,000 under Labour.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. This refers to all homes rented from councils and housing associations. We don’t know what exactly happened to homes for the cheapest “social rent” specifically under Labour, but more of them were built on average between 1997 and 2010 than since 2010."
+}
+{
+  "image": "blurred_images/raw_value_of_the_state_pension.width-800.png",
+  "instruction": "The claim is: \"The last Labour government once raised the basic state pension by 75p.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "True. Correct, but this was an outlier. That was the rise in the full basic state pension in April 2000. Looking at the increase in this payment after inflation, it was higher on average under Labour between 1997 and 2010 than under the Coalition and Conservatives since 2010."
+}
+{
+  "image": "blurred_images/raw_Relative_child_poverty_time_series_March_2017_.width-800.jpg",
+  "instruction": "The claim is: \"Child poverty and pensioner poverty are up since 2010.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. Relative poverty has increased or stayed flat among children and pensioners, depending on how you measure it, but absolute poverty has fallen in some cases. We’ve asked the Department for Work and Pensions whether any of these changes are statistically significant."
+}
+{
+  "image": "blurred_images/raw_Absolute_child_poverty_time_series_March_2017_.width-800.jpg",
+  "instruction": "The claim is: \"Child poverty and pensioner poverty are up since 2010.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. Relative poverty has increased or stayed flat among children and pensioners, depending on how you measure it, but absolute poverty has fallen in some cases. We’ve asked the Department for Work and Pensions whether any of these changes are statistically significant."
+}
+{
+  "image": "blurred_images/raw_Relative_pensioner_poverty_time_series_March_2.width-800.jpg",
+  "instruction": "The claim is: \"Child poverty and pensioner poverty are up since 2010.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. Relative poverty has increased or stayed flat among children and pensioners, depending on how you measure it, but absolute poverty has fallen in some cases. We’ve asked the Department for Work and Pensions whether any of these changes are statistically significant."
+}
+{
+  "image": "blurred_images/raw_Absolute_pensioner_poverty_time_series_March_2.width-800.jpg",
+  "instruction": "The claim is: \"Child poverty and pensioner poverty are up since 2010.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. Relative poverty has increased or stayed flat among children and pensioners, depending on how you measure it, but absolute poverty has fallen in some cases. We’ve asked the Department for Work and Pensions whether any of these changes are statistically significant."
+}
+{
+  "image": "blurred_images/raw_The_average_wage_has_fallen.width-800.jpg",
+  "instruction": "The claim is: \"Wages are lower today than they were ten years ago.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. Yes, the official headline measure of median weekly wages for full time workers is lower than ten years ago."
+}
+{
+  "image": "blurred_images/raw_the_unemployment_rate_xFs9nHu.width-800.png",
+  "instruction": "The claim is: \"Unemployment under Labour rose.\r\n\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "True. Correct. The UK unemployment rate and total number of people unemployed was higher when Labour left government than when it entered it. That said, unemployment was relatively low for much of the party’s term."
+}
+{
+  "image": "blurred_images/raw_trade_union_membership.width-800.png",
+  "instruction": "The claim is: \"Trade union sign up for those aged between 25 and 34 is 17% and for those aged 16 to 25 it’s 5%.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "True. This is not quite correct. 13% of the UK population aged 25 to 34 were union members and employees in 2015 and 4% of those aged 16 to 24. Ms Andrews meant to refer to the proportion of trade union members in these age groups. 5% of trade union members were 16 to 24 in 2015 and 18% were aged 25 to 34."
+}
+{
+  "image": "blurred_images/raw_LabourSnip.width-800.jpg",
+  "instruction": "The claim is: \"Conservative-led changes to corporation tax, inheritance tax, capital gains tax and the bank levy will lose the government £70 billion between April 2016 and April 2022.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. The individual figures stand up to a degree of scrutiny, but this claim gives a limited picture of how these taxes have changed overall."
+}
+{
+  "image": "blurred_images/raw_economic_growth_ignoring_north_sea_oil.width-800.png",
+  "instruction": "The claim is: \"The Scottish onshore economy is as strong as the UK’s generally.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. There’s more than one way to look at this. The UK’s economy has been growing faster than Scotland’s recently, according to official estimates."
+}
+{
+  "image": "blurred_images/raw_Gender_Pay_Gap_KvjnFBJ.width-800.jpg",
+  "instruction": "The claim is: \"More FTSE 100 board directors are women than ever before.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "True. Correct. The proportion seems to have fallen fractionally in the months leading up to March 2017, although that’s nothing compared to the large year-on-year increases that came previously. Slightly over a quarter of FTSE 100 board members are women, so we’re still some way off equal representation on company boards."
+}
+{
+  "image": "blurred_images/raw_the_historical_budget_shortfall_in_cash.width-800.png",
+  "instruction": "The claim is: \"By 2020 the government will have borrowed more than all Labour governments put together.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "True. That’s true if you add up borrowing under Labour governments since 1945, whether or not you adjust for inflation. But it isn’t a fair comparison because the UK economy and the government have both got bigger."
+}
+{
+  "image": "blurred_images/raw_the_historical_budget_shortfall.width-800.png",
+  "instruction": "The claim is: \"By 2020 the government will have borrowed more than all Labour governments put together.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "True. That’s true if you add up borrowing under Labour governments since 1945, whether or not you adjust for inflation. But it isn’t a fair comparison because the UK economy and the government have both got bigger."
+}
+{
+  "image": "blurred_images/raw_bank_of_england_growth_forecasts.width-800.png",
+  "instruction": "The claim is: \"Predictions of negative economic consequences immediately after a vote to leave the EU haven’t come to pass.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "True. That’s correct. Predicted lower growth and an emergency budget didn’t happen, although sterling has fallen significantly. Economists still expect there to be an impact on growth in the coming years, not least after we actually leave the EU."
+}
+{
+  "image": "blurred_images/raw_Labours_Figures.width-800.jpg",
+  "instruction": "The claim is: \"Further measures that cut UK corporation tax to 12.5%, matching Ireland, would cost the UK government £120 billion over the next five years.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. Labour has offered us estimates which suggest the direct effect would be about half that. These estimates aren’t complete as they don’t account for how companies will react to the change."
+}
+{
+  "image": "blurred_images/raw_Dorries_tweet.width-800.png",
+  "instruction": "The claim is: \"Theresa May’s Brexit speech saw the pound rise to its highest level in two years.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. This is wrong. The pound saw its biggest one-day rise against the dollar since 2008, but it’s still below the rates it has been at in recent years."
+}
+{
+  "image": "blurred_images/raw_pound_value_4.width-800.png",
+  "instruction": "The claim is: \"Theresa May’s Brexit speech saw the pound rise to its highest level in two years.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. This is wrong. The pound saw its biggest one-day rise against the dollar since 2008, but it’s still below the rates it has been at in recent years."
+}
+{
+  "image": "blurred_images/raw_UK_Energy_Graph_2.width-800.jpg",
+  "instruction": "The claim is: \"The Westinghouse Springfield site produces nuclear fuel that generates 15% of UK electricity.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. That’s what the power company itself says. Overall, nuclear sources supply about 21% of the UK’s electricity."
+}
+{
+  "image": "blurred_images/raw_the_recent_budget_shortfall_as_of_gdp_osYxIpr_.width-800.png",
+  "instruction": "The claim is: \"In 2010 the budget deficit was running at over 10% of the UK’s GDP.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "True. That's correct."
+}
+{
+  "image": "blurred_images/raw_Capture2.width-800.png",
+  "instruction": "The claim is: \"Mobile coverage in the UK is worse than Romania.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. 4G availability is slightly worse on average in the UK than Romania, according to data from OpenSignal."
+}
+{
+  "image": "blurred_images/raw_middle_of_the_pack.width-800.png",
+  "instruction": "The claim is: \"The IMF says that the UK will be the fastest-growing advanced economy in the world in 2016.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "True. Not correct. The IMF forecasts GDP growth of 1.8% for the UK in 2016, the 18th highest among the 39 countries it calls ‘advanced economies’."
+}
+{
+  "image": "blurred_images/raw_housing_in_england.width-800.png",
+  "instruction": "The claim is: \"House building starts fell by 45% under Labour, but have increased by over two thirds since the Conservatives were in government.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "True. This is correct, but also reflects the impact of the financial crisis on house building. The exact time period you look at and the measure of building can have a big impact on how the figures are interpreted."
+}
+{
+  "image": "blurred_images/raw_spending_on_disability_benefits.width-800.png",
+  "instruction": "The claim is: \"Spending on disability benefits will be higher every year up to 2020 than it was in 2010.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "True. Correct in cash terms. Taking inflation into account, there will still be a rise in spending, although not in each consecutive year."
+}
+{
+  "image": "blurred_images/raw_imf_economic_forecasts.width-800.png",
+  "instruction": "The claim is: \"The IMF says that the UK will be the fastest growing economy in the G7 in 2016, whereas it had predicted that a Brexit vote would be immediately bad for the economy.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "True. It’s true that the IMF puts the UK at the top of the G7 for growth in 2016. It had envisaged scenarios where the UK economy suffered soon after a vote to leave the EU. That hasn’t happened, although the IMF still thinks there’s trouble coming."
+}
+{
+  "image": "blurred_images/raw_Eurostat_graph.width-800.png",
+  "instruction": "The claim is: \"The gap between productivity in London and the UK’s 2nd, 3rd and 4th cities is greater than in any other major economy in the world.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. There is a significant ‘productivity gap’ between London and other cities in the UK; and it does seem to be relatively large compared to the largest European economies. We haven’t seen an analysis wide-ranging enough to claim that it’s greater than all other major economies."
+}
+{
+  "image": "blurred_images/raw_Regional_Productivity_Gap_FF.width-800.jpg",
+  "instruction": "The claim is: \"The gap between productivity in London and the UK’s 2nd, 3rd and 4th cities is greater than in any other major economy in the world.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. There is a significant ‘productivity gap’ between London and other cities in the UK; and it does seem to be relatively large compared to the largest European economies. We haven’t seen an analysis wide-ranging enough to claim that it’s greater than all other major economies."
+}
+{
+  "image": "blurred_images/raw_F_FoY4Xya6r_QAAAABJRU5ErkJggg__.png",
+  "instruction": "The claim is: \"The gap between productivity in London and the UK’s 2nd, 3rd and 4th cities is greater than in any other major economy in the world.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. There is a significant ‘productivity gap’ between London and other cities in the UK; and it does seem to be relatively large compared to the largest European economies. We haven’t seen an analysis wide-ranging enough to claim that it’s greater than all other major economies."
+}
+{
+  "image": "blurred_images/raw_housing_benefit_spending.width-800.png",
+  "instruction": "The claim is: \"Housing Benefit spending has risen by £4 billion.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "True. Correct. The rise was £4.3 billion between 2009/10 and 2014/15 according to the Department for Work and Pensions, or £2.3 billion adjusted for inflation."
+}
+{
+  "image": "blurred_images/raw_Inflation_since_1996_2_No_vertical_gridlines.width-800.jpg",
+  "instruction": "The claim is: \"Price inflation is “soaring” at a two year high of 1%.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "True. It’s correct that consumer price inflation is at a two year high. But that’s far from a “soaring” rate of inflation."
+}
+{
+  "image": "blurred_images/raw_Inflation_soaring_since_1989_2.width-800.jpg",
+  "instruction": "The claim is: \"Price inflation is “soaring” at a two year high of 1%.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "True. It’s correct that consumer price inflation is at a two year high. But that’s far from a “soaring” rate of inflation."
+}
+{
+  "image": "blurred_images/raw_Economic_Forecasts_Corrected.width-800.jpg",
+  "instruction": "The claim is: \"The average forecast for UK GDP growth this year was the same September as in June, despite the UK voting to leave the EU.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "True. This is correct, but it isn’t the whole picture. Yes, the average forecast for UK GDP growth in 2016 was the same in September as it was in June. But the types of goods and services predicted to make up that growth was different."
+}
+{
+  "image": "blurred_images/raw_Economic_Forecasts_2017_Corrected_ADes6Ey.width-800.jpg",
+  "instruction": "The claim is: \"The average forecast for UK GDP growth this year was the same September as in June, despite the UK voting to leave the EU.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "True. This is correct, but it isn’t the whole picture. Yes, the average forecast for UK GDP growth in 2016 was the same in September as it was in June. But the types of goods and services predicted to make up that growth was different."
+}
+{
+  "image": "blurred_images/raw_Tax_Avoidance_and_Tax_Evasion_s6RvzK3.width-800.jpg",
+  "instruction": "The claim is: \"Tax evasion and tax avoidance costs the government £34 billion a year.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. This is wrong, according to the estimates it's using. HMRC estimates that £2.7 billion was lost through tax avoidance and £4.4 billion through tax evasion in 2013/14. £34 billion is the total value of tax that goes uncollected."
+}
+{
+  "image": "blurred_images/raw_Tax_Gap_Since_2005_ZYrCWrF.width-800.jpg",
+  "instruction": "The claim is: \"Tax evasion and tax avoidance costs the government £34 billion a year.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. This is wrong, according to the estimates it's using. HMRC estimates that £2.7 billion was lost through tax avoidance and £4.4 billion through tax evasion in 2013/14. £34 billion is the total value of tax that goes uncollected."
+}
+{
+  "image": "blurred_images/raw_Tax_Gap_Money_Value_Since_2005.width-800.jpg",
+  "instruction": "The claim is: \"Tax evasion and tax avoidance costs the government £34 billion a year.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. This is wrong, according to the estimates it's using. HMRC estimates that £2.7 billion was lost through tax avoidance and £4.4 billion through tax evasion in 2013/14. £34 billion is the total value of tax that goes uncollected."
+}
+{
+  "image": "blurred_images/raw_children_in_poverty.width-800.png",
+  "instruction": "The claim is: \"Child poverty increased by 250,000 in a single year under the Conservatives.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "True. This is correct by one measure. According to HMRC the number of children in poverty went from 18% to 20% between 2013 and 2014, an increase of 250,000 children. This is a return to 2010 levels."
+}
+{
+  "image": "blurred_images/raw_relative_poverty_and_work.width-800.png",
+  "instruction": "The claim is: \"In-work poverty is at record levels.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "True. Correct. The proportion of individuals in poverty where at least one member of their family is in work is the highest recorded."
+}
+{
+  "image": "blurred_images/raw_house_building_since_the_1920s.width-800.png",
+  "instruction": "The claim is: \"House building has fallen to its lowest level since the 1920s.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "True. Correct, although it’s been falling since the 1960s under different governments."
+}
+{
+  "image": "blurred_images/raw_taxing_times__ngBSNXQ.width-800.png",
+  "instruction": "The claim is: \"The government’s tax take has been roughly between 34% and 38% of GDP since the 1970s and is set to rise to 38%.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. These figures seem to refer to all government income, not just taxes. On that basis it’s broadly correct, although income has been more than 40% of GDP at points."
+}
+{
+  "image": "blurred_images/raw_Price_of_Bacon_Price_of_Pig_2.width-800.jpg",
+  "instruction": "The claim is: \"Supermarket prices for bacon have gone up, partly because of the UK’s vote to leave the EU.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. This is incorrect. Wholesale prices for bacon products have risen in the past few months, partly due to a fall in the exchange rate after the UK voted to leave the EU. But the price paid in shops has fallen this year."
+}
+{
+  "image": "blurred_images/raw_age_of_first_time_buyers.width-800.png",
+  "instruction": "The claim is: \"Young people are finding it harder than ever to own their own home.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "True. Correct. Young people are less likely to own their own home, and the gap in affordability has grown since a decade ago."
+}
+{
+  "image": "blurred_images/raw_unemployment_rates_among_muslims.width-800.png",
+  "instruction": "The claim is: \"Muslim women are three times as likely to be unemployed, and twice as likely not to be in the jobs market in the first place, compared to women generally.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "True. This is correct."
+}
+{
+  "image": "blurred_images/raw_farming_profits.width-800.png",
+  "instruction": "The claim is: \"The average farmer made £28,300 in subsidies last year and £2,100 from agriculture. The average cereal farmer lost £9,500 on agriculture.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "True. The basic point is correct. Last year farmers did make more from subsidies on average than from agriculture. Whether or not the exact figures are correct depends on whether you look at subsidies or all payments that farmers receive from government schemes."
+}
+{
+  "image": "blurred_images/raw_Updated_Table_2_dYb7xdM.width-800.png",
+  "instruction": "The claim is: \"Delaying a decision about which runway to build costs the UK economy £6 million every day.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. Whether or not you agree that a delay in the decision is imposing unnecessary costs on the UK economy, this probably isn’t the best estimate of what those costs are. Any precise figure will be uncertain."
+}
+{
+  "image": "blurred_images/raw_how_the_pay_gap_changes_median_GOOD_9CrJzrA.width-800.png",
+  "instruction": "The claim is: \"In the UK, women earn less than men.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "True. This is true overall. The gender pay gap is 9.1% per hour for full time employees in the UK, or £1.32 per hour. It isn’t true just for part-time work or every individual age group, and the size of the gap varies across different types of job."
+}
+{
+  "image": "blurred_images/raw_How_the_Gap_Changes_10th_and_90th_percentile_G.width-800.png",
+  "instruction": "The claim is: \"In the UK, women earn less than men.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "True. This is true overall. The gender pay gap is 9.1% per hour for full time employees in the UK, or £1.32 per hour. It isn’t true just for part-time work or every individual age group, and the size of the gap varies across different types of job."
+}
+{
+  "image": "blurred_images/raw_Average_full-time_and_part-time_pay.width-800.png",
+  "instruction": "The claim is: \"In the UK, women earn less than men.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "True. This is true overall. The gender pay gap is 9.1% per hour for full time employees in the UK, or £1.32 per hour. It isn’t true just for part-time work or every individual age group, and the size of the gap varies across different types of job."
+}
+{
+  "image": "blurred_images/raw_gender_pay_gap_over_time_aafPPib.width-800.png",
+  "instruction": "The claim is: \"In the UK, women earn less than men.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "True. This is true overall. The gender pay gap is 9.1% per hour for full time employees in the UK, or £1.32 per hour. It isn’t true just for part-time work or every individual age group, and the size of the gap varies across different types of job."
+}
+{
+  "image": "blurred_images/raw_gender_pay_gap_across_age_groups.width-800.png",
+  "instruction": "The claim is: \"In the UK, women earn less than men.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "True. This is true overall. The gender pay gap is 9.1% per hour for full time employees in the UK, or £1.32 per hour. It isn’t true just for part-time work or every individual age group, and the size of the gap varies across different types of job."
+}
+{
+  "image": "blurred_images/raw_pay_gap_-_diff_types_of_job.width-800.png",
+  "instruction": "The claim is: \"In the UK, women earn less than men.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "True. This is true overall. The gender pay gap is 9.1% per hour for full time employees in the UK, or £1.32 per hour. It isn’t true just for part-time work or every individual age group, and the size of the gap varies across different types of job."
+}
+{
+  "image": "blurred_images/raw_disability_and_incapacity_benefit_spending_ezj.width-800.png",
+  "instruction": "The claim is: \"Spending on the main disability benefits will increase over the course of this parliament. \".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. Spending on Disability Living Allowance, Personal Independence Payments and Attendance Allowance (the ‘main disability benefits’ this claim is referring to) is expected to rise slightly over this parliament, after rising prices are taken into account. It won’t rise by as much as it has been in recent years."
+}
+{
+  "image": "blurred_images/raw_disability_and_incapacity_benefit_spending_UkX.width-800.png",
+  "instruction": "The claim is: \"Spending on the main disability benefits will increase over the course of this parliament. \".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. Spending on Disability Living Allowance, Personal Independence Payments and Attendance Allowance (the ‘main disability benefits’ this claim is referring to) is expected to rise slightly over this parliament, after rising prices are taken into account. It won’t rise by as much as it has been in recent years."
+}
+{
+  "image": "blurred_images/raw_wind_power_january_2016_so_far.png",
+  "instruction": "The claim is: \"At the time of the Energy Bill’s second reading debate, 1% of the UK’s electricity was being generated by wind.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. That's right."
+}
+{
+  "image": "blurred_images/raw_selling_more_than_are_being_started.png",
+  "instruction": "The claim is: \"There were 2,000 new social homes in 2014/15, compared to 12,000 social homes which were sold as part of the Right to Buy scheme.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "True. These figure are correct for social homes sold and being built by local authorities in England."
+}
+{
+  "image": "blurred_images/raw_flood_defence_funding_in_england1.png",
+  "instruction": "The claim is: \"The government's claim to have spent more on flood defence schemes misrepresents its record.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. Funding for flood defences have increased overall, although it was originally set to fall. There do seem to have been cuts made in particular areas, such as staff at the Environment Agency."
+}
+{
+  "image": "blurred_images/raw_Regulated-rail-fare-rises.png",
+  "instruction": "The claim is: \"In the six years from 2010 rail fares have risen 25% on average.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. That's right in cash terms - consumer prices have gone up by about 14% over the same period. The 25% increase is for 'regulated' fares, which make up about half of all fares."
+}
+{
+  "image": "blurred_images/raw_Housebuilding-2.jpg",
+  "instruction": "The claim is: \"Home ownership is at its lowest level in a generation.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "True. This is correct, taking a \"generation\" as around 30 years. The proportion of households owning their own home is at its lowest since 1984."
+}
+{
+  "image": "blurred_images/raw_charitiesverdict.png",
+  "instruction": "The claim is: \"Some charities are spending less than half of the money raised by members of the public on good works.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. Looking at the ratio of charitable spending on total income doesn't tell us about how well-run a charity is. Charities sometimes have to spend money to make money, and may choose not to spend all of their income at once."
+}
+{
+  "image": "blurred_images/raw_cost-of-airstrike-ilmfeed1.png",
+  "instruction": "The claim is: \"Each air strike in Syria will cost £508,000, enough to pay for up to 20 public sector workers.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. The £508,000 figure is a rough estimate, and estimating how many workers it would \"pay for\" is trickier than you might think."
+}
+{
+  "image": "blurred_images/raw_homes_with_a_health_and_safety_hazard.png",
+  "instruction": "The claim is: \"One third of private rented homes don't meet basic health and safety standards.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. Close to a third of private rented properties don't meet the official Decent Homes Standard, but health and safety is only one possible reason a home can fail that. A sixth of private rental homes failed minimum health and safety standards in 2013."
+}
+{
+  "image": "blurred_images/raw_houses_of_ill_repute.png",
+  "instruction": "The claim is: \"One third of private rented homes don't meet basic health and safety standards.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. Close to a third of private rented properties don't meet the official Decent Homes Standard, but health and safety is only one possible reason a home can fail that. A sixth of private rental homes failed minimum health and safety standards in 2013."
+}
+{
+  "image": "blurred_images/raw_steel_production3.png",
+  "instruction": "The claim is: \"Under Labour, UK steel production and employment in the industry halved.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. Yes, if you compare 1997 to 2010, when the economy was in a slump. Production has been, broadly, in decline for decades."
+}
+{
+  "image": "blurred_images/raw_steel_workers1.png",
+  "instruction": "The claim is: \"Under Labour, UK steel production and employment in the industry halved.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. Yes, if you compare 1997 to 2010, when the economy was in a slump. Production has been, broadly, in decline for decades."
+}
+{
+  "image": "blurred_images/raw_jobs_paying_below_living_wage1.png",
+  "instruction": "The claim is: \"Six million workers are paid below the living wage.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. Last year six million <I>jobs</I> were paid below the living wage, but some people have more than one job. We've got hold of some new figures suggesting at least 5.4 million <I>people</I> were paid less than the living wage."
+}
+{
+  "image": "blurred_images/raw_the_fall_and_rise_of_self_employment.png",
+  "instruction": "The claim is: \"One in seven workers are self-employed, and the number is growing. \".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. One in seven is right, and the number and proportion of workers that are self-employed has been rising since the early 2000s, although it has fluctuated."
+}
+{
+  "image": "blurred_images/raw_not_back_to_the_summit1.png",
+  "instruction": "The claim is: \"800,000 of the \"2 million jobs created\" are zero hour contracts. \".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. We have no way of knowing how much of the increase in employment (the \"2 million jobs\") over last Parliament came from zero hour contracts."
+}
+{
+  "image": "blurred_images/blur_claim-verdict-21.png",
+  "instruction": "The claim is: \"Child poverty rose by half a million under the Coalition government. \".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "True. That's true of one measure—absolute poverty is up from 2009/10. But relative poverty is down."
+}
+{
+  "image": "blurred_images/raw_child_poverty2.png",
+  "instruction": "The claim is: \"Child poverty rose by half a million under the Coalition government. \".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "True. That's true of one measure—absolute poverty is up from 2009/10. But relative poverty is down."
+}
+{
+  "image": "blurred_images/blur_Untitled.png",
+  "instruction": "The claim is: \"The share of jobs that are high-skilled is falling. \".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "True. This was true in 2014, but over the longer run the share of high-skilled jobs in the economy has been increasing."
+}
+{
+  "image": "blurred_images/raw_tax-credits-spending-in-real-terms.fw_.png",
+  "instruction": "The claim is: \"Tax credits originally cost £1.1bn. Now they've reached £30bn. \".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. This figure only covers half a year, when the first tax credits were introduced in 1999. They cost over £4bn in their first full year compared to £28bn today."
+}
+{
+  "image": "blurred_images/raw_Budget-deficits-compared.png",
+  "instruction": "The claim is: \"The UK's deficit is one of the highest in the developed world.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. The UK's deficit is one of the highest among developed countries in the OECD, although it's difficult to get comparable figures that are all up-to-date for different countries."
+}
+{
+  "image": "blurred_images/raw_pre_and_post_budget_forecasts1.png",
+  "instruction": "The claim is: \"The UK's deficit is one of the highest in the developed world.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. The UK's deficit is one of the highest among developed countries in the OECD, although it's difficult to get comparable figures that are all up-to-date for different countries."
+}
+{
+  "image": "blurred_images/raw_a_tale_of_two_forecasts_2.png",
+  "instruction": "The claim is: \"The Coalition's original debt target has been met.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. It has, but the IFS says this is \"not a genuine reduction in government indebtedness\". The fall in 2015/16 is only because the government is selling assts."
+}
+{
+  "image": "blurred_images/raw_the_deficit_as_a_proportion_of_gdp.png",
+  "instruction": "The claim is: \"The government has 'cut the deficit in half'.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. The deficit as a percentage of GDP this year is forecast to be half its 2009/10 value, but this is not the case for the absolute value of the deficit."
+}
+{
+  "image": "blurred_images/raw_halving_the_deficit_.png",
+  "instruction": "The claim is: \"The government has 'cut the deficit in half'.\".\nBased on the image and text evidence, determine whether this claim is true or false and provide a brief explanation.",
+  "answer": "False. The deficit as a percentage of GDP this year is forecast to be half its 2009/10 value, but this is not the case for the absolute value of the deficit."
+}
