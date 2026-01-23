@@ -26,7 +26,7 @@ TRAIN_PATH = os.path.join(cfg['paths']['instructblip_data_dir'], "train.jsonl")
 VAL_PATH = os.path.join(cfg['paths']['instructblip_data_dir'], "val.jsonl")
 
 # 图片根目录通常是 data_root 或者 image_dir 的上级，根据您的 dataset 里的 "image" 字段是相对哪里而言
-# 假设 dataset 里的 image 是 "data/blurred_images/xxx.png"，那么 root 应该是 "." (当前项目根目录)
+# 假设 dataset 里的 image 是 "data/blurred_images_economy/xxx.png"，那么 root 应该是 "." (当前项目根目录)
 IMAGE_ROOT_PATH = "."
 
 MODEL_ID = cfg['train']['base_model']

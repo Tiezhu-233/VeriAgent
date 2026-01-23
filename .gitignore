@@ -26,8 +26,8 @@ dist/
 *.jsonl
 
 # [重点] 忽略图像数据文件夹
-# data/blurred_images 下有大量 png/jpg，必须忽略
-data/blurred_images/
+# data/blurred_images_economy 下有大量 png/jpg，必须忽略
+data/blurred_images_economy/
 # 如果根目录下也有图片，建议忽略常见图片格式（除非是 UI 图标）
 *.png
 *.jpg

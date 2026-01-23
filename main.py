@@ -1,0 +1,109 @@
+import sys
+import os
+import argparse
+import logging
+
+# ==========================================
+# 1. 路径设置
+# 将当前目录添加到 Python 搜索路径，确保能找到 src 包
+# ==========================================
+sys.path.append(os.path.dirname(os.path.abspath(__file__)))
+
+
+# ==========================================
+# 2. 导入功能模块
+# 使用延迟导入 (Lazy Import) 防止未运行的模块报错
+# ==========================================
+
+def run_fetch_urls():
+    """ 对应: python src/crawler/fetch_all_urls.py """
+    try:
+        from src.crawler.fetch_all_urls import main as fetch_main
+        print("🚀 [Step 1] Starting URL Fetcher...")
+        fetch_main()
+    except ImportError:
+        print("❌ Error: Could not import 'src.crawler.fetch_all_urls'. Check if file exists.")
+    except Exception as e:
+        print(f"❌ Execution Error: {e}")
+
+
+def run_spider():
+    """ 对应: python src/crawler/spider.py """
+    try:
+        from src.crawler.spider import main as spider_main
+        print("🕷️ [Step 2] Starting Spider (Crawling Content)...")
+        spider_main()
+    except ImportError:
+        print("❌ Error: Could not import 'src.crawler.spider'.")
+    except Exception as e:
+        print(f"❌ Execution Error: {e}")
+
+
+def run_process():
+    """
+    对应: python src/processing/process_fullfact_dataset.py
+    功能: 读取 fullfact_data.jsonl 并进行初步清洗/图片修复
+    """
+    try:
+        # 注意：根据你的代码，process_fullfact_dataset.py 的入口函数是 repair_all
+        from src.processing.process_fullfact_dataset import repair_all
+        print("🛠️ [Step 3] Starting Dataset Processing (Parsing & Image Repair)...")
+        repair_all()
+    except ImportError:
+        print("❌ Error: Could not import 'src.processing.process_fullfact_dataset'.")
+    except AttributeError:
+        print("❌ Error: Could not find function 'repair_all' in process_fullfact_dataset.py.")
+    except Exception as e:
+        print(f"❌ Execution Error: {e}")
+
+def run_parse():
+    """
+    对应: python src/utils/parse_fullfact_jsonl.py
+    功能: 将原始的多行 JSON 转换为标准的单行 JSONL 格式
+    """
+    try:
+        from src.processing.parse_fullfact_jsonl import main as parse_main
+        print("🧹 [Step 2.5] Parsing Raw JSON Data...")
+        parse_main()
+    except ImportError:
+        print("❌ Error: Could not import 'src.utils.parse_fullfact_jsonl'.")
+    except Exception as e:
+        print(f"❌ Execution Error: {e}")
+
+
+# ==========================================
+# 3. 主入口逻辑
+# ==========================================
+def main():
+    # 配置基础日志
+    logging.basicConfig(level=logging.INFO, format='%(asctime)s - %(levelname)s - %(message)s')
+
+    parser = argparse.ArgumentParser(description="FullFact Project Entry Point")
+
+    # 定义支持的命令
+    parser.add_argument(
+        'task',
+        choices=['fetch_urls', 'spider', 'process', 'parse'],
+        help="Choose a task to run:\n"
+             "  fetch_urls: Get all article links\n"
+             "  spider:     Download article content\n"
+             "  process:    Clean data and repair images (process_fullfact_dataset.py)"
+    )
+
+    args = parser.parse_args()
+
+    # 任务分发
+    if args.task == 'fetch_urls':
+        run_fetch_urls()
+    elif args.task == 'spider':
+        run_spider()
+    elif args.task == 'parse':
+        run_parse()
+    elif args.task == 'process':
+        run_process()
+    else:
+        parser.print_help()
+
+
+if __name__ == "__main__":
+    main()

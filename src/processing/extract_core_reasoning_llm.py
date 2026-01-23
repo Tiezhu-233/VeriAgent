@@ -1,7 +1,7 @@
 import json
 import openai
 from tqdm import tqdm
-from src.utils.parse_fullfact_jsonl import parse_multiline_json
+from src.processing.parse_fullfact_jsonl import parse_multiline_json
 import os
 from dotenv import load_dotenv # 需要 pip install python-dotenv
 
@@ -108,6 +108,6 @@ def process_file(input_path, output_path):
 # ----------------------------
 if __name__ == "__main__":
     process_file(
-        "../../data/fullfact_dataset/fullfact_data_blurred.jsonl",
+        "../../data/fullfact_dataset/economy_dataset/fullfact_data_blurred.jsonl",
         "fullfact_dataset/fullfact_with_reasoning.jsonl"
     )

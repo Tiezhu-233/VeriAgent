@@ -7,9 +7,9 @@ paths:
   # 原始数据集位置
   raw_dataset: "./data/fullfact_dataset/fullfact_data_full.jsonl"
   # 清洗后的数据集位置
-  processed_dataset: "./data/fullfact_dataset/parsed.jsonl"
+  processed_dataset: "./data/fullfact_dataset/parsed_full.jsonl"
   # 图片存放目录
-  image_dir: "./data/blurred_images"
+  image_dir: "./data/blurred_images_full"
   # 训练/验证/测试集划分输出目录
   instructblip_data_dir: "./InstructBlip"
 
