@@ -54,11 +54,11 @@ def run_parse():
 
 def run_download_images():
     """
-    对应: python src/processing/download_images.py
+    对应: python src/processing/image_download.py
     功能: 根据 parsed_full.jsonl 下载图片
     """
     try:
-        from src.processing.download_images import main as download_main
+        from src.processing.image_download import main as download_main
         print("🖼️ [Step 2.8] Starting Image Downloader...")
         download_main()
     except ImportError:
@@ -68,18 +68,18 @@ def run_download_images():
 
 def run_process():
     """
-    对应: python src/processing/process_image.py
+    对应: python src/processing/image_process.py
     功能: 读取 fullfact_data.jsonl 并进行初步清洗/图片修复
     """
     try:
-        # 注意：根据你的代码，process_image.py 的入口函数是 repair_all
-        from src.processing.process_image import repair_all
+        # 注意：根据你的代码，image_process.py 的入口函数是 repair_all
+        from src.processing.image_process import repair_all
         print("🛠️ [Step 3] Starting Dataset Processing (Parsing & Image Repair)...")
         repair_all()
     except ImportError:
         print("❌ Error: Could not import 'src.processing.process_image'.")
     except AttributeError:
-        print("❌ Error: Could not find function 'repair_all' in process_image.py.")
+        print("❌ Error: Could not find function 'repair_all' in image_process.py.")
     except Exception as e:
         print(f"❌ Execution Error: {e}")
 
@@ -131,7 +131,7 @@ def main():
              "  spider:           Download article content\n"
              "  parse:            Convert raw JSON to JSONL (Basic)\n"
              "  download_images:  Download images from parsed dataset\n"
-             "  process_image:          Repair and process images  (process_image.py)"
+             "  process_image:          Repair and process images  (image_process.py)"
              "  normalize_labels: Convert raw JSON to JSONL AND add binary labels (Recommended)\n"
             "  filter:           Filter out records without images"
     )
@@ -145,6 +145,10 @@ def main():
         run_spider()
     elif args.task == 'parse':
         run_parse()
+    elif args.task == 'filter':
+        run_filter()
+    elif args.task == 'normalize_labels':
+        run_normalize_labels()
     elif args.task == 'download_images':
         run_download_images()
     elif args.task == 'process_image':

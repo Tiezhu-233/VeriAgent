@@ -21,7 +21,6 @@ os.makedirs(IMG_DIR, exist_ok=True)
 # JSON_PATH = "data/fullfact_dataset/fullfact_data_binary_filtered.jsonl"
 
 
-
 ###############################################################
 # 1. 读取 JSON（用于修复 base64 图片）
 ###############################################################
