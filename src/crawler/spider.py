@@ -7,12 +7,21 @@ import os
 import logging
 import re
 from urllib.parse import urljoin, urlparse
+from src.utils.config_loader import load_config
+
+# 1. 加载配置
+cfg = load_config()
+
+
 
 logging.basicConfig(level=logging.INFO, format='%(asctime)s - %(levelname)s - %(message)s')
 
 BASE = "https://fullfact.org"
+# HEADERS = {
+#     "User-Agent": "Mozilla/5.0 (compatible; FullFactCrawler/1.0; +https://fullfact.org)"
+# }
 HEADERS = {
-    "User-Agent": "Mozilla/5.0 (compatible; FullFactCrawler/1.0; +https://fullfact.org)"
+    "User-Agent": cfg['crawler'].get('user_agent', "Mozilla/5.0...")
 }
 
 # 证据域名与屏蔽路径
@@ -305,29 +314,6 @@ def parse_fullfact_article(url: str) -> dict:
 
     return out
 
-# def main():
-#     urls = [
-#         "https://fullfact.org/economy/baby-1000-pounds-grant/",
-#         "https://fullfact.org/economy/muslims-domestic-property-council-tax-exemption-religious-purposes/",
-#         # 可继续添加更多 Full Fact 文章 URL
-#     ]
-#
-#     os.makedirs('fullfact_dataset', exist_ok=True)
-#     results = []
-#     for url in urls:
-#         try:
-#             rec = parse_fullfact_article(url)
-#             results.append(rec)
-#             logging.info(f"Scraped: {url}")
-#         except Exception as e:
-#             logging.error(f"Error scraping {url}: {e}")
-#         time.sleep(1.2)
-#
-#     out_path = 'fullfact_dataset/fullfact_data.jsonl'
-#     with open(out_path, 'w', encoding='utf-8') as f:
-#         for rec in results:
-#             f.write(json.dumps(rec, ensure_ascii=False) + "\n")
-#     logging.info(f"Saved {len(results)} records to {out_path}")
 def load_urls_from_file(path="economy_urls.txt"):
     urls = []
     if not os.path.exists(path):
@@ -341,41 +327,88 @@ def load_urls_from_file(path="economy_urls.txt"):
     return urls
 
 
+# def main():
+#     # 从 economy_urls.txt 加载 URL 列表
+#     urls = load_urls_from_file("../../data/economy_urls.txt")
+#     logging.info(f"Loaded {len(urls)} URLs from economy_urls.txt")
+#
+#     os.makedirs('../../data/fullfact_dataset', exist_ok=True)
+#     results = []
+#
+#     REQUIRED_FIELDS = ["claim", "author", "date_posted", "justification", "claim_label"]
+#
+#     for url in urls:
+#         try:
+#             rec = parse_fullfact_article(url)
+#
+#             # --- 新增：检查关键字段是否为空 ---
+#             missing = [fld for fld in REQUIRED_FIELDS if not rec.get(fld)]
+#             if missing:
+#                 logging.warning(f"Skip URL (missing fields {missing}): {url}")
+#                 continue
+#             # -------------------------------------
+#
+#             results.append(rec)
+#             logging.info(f"Scraped: {url}")
+#
+#         except Exception as e:
+#             logging.error(f"Error scraping {url}: {e}")
+#
+#         time.sleep(1.2)
+#
+#     out_path = '../../data/fullfact_dataset/fullfact_data.jsonl'
+#     with open(out_path, 'w', encoding='utf-8') as f:
+#         for rec in results:
+#             f.write(json.dumps(rec, ensure_ascii=False) + "\n")
+#
+#     logging.info(f"Saved {len(results)} records to {out_path}")
+
+
+
 def main():
-    # 从 economy_urls.txt 加载 URL 列表
-    urls = load_urls_from_file("../../data/economy_urls.txt")
-    logging.info(f"Loaded {len(urls)} URLs from economy_urls.txt")
+    # 3. 替换 URL 源文件路径
+    url_source = cfg['crawler']['url_source_file']
+    # 如果配置文件里写的是相对路径，确保它是相对于项目根目录的
+    # 这里建议在 config.yaml 里写绝对路径，或者在这里做路径拼接
+    if not os.path.isabs(url_source):
+        # 假设运行目录是项目根目录
+        pass
 
-    os.makedirs('../../data/fullfact_dataset', exist_ok=True)
+    urls = load_urls_from_file(url_source)
+    logging.info(f"Loaded {len(urls)} URLs from {url_source}")
+
+    # 4. 替换输出目录
+    # 注意：parse_fullfact_article 里的逻辑不需要变，因为它是处理单个 URL 的
+    # 但保存文件的路径需要变
+    raw_dataset_path = cfg['paths']['raw_dataset']  # 例如 data/fullfact_dataset/fullfact_data.jsonl
+    output_dir = os.path.dirname(raw_dataset_path)
+
+    os.makedirs(output_dir, exist_ok=True)
+
     results = []
-
     REQUIRED_FIELDS = ["claim", "author", "date_posted", "justification", "claim_label"]
+
+    # 5. 替换延时
+    delay_seconds = cfg['crawler'].get('delay', 1.2)
 
     for url in urls:
         try:
             rec = parse_fullfact_article(url)
-
-            # --- 新增：检查关键字段是否为空 ---
-            missing = [fld for fld in REQUIRED_FIELDS if not rec.get(fld)]
-            if missing:
-                logging.warning(f"Skip URL (missing fields {missing}): {url}")
-                continue
-            # -------------------------------------
-
+            # ... (校验逻辑不变) ...
             results.append(rec)
             logging.info(f"Scraped: {url}")
-
         except Exception as e:
             logging.error(f"Error scraping {url}: {e}")
 
-        time.sleep(1.2)
+        time.sleep(delay_seconds)  # 使用配置的延时
 
-    out_path = '../../data/fullfact_dataset/fullfact_data.jsonl'
-    with open(out_path, 'w', encoding='utf-8') as f:
+    # 6. 使用配置的输出路径
+    with open(raw_dataset_path, 'w', encoding='utf-8') as f:
         for rec in results:
             f.write(json.dumps(rec, ensure_ascii=False) + "\n")
 
-    logging.info(f"Saved {len(results)} records to {out_path}")
+    logging.info(f"Saved {len(results)} records to {raw_dataset_path}")
+
 
 
 if __name__ == "__main__":

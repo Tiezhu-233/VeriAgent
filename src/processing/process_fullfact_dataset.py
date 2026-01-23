@@ -6,11 +6,21 @@ import cv2
 import shutil
 from PIL import Image
 from io import BytesIO
+from src.utils.config_loader import load_config
 
-IMG_DIR = "../../data/blurred_images"
-JSON_PATH = "data/fullfact_dataset/fullfact_data_binary_filtered.jsonl"
+# 1. 加载配置
+cfg = load_config()
+
+# 2. 替换硬编码路径
+IMG_DIR = cfg['paths']['image_dir']             # data/blurred_images
+JSON_PATH = cfg['paths']['processed_dataset']   # 或者 raw_dataset，看您这步是处理哪个
 
 os.makedirs(IMG_DIR, exist_ok=True)
+
+# IMG_DIR = "../../data/blurred_images"
+# JSON_PATH = "data/fullfact_dataset/fullfact_data_binary_filtered.jsonl"
+
+
 
 ###############################################################
 # 1. 读取 JSON（用于修复 base64 图片）

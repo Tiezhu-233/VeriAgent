@@ -3,6 +3,7 @@ import json
 import torch
 from PIL import Image
 from torch.utils.data import Dataset
+from src.utils.config_loader import load_config
 from transformers import (
     InstructBlipProcessor,
     InstructBlipForConditionalGeneration,
@@ -16,15 +17,32 @@ from peft import (
     prepare_model_for_kbit_training
 )
 
-# =================配置参数=================
-BASE_PATH = "/mnt/scratch/users/sgrma10/tmp/pycharm_project_487"
-TRAIN_PATH = f"{BASE_PATH}/InstructBlip/train.jsonl"
-VAL_PATH = f"{BASE_PATH}/InstructBlip/val.jsonl"
-IMAGE_ROOT_PATH = BASE_PATH
-MODEL_ID = "Salesforce/instructblip-vicuna-7b"
-OUTPUT_DIR = f"{BASE_PATH}/output/instructblip-finetuned"
+# =================配置参数 (替换为 Config)=================
+cfg = load_config()
 
-MAX_LENGTH = 512
+# 1. 路径配置
+# 移除 BASE_PATH，直接使用相对路径或 Config 中的绝对路径
+TRAIN_PATH = os.path.join(cfg['paths']['instructblip_data_dir'], "train.jsonl")
+VAL_PATH = os.path.join(cfg['paths']['instructblip_data_dir'], "val.jsonl")
+
+# 图片根目录通常是 data_root 或者 image_dir 的上级，根据您的 dataset 里的 "image" 字段是相对哪里而言
+# 假设 dataset 里的 image 是 "data/blurred_images/xxx.png"，那么 root 应该是 "." (当前项目根目录)
+IMAGE_ROOT_PATH = "."
+
+MODEL_ID = cfg['train']['base_model']
+OUTPUT_DIR = cfg['paths']['output_dir']
+
+MAX_LENGTH = cfg['processing']['max_text_length']
+
+# =================配置参数=================
+# BASE_PATH = "/mnt/scratch/users/sgrma10/tmp/pycharm_project_487"
+# TRAIN_PATH = f"{BASE_PATH}/InstructBlip/train.jsonl"
+# VAL_PATH = f"{BASE_PATH}/InstructBlip/val.jsonl"
+# IMAGE_ROOT_PATH = BASE_PATH
+# MODEL_ID = "Salesforce/instructblip-vicuna-7b"
+# OUTPUT_DIR = f"{BASE_PATH}/output/instructblip-finetuned"
+#
+# MAX_LENGTH = 512
 
 
 # =================数据处理类=================
@@ -159,15 +177,23 @@ def main():
 
     model.config.use_cache = False
 
+    # peft_config = LoraConfig(
+    #     r=16,
+    #     lora_alpha=32,
+    #     lora_dropout=0.05,
+    #     bias="none",
+    #     target_modules=["q_proj", "k_proj", "v_proj", "o_proj"],
+    #     task_type="CAUSAL_LM"
+    # )
+    # 2. LoRA 配置 (从 Config 读取)
     peft_config = LoraConfig(
-        r=16,
-        lora_alpha=32,
-        lora_dropout=0.05,
+        r=cfg['train']['lora']['r'],
+        lora_alpha=cfg['train']['lora']['alpha'],
+        lora_dropout=cfg['train']['lora']['dropout'],
         bias="none",
-        target_modules=["q_proj", "k_proj", "v_proj", "o_proj"],
+        target_modules=cfg['train']['lora']['target_modules'],
         task_type="CAUSAL_LM"
     )
-
     model = prepare_model_for_kbit_training(model)
     model = get_peft_model(model, peft_config)
 
@@ -187,20 +213,37 @@ def main():
     train_dataset = ClaimsDataset(TRAIN_PATH, IMAGE_ROOT_PATH, processor)
     val_dataset = ClaimsDataset(VAL_PATH, IMAGE_ROOT_PATH, processor)
 
+    # training_args = TrainingArguments(
+    #     output_dir=OUTPUT_DIR,
+    #     per_device_train_batch_size=2,
+    #     per_device_eval_batch_size=2,
+    #     gradient_accumulation_steps=4,
+    #     num_train_epochs=3,
+    #     learning_rate=2e-4,
+    #     logging_steps=10,
+    #     fp16=True,
+    #     save_strategy="epoch",
+    #     evaluation_strategy="epoch",
+    #     save_total_limit=2,
+    #     remove_unused_columns=False,
+    #     dataloader_num_workers=4,
+    #     report_to="tensorboard"
+    # )
+    # 3. 训练参数 (从 Config 读取)
     training_args = TrainingArguments(
         output_dir=OUTPUT_DIR,
-        per_device_train_batch_size=2,
-        per_device_eval_batch_size=2,
-        gradient_accumulation_steps=4,
-        num_train_epochs=3,
-        learning_rate=2e-4,
+        per_device_train_batch_size=cfg['train']['batch_size'],
+        per_device_eval_batch_size=cfg['train']['batch_size'],
+        gradient_accumulation_steps=4,  # 也可以放入 config
+        num_train_epochs=cfg['train']['num_epochs'],
+        learning_rate=float(cfg['train']['learning_rate']),  # 确保转化为浮点数
         logging_steps=10,
-        fp16=True,
+        fp16=(cfg['train']['mixed_precision'] == "fp16"),
         save_strategy="epoch",
         evaluation_strategy="epoch",
         save_total_limit=2,
         remove_unused_columns=False,
-        dataloader_num_workers=4,
+        dataloader_num_workers=cfg['train']['num_workers'],
         report_to="tensorboard"
     )
 
