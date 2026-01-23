@@ -68,22 +68,49 @@ def run_download_images():
 
 def run_process():
     """
-    对应: python src/processing/process_fullfact_dataset.py
+    对应: python src/processing/process_image.py
     功能: 读取 fullfact_data.jsonl 并进行初步清洗/图片修复
     """
     try:
-        # 注意：根据你的代码，process_fullfact_dataset.py 的入口函数是 repair_all
-        from src.processing.process_fullfact_dataset import repair_all
+        # 注意：根据你的代码，process_image.py 的入口函数是 repair_all
+        from src.processing.process_image import repair_all
         print("🛠️ [Step 3] Starting Dataset Processing (Parsing & Image Repair)...")
         repair_all()
     except ImportError:
-        print("❌ Error: Could not import 'src.processing.process_fullfact_dataset'.")
+        print("❌ Error: Could not import 'src.processing.process_image'.")
     except AttributeError:
-        print("❌ Error: Could not find function 'repair_all' in process_fullfact_dataset.py.")
+        print("❌ Error: Could not find function 'repair_all' in process_image.py.")
     except Exception as e:
         print(f"❌ Execution Error: {e}")
 
+def run_normalize_labels():
+    """
+    对应: python src/processing/label_normalize.py
+    功能: 解析 JSON 并生成二分类标签 (binary_label)
+    注意：此步骤通常可以替代 run_parse，因为它同时也完成了 JSONL 的解析和输出
+    """
+    try:
+        from src.processing.label_normalize import main as normalize_main
+        print("🏷️ [Step 2.6] Normalizing Labels & Parsing...")
+        normalize_main()
+    except ImportError:
+        print("❌ Error: Could not import 'src.processing.label_normalize'.")
+    except Exception as e:
+        print(f"❌ Execution Error: {e}")
 
+def run_filter():
+    """
+    对应: python src/processing/filter.py
+    功能: 过滤掉没有图片的记录
+    """
+    try:
+        from src.processing.filter import main as filter_main
+        print("🔍 [Step 2.7] Filtering Records Without Images...")
+        filter_main()
+    except ImportError:
+        print("❌ Error: Could not import 'src.processing.filter'.")
+    except Exception as e:
+        print(f"❌ Execution Error: {e}")
 
 
 # ==========================================
@@ -98,13 +125,15 @@ def main():
     # 定义支持的命令
     parser.add_argument(
         'task',
-        choices=['fetch_urls', 'spider', 'parse', 'download_images', 'process'],
+        choices=['fetch_urls', 'spider', 'parse', 'download_images', 'process_image','normalize_labels', 'filter'],
         help="Choose a task to run:\n"
-             "  fetch_urls:      Get all article links\n"
-             "  spider:          Download article content\n"
-             "  parse:           Convert raw JSON to JSONL\n"
-             "  download_images: Download images from parsed dataset\n"
-             "  process:         Clean data and repair images (process_fullfact_dataset.py)"
+             "  fetch_urls:       Get all article links\n"
+             "  spider:           Download article content\n"
+             "  parse:            Convert raw JSON to JSONL (Basic)\n"
+             "  download_images:  Download images from parsed dataset\n"
+             "  process_image:          Repair and process images  (process_image.py)"
+             "  normalize_labels: Convert raw JSON to JSONL AND add binary labels (Recommended)\n"
+            "  filter:           Filter out records without images"
     )
 
     args = parser.parse_args()
@@ -118,10 +147,12 @@ def main():
         run_parse()
     elif args.task == 'download_images':
         run_download_images()
-    elif args.task == 'process':
+    elif args.task == 'process_image':
         run_process()
+    elif args.task == 'normalize_labels':
+        run_normalize_labels()
     elif args.task == 'filter':
-        run_process()
+        run_filter()
     else:
         parser.print_help()
 

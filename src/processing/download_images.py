@@ -47,7 +47,7 @@ def download_image(url, save_path, headers):
     try:
         # 处理 Base64 图片
         if url.startswith("data:image"):
-            # 简单的 Base64 处理，更复杂的处理已在 process_fullfact_dataset.py 中实现
+            # 简单的 Base64 处理，更复杂的处理已在 process_image.py 中实现
             # 这里我们尝试直接保存，或者解码
             try:
                 head, context = url.split(",", 1)
@@ -135,7 +135,7 @@ def main():
                     continue
 
                 # 构建文件名: raw_{claim_id}_{index}.png
-                # 注意：process_fullfact_dataset.py 里的 repair 逻辑期望文件名包含 raw_ 和 .png
+                # 注意：process_image.py 里的 repair 逻辑期望文件名包含 raw_ 和 .png
                 filename = f"raw_{claim_id}_{idx}.png"
                 save_path = os.path.join(image_dir, filename)
 

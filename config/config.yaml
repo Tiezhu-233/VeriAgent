@@ -6,8 +6,12 @@ paths:
   data_root: "./data"
   # 原始数据集位置
   raw_dataset: "./data/fullfact_dataset/fullfact_data_full.jsonl"
-  # 清洗后的数据集位置
+  # 转成jsonl后数据集位置
   processed_dataset: "./data/fullfact_dataset/parsed_full.jsonl"
+  #过滤(没有图片)之后数据集位置
+  filtered_dataset: "./data/fullfact_dataset/filtered_full.jsonl"
+  # 标签处理后数据集位置
+  label_processed_dataset: "./data/fullfact_dataset/labeled_processed_full.jsonl"
   # 图片存放目录
   image_dir: "./data/blurred_images_full"
   # 训练/验证/测试集划分输出目录
