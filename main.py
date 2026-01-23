@@ -38,6 +38,33 @@ def run_spider():
     except Exception as e:
         print(f"❌ Execution Error: {e}")
 
+def run_parse():
+    """
+    对应: python src/utils/parse_fullfact_jsonl.py
+    功能: 将原始的多行 JSON 转换为标准的单行 JSONL 格式
+    """
+    try:
+        from src.processing.parse_fullfact_jsonl import main as parse_main
+        print("🧹 [Step 2.5] Parsing Raw JSON Data...")
+        parse_main()
+    except ImportError:
+        print("❌ Error: Could not import 'src.utils.parse_fullfact_jsonl'.")
+    except Exception as e:
+        print(f"❌ Execution Error: {e}")
+
+def run_download_images():
+    """
+    对应: python src/processing/download_images.py
+    功能: 根据 parsed_full.jsonl 下载图片
+    """
+    try:
+        from src.processing.download_images import main as download_main
+        print("🖼️ [Step 2.8] Starting Image Downloader...")
+        download_main()
+    except ImportError:
+        print("❌ Error: Could not import 'src.processing.download_images'. Ensure the file exists.")
+    except Exception as e:
+        print(f"❌ Execution Error: {e}")
 
 def run_process():
     """
@@ -56,19 +83,7 @@ def run_process():
     except Exception as e:
         print(f"❌ Execution Error: {e}")
 
-def run_parse():
-    """
-    对应: python src/utils/parse_fullfact_jsonl.py
-    功能: 将原始的多行 JSON 转换为标准的单行 JSONL 格式
-    """
-    try:
-        from src.processing.parse_fullfact_jsonl import main as parse_main
-        print("🧹 [Step 2.5] Parsing Raw JSON Data...")
-        parse_main()
-    except ImportError:
-        print("❌ Error: Could not import 'src.utils.parse_fullfact_jsonl'.")
-    except Exception as e:
-        print(f"❌ Execution Error: {e}")
+
 
 
 # ==========================================
@@ -83,11 +98,13 @@ def main():
     # 定义支持的命令
     parser.add_argument(
         'task',
-        choices=['fetch_urls', 'spider', 'process', 'parse'],
+        choices=['fetch_urls', 'spider', 'parse', 'download_images', 'process'],
         help="Choose a task to run:\n"
-             "  fetch_urls: Get all article links\n"
-             "  spider:     Download article content\n"
-             "  process:    Clean data and repair images (process_fullfact_dataset.py)"
+             "  fetch_urls:      Get all article links\n"
+             "  spider:          Download article content\n"
+             "  parse:           Convert raw JSON to JSONL\n"
+             "  download_images: Download images from parsed dataset\n"
+             "  process:         Clean data and repair images (process_fullfact_dataset.py)"
     )
 
     args = parser.parse_args()
@@ -99,7 +116,11 @@ def main():
         run_spider()
     elif args.task == 'parse':
         run_parse()
+    elif args.task == 'download_images':
+        run_download_images()
     elif args.task == 'process':
+        run_process()
+    elif args.task == 'filter':
         run_process()
     else:
         parser.print_help()

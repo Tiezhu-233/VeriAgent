@@ -12,8 +12,8 @@ from src.utils.config_loader import load_config
 cfg = load_config()
 
 # 2. 替换硬编码路径
-IMG_DIR = cfg['paths']['image_dir']             # data/blurred_images_economy
-JSON_PATH = cfg['paths']['processed_dataset']   # 或者 raw_dataset，看这步是处理哪个
+IMG_DIR = cfg['paths']['image_dir']
+JSON_PATH = cfg['paths']['processed_dataset']
 
 os.makedirs(IMG_DIR, exist_ok=True)
 
