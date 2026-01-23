@@ -314,7 +314,7 @@ def parse_fullfact_article(url: str) -> dict:
 
     return out
 
-def load_urls_from_file(path="economy_urls.txt"):
+def load_urls_from_file(path=str) -> list:
     urls = []
     if not os.path.exists(path):
         logging.error(f"URL list file not found: {path}")

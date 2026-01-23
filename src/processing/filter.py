@@ -1,7 +1,9 @@
+"""过滤 FullFact 数据集，保留 image_data 非空的条目"""
 import json
 
 input_path = "../../data/fullfact_dataset/fullfact_data_binary.jsonl"
 output_path = "data/fullfact_dataset/fullfact_data_binary_filtered.jsonl"
+
 
 
 def parse_multiline_json_objects(text):

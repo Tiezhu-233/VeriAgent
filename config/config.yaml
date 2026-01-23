@@ -5,7 +5,7 @@ paths:
   # 数据根目录
   data_root: "./data"
   # 原始数据集位置
-  raw_dataset: "./data/fullfact_dataset/fullfact_data.jsonl"
+  raw_dataset: "./data/fullfact_dataset/fullfact_data_full.jsonl"
   # 清洗后的数据集位置
   processed_dataset: "./data/fullfact_dataset/parsed.jsonl"
   # 图片存放目录
@@ -22,7 +22,7 @@ paths:
 # ========================
 crawler:
   # 目标 URL 列表文件
-  url_source_file: "./data/economy_urls.txt"
+  url_source_file: "./data/all_urls.txt"
   # 请求间隔 (秒)，防止被封 IP
   delay: 1.5
   # 浏览器 User-Agent
