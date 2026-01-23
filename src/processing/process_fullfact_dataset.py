@@ -7,7 +7,7 @@ import shutil
 from PIL import Image
 from io import BytesIO
 
-IMG_DIR = "data/blurred_images"
+IMG_DIR = "../../data/blurred_images"
 JSON_PATH = "data/fullfact_dataset/fullfact_data_binary_filtered.jsonl"
 
 os.makedirs(IMG_DIR, exist_ok=True)
