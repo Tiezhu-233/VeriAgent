@@ -1,0 +1,80 @@
+# ========================
+# 1. 路径配置 (Paths)
+# ========================
+paths:
+  # 数据根目录
+  data_root: "./data"
+  # 原始数据集位置
+  raw_dataset: "./data/fullfact_dataset/fullfact_data.jsonl"
+  # 清洗后的数据集位置
+  processed_dataset: "./data/fullfact_dataset/parsed.jsonl"
+  # 图片存放目录
+  image_dir: "./data/blurred_images"
+  # 训练/验证/测试集划分输出目录
+  instructblip_data_dir: "./InstructBlip"
+
+  # 模型保存/日志输出目录
+  output_dir: "./output/checkpoints"
+  log_dir: "./output/logs"
+
+# ========================
+# 2. 爬虫配置 (Crawler)
+# ========================
+crawler:
+  # 目标 URL 列表文件
+  url_source_file: "./data/economy_urls.txt"
+  # 请求间隔 (秒)，防止被封 IP
+  delay: 1.5
+  # 浏览器 User-Agent
+  user_agent: "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7)..."
+  # 超时设置
+  timeout: 30
+
+# ========================
+# 3. 数据处理配置 (Processing)
+# ========================
+processing:
+  # 图片模糊处理参数 (参考 image_utils.py)
+  image_resize: [224, 224]
+  # 文本截断长度
+  max_text_length: 512
+  # 数据集划分比例
+  split_ratio:
+    train: 0.8
+    val: 0.1
+    test: 0.1
+
+  # LLM 推理提取配置 (参考 extract_core_reasoning_llm.py)
+  llm_reasoning:
+    provider: "openai" # 或 "azure", "local"
+    model_name: "gpt-4-turbo"
+    temperature: 0.7
+    # 注意：API Key 不要直接写在这里，建议用环境变量，详见下文
+
+# ========================
+# 4. 模型训练配置 (InstructBLIP)
+# ========================
+train:
+  # 预训练模型路径 (HuggingFace ID 或 本地路径)
+  base_model: "Salesforce/instructblip-vicuna-7b"
+
+  # 训练超参数
+  seed: 42
+  batch_size: 4
+  learning_rate: 2e-5
+  num_epochs: 5
+  warmup_steps: 100
+  weight_decay: 0.05
+
+  # 硬件设置
+  device: "cuda" # 或 "cpu", "mps"
+  num_workers: 4 # DataLoader 线程数
+  mixed_precision: "fp16" # 混合精度训练，节省显存
+
+  # LoRA / Q-LoRA 微调设置 (如果显存不够)
+  lora:
+    enabled: true
+    r: 8
+    alpha: 16
+    dropout: 0.05
+    target_modules: ["q_proj", "v_proj"]

@@ -2,11 +2,14 @@ import json
 import openai
 from tqdm import tqdm
 from src.utils.parse_fullfact_jsonl import parse_multiline_json
+import os
+from dotenv import load_dotenv # 需要 pip install python-dotenv
 
+load_dotenv() # 加载 .env 文件
 # ----------------------------
 # 1. 配置
 # ----------------------------
-openai.api_key = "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"
+api_key = os.getenv("OPENAI_API_KEY")
 MODEL_NAME = "gpt-4o-mini"
 
 # ----------------------------
@@ -15,7 +18,7 @@ MODEL_NAME = "gpt-4o-mini"
 PROMPT_TEMPLATE = """
 You are a fact-checking assistant.
 
-Extract **3–6 Core Reasoning Sentences** from the justification text.
+Extract 3–6 Core Reasoning Sentences** from the justification text.
 
 Requirements:
 - Keep only factual reasoning that supports why the claim is true/false.
@@ -31,7 +34,7 @@ JUSTIFICATION:
 """
 
 # ----------------------------
-# 3. LLM 抽取函数（已修复）
+# 3. LLM 抽取函数
 # ----------------------------
 def extract_core_reasoning_llm(justification: str):
     prompt = PROMPT_TEMPLATE.format(content=justification)

@@ -1,2 +1,69 @@
-.venv/
+# ==========================
+# 1. Python 标准忽略文件
+# ==========================
+# 字节码文件
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 虚拟环境 (名称可能是 venv, env, .venv 等)
 venv/
+env/
+.env
+.venv/
+
+# 分发与构建文件
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# ==========================
+# 2. 项目特定数据 (Crucial)
+# ==========================
+# [重点] 忽略数据集文件，避免仓库体积过大
+# 您的项目中存在大量的 .jsonl 文件，这些不应提交
+*.jsonl
+
+# [重点] 忽略图像数据文件夹
+# data/blurred_images 下有大量 png/jpg，必须忽略
+data/blurred_images/
+# 如果根目录下也有图片，建议忽略常见图片格式（除非是 UI 图标）
+*.png
+*.jpg
+*.jpeg
+
+# 忽略具体的数据集文件夹
+data/fullfact_dataset/
+
+# 忽略 InstructBlip 目录下的训练/测试数据
+InstructBlip/train.jsonl
+InstructBlip/val.jsonl
+InstructBlip/test.jsonl
+InstructBlip/instructblip_fullfact.jsonl
+
+# ==========================
+# 3. 模型文件 (深度学习必备)
+# ==========================
+# 忽略大模型权重文件，这些通常几个 GB，Git 无法上传
+*.pth
+*.pt
+*.bin
+*.ckpt
+*.h5
+*.onnx
+
+# ==========================
+# 4. IDE 与 系统文件
+# ==========================
+# JetBrains (PyCharm)
+.idea/
+
+# VS Code
+.vscode/
+
+# Mac OS
+.DS_Store
+
+# Windows
+Thumbs.db
