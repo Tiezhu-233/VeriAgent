@@ -1,7 +1,7 @@
 import json
 
-input_path = "fullfact_dataset/fullfact_data_binary.jsonl"
-output_path = "fullfact_dataset/fullfact_data_binary_filtered.jsonl"
+input_path = "../../data/fullfact_dataset/fullfact_data_binary.jsonl"
+output_path = "data/fullfact_dataset/fullfact_data_binary_filtered.jsonl"
 
 
 def parse_multiline_json_objects(text):

@@ -343,10 +343,10 @@ def load_urls_from_file(path="economy_urls.txt"):
 
 def main():
     # 从 economy_urls.txt 加载 URL 列表
-    urls = load_urls_from_file("economy_urls.txt")
+    urls = load_urls_from_file("../../data/economy_urls.txt")
     logging.info(f"Loaded {len(urls)} URLs from economy_urls.txt")
 
-    os.makedirs('../fullfact_dataset', exist_ok=True)
+    os.makedirs('../../data/fullfact_dataset', exist_ok=True)
     results = []
 
     REQUIRED_FIELDS = ["claim", "author", "date_posted", "justification", "claim_label"]
@@ -370,7 +370,7 @@ def main():
 
         time.sleep(1.2)
 
-    out_path = '../fullfact_dataset/fullfact_data.jsonl'
+    out_path = '../../data/fullfact_dataset/fullfact_data.jsonl'
     with open(out_path, 'w', encoding='utf-8') as f:
         for rec in results:
             f.write(json.dumps(rec, ensure_ascii=False) + "\n")

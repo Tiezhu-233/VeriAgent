@@ -1,6 +1,6 @@
 import json
 import random
-from parse_fullfact_jsonl import parse_multiline_json
+from src.utils.parse_fullfact_jsonl import parse_multiline_json
 
 # ========================
 # 路径（按你提供的设置）

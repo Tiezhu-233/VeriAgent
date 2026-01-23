@@ -70,7 +70,7 @@ def crawl_economy_urls():
         time.sleep(1)
 
     # 保存结果
-    with open("economy_urls.txt", "w", encoding="utf-8") as f:
+    with open("../../data/economy_urls.txt", "w", encoding="utf-8") as f:
         for u in all_urls:
             f.write(u + "\n")
 

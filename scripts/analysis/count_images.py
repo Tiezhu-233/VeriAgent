@@ -1,6 +1,6 @@
 import os
 
-IMG_DIR = "blurred_images"
+IMG_DIR = "../../data/blurred_images"
 
 raw_files = set()
 blur_files = set()

@@ -1,7 +1,7 @@
 import json
 import openai
 from tqdm import tqdm
-from parse_fullfact_jsonl import parse_multiline_json
+from src.utils.parse_fullfact_jsonl import parse_multiline_json
 
 # ----------------------------
 # 1. 配置
@@ -105,6 +105,6 @@ def process_file(input_path, output_path):
 # ----------------------------
 if __name__ == "__main__":
     process_file(
-        "../../fullfact_dataset/fullfact_data_blurred.jsonl",
+        "../../data/fullfact_dataset/fullfact_data_blurred.jsonl",
         "fullfact_dataset/fullfact_with_reasoning.jsonl"
     )

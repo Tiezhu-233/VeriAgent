@@ -41,4 +41,4 @@ def save_jsonl(list_obj, out_path):
 if __name__ == "__main__":
     data = parse_multiline_json("fullfact_dataset/fullfact_data_binary_filtered.jsonl")
     print("Parsed:", len(data))
-    save_jsonl(data, "fullfact_dataset/parsed.jsonl")
+    save_jsonl(data, "../../data/fullfact_dataset/parsed.jsonl")

@@ -7,8 +7,8 @@ import shutil
 from PIL import Image
 from io import BytesIO
 
-IMG_DIR = "blurred_images"
-JSON_PATH = "fullfact_dataset/fullfact_data_binary_filtered.jsonl"
+IMG_DIR = "data/blurred_images"
+JSON_PATH = "data/fullfact_dataset/fullfact_data_binary_filtered.jsonl"
 
 os.makedirs(IMG_DIR, exist_ok=True)
 
@@ -95,7 +95,7 @@ def is_valid_image(path):
 ###############################################################
 # 5. 重新生成 blur_ 文件（强制保证配对）
 ###############################################################
-from data_cleaning.image.blur_truth_label import blur_truth_label
+from src.processing.image_utils import blur_truth_label
 
 def regenerate_blur(raw_path, blur_path):
     img = cv2.imread(raw_path)

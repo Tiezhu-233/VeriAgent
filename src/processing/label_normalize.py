@@ -62,6 +62,6 @@ def parse_multiline_json(in_path, out_path):
 
 if __name__ == "__main__":
     parse_multiline_json(
-        "../../fullfact_dataset/fullfact_data.jsonl",
+        "../../data/fullfact_dataset/fullfact_data.jsonl",
         "fullfact_dataset/fullfact_data_binary.jsonl"
     )

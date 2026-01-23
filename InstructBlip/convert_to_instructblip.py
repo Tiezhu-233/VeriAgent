@@ -1,5 +1,5 @@
 import json
-from parse_fullfact_jsonl import parse_multiline_json
+from src.utils.parse_fullfact_jsonl import parse_multiline_json
 
 INPUT_JSON = "fullfact_dataset/fullfact_data_blurred.jsonl"
 OUTPUT_JSONL = "InstructBlip/instructblip_fullfact.jsonl"
