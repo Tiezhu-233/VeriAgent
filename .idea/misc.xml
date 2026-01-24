@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<project version="4">
-  <component name="Black">
-    <option name="sdkName" value="Python 3.8" />
-  </component>
-  <component name="ProjectRootManager" version="2" project-jdk-name="Remote Python 3.12.11 (sftp://sgrma10@barklaviz2.liv.ac.uk:22/users/sgrma10/.virtualenvs/pythonProject/bin/python)" project-jdk-type="Python SDK" />
-</project>
