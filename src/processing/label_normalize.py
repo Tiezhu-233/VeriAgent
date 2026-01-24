@@ -146,7 +146,7 @@ def parse_multiline_json(in_path, out_path):
                 buffer = []  # reset
 
     fout.close()
-    logging.info(f"✅ Processed {count} items. Saved to {out_path}")
+    logging.info(f" Processed {count} items. Saved to {out_path}")
 
 
 def main():

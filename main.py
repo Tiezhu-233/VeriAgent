@@ -112,6 +112,20 @@ def run_filter():
     except Exception as e:
         print(f"❌ Execution Error: {e}")
 
+def run_extract_reasoning():
+    """
+    对应: python src/processing/extract_core_reasoning_llm.py
+    功能: 使用 LLM 提取核心推理过程
+    """
+    try:
+        from src.processing.extract_core_reasoning_llm import main as extract_main
+        print("🤖 [Step 4] Extracting Core Reasoning with LLM...")
+        extract_main()
+    except ImportError:
+        print("❌ Error: Could not import 'src.processing.extract_core_reasoning_llm'.")
+    except Exception as e:
+        print(f"❌ Execution Error: {e}")
+
 
 # ==========================================
 # 3. 主入口逻辑
@@ -125,7 +139,7 @@ def main():
     # 定义支持的命令
     parser.add_argument(
         'task',
-        choices=['fetch_urls', 'spider', 'parse', 'download_images', 'process_image','normalize_labels', 'filter'],
+        choices=['fetch_urls', 'spider', 'parse', 'download_images', 'process_image','normalize_labels', 'filter','extract_reasoning'],
         help="Choose a task to run:\n"
              "  fetch_urls:       Get all article links\n"
              "  spider:           Download article content\n"
@@ -143,20 +157,25 @@ def main():
         run_fetch_urls()
     elif args.task == 'spider':
         run_spider()
+    #得到fullfact_data_full.jsonl
     elif args.task == 'parse':
         run_parse()
+    #得到parsed_full.jsonl
     elif args.task == 'filter':
         run_filter()
-    elif args.task == 'normalize_labels':
-        run_normalize_labels()
+    #得到parsed_full_filterd.jsonl
     elif args.task == 'download_images':
         run_download_images()
     elif args.task == 'process_image':
         run_process()
+    #得到fullfact_data_image_processed.jsonl 和 修复图片
+
+    elif args.task == 'extract_reasoning':
+        run_extract_reasoning()
+    #得到 fullfact_with_reasoning_full.jsonl
     elif args.task == 'normalize_labels':
         run_normalize_labels()
-    elif args.task == 'filter':
-        run_filter()
+    #得到labeled_process_full.jsonl
     else:
         parser.print_help()
 

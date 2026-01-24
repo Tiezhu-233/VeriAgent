@@ -8,12 +8,16 @@ paths:
   raw_dataset: "./data/fullfact_dataset/fullfact_data_full.jsonl"
   # 转成jsonl后数据集位置
   processed_dataset: "./data/fullfact_dataset/parsed_full.jsonl"
-  #过滤(没有图片)之后数据集位置
-  filtered_dataset: "./data/fullfact_dataset/filtered_full.jsonl"
-  # 标签处理后数据集位置
-  label_processed_dataset: "./data/fullfact_dataset/labeled_processed_full.jsonl"
   # 图片存放目录
   image_dir: "./data/blurred_images_full"
+  #过滤(没有图片)之后数据集位置
+  filtered_dataset: "./data/fullfact_dataset/parsed_full_filtered.jsonl"
+  #图片处理后数据集位置
+  image_processed_dataset: "./data/fullfact_dataset/full_fact_image_processed.jsonl"
+  # LLM推理后数据集位置
+  llm_processed_dataset: "./data/fullfact_dataset/fullfact_with_reasoning.jsonl"
+  # true/false标签处理后数据集位置
+  label_processed_dataset: "./data/fullfact_dataset/labeled_processed_full.jsonl"
   # 训练/验证/测试集划分输出目录
   instructblip_data_dir: "./InstructBlip"
 
@@ -51,9 +55,9 @@ processing:
   # LLM 推理提取配置 (参考 extract_core_reasoning_llm.py)
   llm_reasoning:
     provider: "openai" # 或 "azure", "local"
-    model_name: "gpt-4-turbo"
-    temperature: 0.7
-    # 注意：API Key 不要直接写在这里，建议用环境变量，详见下文
+    model_name: "gpt-4o-mini"
+    temperature: 0.2
+
 
 # ========================
 # 4. 模型训练配置 (InstructBLIP)

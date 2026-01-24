@@ -3,7 +3,7 @@ from collections import Counter, defaultdict
 import re
 from datetime import datetime
 
-INPUT_JSONL = "data/fullfact_dataset/parsed_full.jsonl"   # 修改为你的路径
+INPUT_JSONL = "data/fullfact_dataset/full_fact_image_processed.jsonl"   # 修改为你的路径
 
 
 # -----------------------------
