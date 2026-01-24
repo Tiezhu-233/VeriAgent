@@ -55,3 +55,35 @@ tiezhun-fyp/
 ├── main.py                   # Main CLI entry point
 ├── requirements.txt          # Project dependencies
 └── README.md                 # Documentation
+
+## Installation
+
+It is recommended to use Conda to create an isolated environment:
+
+1.  **Create Environment**
+    ```bash
+    conda create -n fyp python=3.10
+    conda activate fyp
+    ```
+
+2.  **Install Dependencies**
+    ```bash
+    pip install -r requirements.txt
+    ```
+    *Note: Ensure you install the correct version of PyTorch for your CUDA version.*
+
+3.  **Configure API Keys (Optional)**
+    If running the reasoning extraction step (`extract_reasoning`), ensure your OpenAI API Key is set in your environment variables or configuration.
+
+---
+
+## Configuration
+
+All key parameters are defined in `config/config.yaml`. Please check the following before running:
+
+* **Paths (`paths`)**: Verify `data_root` and the output paths for `.jsonl` files.
+* **Crawler (`crawler`)**: Adjust `delay` (request interval) and `user_agent` to avoid blocking.
+* **Training (`train`)**: Define `batch_size`, `learning_rate`, `base_model` (default: `Salesforce/instructblip-vicuna-7b`), and LoRA settings.
+
+---
+
