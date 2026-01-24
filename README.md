@@ -1,6 +1,4 @@
-Below is a cleaned and correctly nested Markdown version. Key fixes: closed the `Project Structure` code block, restored proper section boundaries, standardized lists, and added missing sections referenced in the Table of Contents (as placeholders you can fill later).
 
-````markdown
 # FullFact Multimodal Fact-Checking Project
 
 [![License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
