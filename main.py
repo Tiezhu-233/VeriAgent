@@ -169,13 +169,13 @@ def main():
     elif args.task == 'process_image':
         run_process()
     #得到fullfact_data_image_processed.jsonl 和 修复图片
-
-    elif args.task == 'extract_reasoning':
-        run_extract_reasoning()
-    #得到 fullfact_with_reasoning_full.jsonl
     elif args.task == 'normalize_labels':
         run_normalize_labels()
     #得到labeled_process_full.jsonl
+    elif args.task == 'extract_reasoning':
+        run_extract_reasoning()
+    #得到 fullfact_with_reasoning_full.jsonl
+
     else:
         parser.print_help()
 

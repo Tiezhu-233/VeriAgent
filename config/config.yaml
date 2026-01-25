@@ -14,10 +14,10 @@ paths:
   filtered_dataset: "./data/fullfact_dataset/parsed_full_filtered.jsonl"
   #图片处理后数据集位置
   image_processed_dataset: "./data/fullfact_dataset/full_fact_image_processed.jsonl"
-  # LLM推理后数据集位置
-  llm_processed_dataset: "./data/fullfact_dataset/fullfact_with_reasoning.jsonl"
   # true/false标签处理后数据集位置
   label_processed_dataset: "./data/fullfact_dataset/labeled_processed_full.jsonl"
+  # LLM推理后数据集位置
+  llm_processed_dataset: "./data/fullfact_dataset/fullfact_with_reasoning.jsonl"
   # 训练/验证/测试集划分输出目录
   instructblip_data_dir: "./InstructBlip"
 
