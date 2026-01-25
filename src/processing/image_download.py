@@ -87,8 +87,8 @@ def main():
         return
 
     # 2. 获取路径配置
-    input_file = cfg['paths']['processed_dataset']  # ./data/fullfact_dataset/parsed_full.jsonl
-    image_dir = cfg['paths']['image_dir']  # ./data/blurred_images_full
+    input_file = cfg['paths']['filtered_dataset']
+    image_dir = cfg['paths']['image_dir']
 
     # 爬虫配置
     user_agent = cfg['crawler'].get('user_agent', "Mozilla/5.0")

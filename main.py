@@ -166,6 +166,7 @@ def main():
     #得到parsed_full_filterd.jsonl
     elif args.task == 'download_images':
         run_download_images()
+    #得到fullfact_data_image.jsonl 和 下载图片
     elif args.task == 'process_image':
         run_process()
     #得到fullfact_data_image_processed.jsonl 和 修复图片
