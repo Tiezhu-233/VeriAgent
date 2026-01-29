@@ -144,10 +144,12 @@ def main():
              "  fetch_urls:       Get all article links\n"
              "  spider:           Download article content\n"
              "  parse:            Convert raw JSON to JSONL (Basic)\n"
+             "  filter:           Filter out records without images"
              "  download_images:  Download images from parsed dataset\n"
              "  process_image:          Repair and process images  (image_process.py)"
              "  normalize_labels: Convert raw JSON to JSONL AND add binary labels (Recommended)\n"
-            "  filter:           Filter out records without images"
+             "  extract_reasoning: Extract core reasoning using LLM\n"
+
     )
 
     args = parser.parse_args()

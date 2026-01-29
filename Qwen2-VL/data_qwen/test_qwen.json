@@ -1,0 +1,3590 @@
+[
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_53764a1fef0a5820b079fc161343d3dcd67dea9950ef780e66cde22d35715827_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: Private hospitals can register as a charity saving them up to 80% on their business rates.\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "True. The NHS does have to pay business rates on its properties, while private hospitals that are registered as charities can save up to 80% on that particular tax. A business rates company projected that the bill for NHS hospitals in England and Wales could increase by 21%, but it may now be closer to 24% higher in 2019/20 than 2016/17. The government stated in early 2017 it had 'no plans' to exempt NHS hospitals from business rate payments. Altus Group projects that the 2019/20 bill for NHS hospitals will be £386 million, representing a rise of around 24% compared to what hospitals would have paid in 2016/17. Charities in England and Wales are allowed to make a profit from selling goods and services, and private hospitals registered as charities can apply for charitable business rate relief of up to 80%."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_556c29a19b70d236c8ac1f1eb50790d7b076bba151dd1ca425ef413c7f9bd703_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: Reoffending: 'doggedly high' or actually falling?\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "False. The latest proven reoffending figures show that the reoffending rate for adults went up from 25.1% to 25.6% since last year, and for juveniles from 34.8% to 36.1%. Since 2000, adult reoffending was 26.2% then and 25.6% now, while juvenile reoffending has increased from 33.7% in 2000 to 36.1% now. The government bases its modelling on characteristics such as gender, age, and ethnicity to predict reoffending rates. Taking into account these characteristics, the bigger picture shows reoffending rates have fallen by 3.1% for adults and 1% for juveniles since 2000. The Ministry of Justice claim there's a 'compelling' case for reform given that proven reoffending rates remain high, but the long-term trend suggests a decrease in tendency to reoffend."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_076ff595fed54c6f1cde7bf026d98d22c8a073c6fa340102447ce2485efa7690_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: Accident and emergency: attendances and performance\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "True. There were 23.9 million attendances at A&E in England last year (2017/18)—a record number. 88% were seen within four hours of arriving in A&E, across all types of A&E. 85% of patients were seen within four hours of arriving at A&E in January to March this year—a record low for such a period. 77% were seen in four hours over this period, again a record low for this time of year. Major A&E departments have fallen below the standard for the majority of the past six years."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_5c4325b9b40f47b7e4ed8d3ab26c1f5cfbde9519c2fd44b2e2d70e08d3b54849_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: Can you have a shorter gap between Covid-19 vaccines in pregnancy?\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "False. The Public Health England (PHE) Green Book states that the Joint Committee on Vaccination and Immunisation recommends a minimum interval of eight weeks between doses of all available Covid-19 vaccines. Longer intervals are likely to provide more durable protection, according to the PHE Green Book. The Green Book does not state that pregnancy is an exception to the eight week interval. In July, government guidance was updated to recommend that all adults had an eight week gap between vaccines. Any decision to vaccinate earlier than eight weeks should be made by the patient’s responsible clinician or vaccination site clinical lead on a case-by-case basis."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_20f3d399f6ead2c419c1ef2dde51f17a760d3b3e9c8316bbf2089c632f52ab0c_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: Income tax: are the top 1% really paying more?\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "True. The government's decision last year to cut the top rate of income tax from 50 to 45p in the pound has proved to be one of its most controversial changes to date. On the latest estimates, people earning in excess of £1 million last year (2012/13) coughed up 45% of their earnings in income tax, similar to the previous year. By the end of this financial year, they're expected to pay 41%. The top 1% of earners are expected this year to contribute 30% of all the government's takings from income tax, compared to 27% last year. The top 10% currently walk away with 70% of their original income (their 'disposable income'), which is only a slight increase from 69% in 1980."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_5e6e9a1396d252cc6f259f9b9b4c915c3720976e5cfd51ef620cf86c6360f16a_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: The arts - how big have the cuts been?\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "False. The Spectator states that the arts have seen a reduction in their funding from central government, estimating this cut at around 30%. Arts Council England confirms a 29.6% cut to its grant-in-aid for 2011-15, reducing funding from £452 million to £350 million. The real-terms decrease in funding is closer to £137 million when adjusted for inflation, indicating a more significant shortfall than reported. The Arts Council's real-terms figures show the arts will be worse off by approximately £82 million after accounting for National Lottery funds. Section 12 of the Lottery Act (2006) emphasizes that National Lottery proceeds should fund projects unlikely to receive government funding, supporting the additionality principle."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_52911f3c4770b43bd1bda4637cc472fc79cfeb532741defbdf2d778749112a64_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: State pension contributions, with interest added, should generate a sum of almost £900,000 for pensioners when they retire.\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "False. National Insurance contributions (NICs) don’t only pay for state pensions, but mainly do, and also fund other contributory benefits and the NHS. According to the House of Commons Library, the National Insurance Fund (NIF) operates on a pay-as-you-go basis, meaning money raised in one year is spent on benefits for that same year. Today’s National Insurance contributors are paying today’s pensioners, rather than building up a personal national insurance pot for their future pensions. The posts' calculation that £2,500 a year for 49 years at 5% interest would yield almost £900,000 is incorrect; the actual amount would be closer to £500,000. Currently, most employees pay 8% on earnings from £12,570 to £50,270 a year, and 2% on earnings above that, while employers pay 15% on most employees' earnings over £5,000 a year."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_70a8c2dd0226fc4123f17b706d8c4afa7a1dd005e1b77e1ab98d19ae4b4e6fb4_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: The gender pay gap is at its lowest level.\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "True. The gender pay gap has been falling almost consistently over time, although there was a slight increase in the provisional data for 2017. The figures do not show differences in rates of pay for comparable jobs, as they are affected by factors such as the proportion of men and women in different occupations. A higher proportion of women work in occupations such as administration and caring, which tend to offer lower salaries. The Office for National Statistics states there isn't a single number that adequately deals with all the issues surrounding differences between women and men's pay."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_d0835e86875eb744897410eb16f05aaed71b6069fca07f82c56f559bb4462ec3_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: How essential is construction to economic recovery?\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "False. The Office for National Statistics (ONS) publishes data on Gross Domestic Product and specific components of GDP growth such as construction, but data on the construction sector's contribution is only available back to 1997. GDP began to shrink in the second quarter of 2008 and didn't return to growth until the fourth quarter of 2009, while the construction sector grew and shrank during the same quarters, although more severely. Construction represents seven percent of the total UK economy, while services, particularly financial and insurance services, comprise a greater share of GDP than construction as a whole. In the last recession prior to 2008, GDP began to shrink in the third quarter of 1990, with construction contracting more severely at the same time, and construction only returned to its pre-recession peak in 1999, well after GDP had recovered."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_60170e4e172cac67c0f0e003c51a8fdcfeb3e9ef4e2ac7e66f94c87bdb5200e6_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: Is the term 'NHS winter crisis' becoming more common?\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "True. A search for articles containing both 'NHS' and 'winter crisis' since 1993 shows the term was relatively common in newspapers in the UK during the first five or six years of the Labour government (1997-2002). There was a significant spike in the use of 'winter crisis' in the year 2000, coinciding with a serious flu outbreak. The term 'winter crisis' was rarely used after 2002 until it re-emerged as a common talking point under the Coalition and Conservative governments from 2013 onwards."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_0082ae9c183640ae177bec17e2bac1106634b2c0cc901268d7d0b001b597bdb4_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: 70% of Conservative constituencies and 60% of Labour constituencies voted to Leave in the EU referendum.\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "True. The results of the EU referendum weren’t counted by parliamentary constituency, so we don’t know for sure how constituencies voted. Estimates show that while the national result of the referendum was 52% voting Leave and 48% voting Remain, 64% of parliamentary seats in Great Britain voted to Leave. According to estimates, around 75% of constituencies won by the Conservatives in the 2017 general election voted to Leave, while around 61% of Labour constituencies voted to Leave. Other than the seats where the actual result is known for sure (only 20% of constituencies), the results are just estimates. The margin of error for the estimates is not known, making it uncertain whether a constituency voted Leave or Remain."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_28e1d2ac26494f3933774fba6716de3da570a741bd04feb2599c34c679e05df5_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: Is the Ministry of Justice misrepresenting the cost of legal aid?\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "False. The government initially claimed the legal aid system in England and Wales costs £2 billion, a figure confirmed by the best available data from the Ministry of Justice, which showed £1.9 billion was spent on legal aid in 2012/13. Spending on legal aid has remained near or above the £2 billion mark since 2007, accounting for about 23% of the Ministry of Justice's total budget of £8.6 billion. Overall, spending on legal aid rose by 3% between 2000 and 2010, although it peaked in 2003 and has stayed fairly constant for the past five years. The Barristers argue that the government is inaccurate in stating that England and Wales has one of the most expensive legal systems in the world, as public spending on legal systems ranks 13th out of 41 states in a European Commission review. When considering spending per person purely related to legal aid, England and Wales ranks 2nd, indicating a significant expenditure compared to other countries."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_9b41ff154fe80b55059e52f7dd2fca3eea62f37fbf2dc23ce42e264413fafbdf_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: Only 6 per cent of UK firms export to the EU, yet all have to abide by EU regulations on their business\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "False. There are no official figures of how many UK businesses export to the EU. Vote Leave says the 6% figure is an update of analysis by Business for Britain, which estimated that up to 5% of UK companies exported to the EU in the period 2006-2012. Newer data for 2014/15 sent to us by HMRC suggests the figure is still about 5%. Business for Britain’s figures are calculated from sales lists that VAT-registered companies have to submit to HM Revenue and Customs for goods or services supplied to VAT-registered businesses in the EU. The 2014/15 data shows that 110,400 VAT-registered businesses exported to other VAT-registered businesses in the EU in that year, which is 5% of all VAT or PAYE registered businesses in 2015."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_d7cc34ecedd99702ca611da0f36e68cdc4b06dd8c46cd2a87d544e8934daf3e2_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: What does the British public think about Europe?\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "unknown. A YouGov poll in May 2013 found that 62% of people were in favor of a referendum on EU membership. YouGov's latest poll in March 2014 indicated that more people wanted to stay in the EU than to leave (41%:39%). Polling results can be volatile and depend on how the question is asked, as shown by a YouGov poll for LBC that found 45% in favor of staying in the EU without mentioning a referendum. Ipsos Mori's polling from October 2011 and November 2012 showed a similar favor towards leaving the EU, highlighting fluctuating public opinion over decades. The Ipsos MORI's Issues Facing Britain index shows only 6% of people mention the EU as an important issue, compared to two in five who mention the economy."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_49309f715722419d01daf7125169304468882ef379dc41ac8f120d3ab01f7d9a_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: Did Labour vote to stop 16 and 17 year olds voting in the EU referendum?\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "False. The vote on the bill passed by 544 votes to 53, indicating support for the bill's principle but not necessarily for every aspect of it. Labour proposed that 16 and 17 year-olds be allowed to vote in the referendum, highlighting a specific amendment they support. The SNP's Alex Salmond proposed an amendment that would have effectively killed the bill, which did not pass with 59 votes in favor and 338 against. Voting in favor of the amendment would stop the bill from proceeding, while voting against it indicates a desire for the bill to move forward without revealing specific modification preferences."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_52e88d6e199ea51b04fd8ab5799ef25725780aeeaa706b441019999a5317c42a_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: The Prime Minister of Poland said: “How can 500 million Europeans ask 300 million Americans to protect them from 140 million Russians? But I'll tell you something even more astonishing—there are 2 billion Muslims asking the world to protect them from 7 million Jews”.\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "True. We could find no evidence Donald Tusk actually said this quote comparing the global populations of Muslims and Jews. We could find no evidence of either Mr Tusk or President Duda making any such remarks about Muslims and Jews. According to Pew Research Center, the global Jewish population was an estimated 15 million in 2020, while the Muslim population was 2 billion. We have seen other examples of fake or unevidenced quotes attributed to politicians on social media."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_46bc40bec5fccdd76d7789b9cac7bf7a8187e12d0d04f3f22391904608f08a19_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: Mental health problems: how many are treated?\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "False. The headline estimate that a third of sufferers of depression are treated is higher than the one used by NHS England, which states the proportion is about a quarter. The 'quarter' estimate comes from research conducted in 2007, indicating that only a quarter of those assessed with depression or anxiety were receiving treatment at that time. The survey only looked at the number being treated at the time of the survey, which does not provide information on how many cases of depression are treated overall. Some individuals counted as receiving treatment may not have been treated specifically for depression, as they could have multiple conditions. The last Adult Psychiatric Morbidity Survey was conducted in 2007, with another survey being carried out in the current year to potentially update these figures."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_67e73f1bf96c2b0a1998a8a4537d70b144493afba64c1e8c694bea0b83faed33_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: Did the authorities miss 500,000 Eastern European immigrants?\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "False. The official census estimate of the mid-2011 population of England and Wales is 56,171,000, which is 464,000 higher than the previous ONS estimates for 2011 of 55,707,000. The ONS explained the 464,000 shortfall as 'largely due to international migration, in particular an underestimate of the number of immigrants from the countries of central and eastern Europe that joined the European Union in 2004.' The ONS report indicates that 250,000 immigrants from EU8 countries were missed completely, mainly due to limitations in the coverage of the International Passenger Survey (IPS) at that time. Official figures from the ONS suggest around 242,000 of this total were migrants from EU8 countries; still the largest single factor, but around half of the half million claimed by the Mail. The Daily Mail's suggestion that the reason behind the shortfall was that 'so many migrants flooded into Britain from Eastern Europe that authorities were unable to count them' is contentious."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_23c1d0c45324fc05d8f632f10e531584c406bcff40ae7e9c53d537d64a9133fe_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: Tax credits, poverty and council housing: factchecking Prime Minister's Questions\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "unknown. Upcoming changes to working tax credit will reduce the incomes of the 3.3 million households that currently receive it. After housing costs are taken into account, the number of children living in absolute poverty in the UK is up from 3.6 million in 2009/10 to 4.1 million in 2013/14. The Resolution Foundation has estimated that the tax and benefit changes introduced this summer will lead to a further 200,000 children being in relative poverty in 2016/17. There were about 1.43 million children in workless households in April to June this year, compared with about 1.91 million in the same period in 2010—a fall of 480,000. In 1998 about 40% of people in poverty lived with someone in work. In 2010 around 48% were, which is a rise of 20%."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_7f0b7e6586a55139306d31df53bd8e3c7e4aead38265bf302107d9af54ba68e2_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: Benefit fraud up by £100m? Not according to the official estimates\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "False. The Department for Work and Pensions (DWP) states that the £1.2bn lost in 2012/13 was the same as the previous year, both in cash terms and as a proportion of overall benefits. There has been an increase of £100 million in the total amount overpaid due to fraud and error, raising it to £3.5bn. The figures on benefit fraud are estimates based on a sample of cases, which includes a margin of error. The DWP estimates that the true cost of benefit fraud lies between £900m and £1.7bn at the 95% confidence interval. The £100m rise mentioned by the Daily Mail falls within the margin of error and does not represent a statistically significant increase."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_0e0a9cc4b227581b03718943a5ee1943e413a04f292af2e2426995ef79fff58e_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: The Great Intelligence Squared Brexit debate, factchecked\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "True. The claim that the UK sends £350 million per week to the EU is wrong; this figure does not include a rebate on what the UK has to pay. In 2014, the UK would have paid £18.8 billion without the rebate but ended up paying £14.4 billion, and the estimate for 2015 is £12.9 billion, which is £248 million per week. The European Commission does not have the right to impose laws on the UK; it can only propose laws that must be approved by the Council and the European Parliament. We can’t directly control the number of EU nationals who come to the UK due to the free movement of citizens between EU countries. The European Court of Auditors has given a clean opinion on the reliability of the EU's accounts for the last eight years, although it has found significant errors in how the money is paid out."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_7cab5b34f693efba521b2bbb694321494a71c6db6198874b4542accd180baf6c_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: Extending Right to Buy\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "True. Right to Buy currently applies to local authority properties and was introduced through the Housing Act 1980 to allow tenants to buy their council home at a discounted price. The Conservative party has pledged to extend the scheme to those renting from housing associations, which gained prominence during the late 1980s with the Housing Act 1988. The National Housing Federation estimates that there are 1.4 million households that fulfill the eligibility requirements for the extended Right to Buy, but after accounting for those with a preserved right, the number of newly-qualified households is reduced to 850,000. The Labour-appointed Lyons Review found that the scheme came without any provision for the replacement of social stock, leading to more homes being sold than built. The Institute of Fiscal Studies points out that the replacement rate for social housing stock has been closer to one in ten, despite commitments for one-to-one replacements."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_a9b286779b99bd52a7f14e6c58f4113b888e5224261dc5021ae498318a036f9c_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: Employment: What’s happened to wages since 2010\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "True. The Office for National Statistics (ONS) publishes two main measures of earnings: average weekly earnings and annual data on earnings, which uses a more preferable median average. Earnings have stagnated, if not fallen in real terms since 2010, and remain below their 2008 peak. Between April 2010 and April 2018, the median pre-tax weekly earnings of an employee in the UK fell by around 3% in real terms. Between 2010/11 and 2016/17, the pre-tax average income of the self-employed in the UK fell by 1% in real terms. Between 2010/11 and 2017/18, the mean post-tax household income of people in work fell by 1% in real terms."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_07099cb1a4d4b30940e2e64baa424edd3efe2c09457c476ba67bca5ed2164037_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: Youth apprenticeships: is the government pulling its weight?\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "True. Youth unemployment is reported at 950,000 individuals aged 16 to 24, with a corresponding unemployment rate of 20.5%. The Department for Education's budget for apprenticeships has been reduced by £165.5 million since the Main Estimate. The reduction in the apprenticeship budget is attributed to fewer 16- to 18-year-olds starting apprenticeships and a shift in the make-up of these starts. There has been a 12% drop in apprenticeship starts among those under 19, from 79,100 in the 2011/12 academic year to 69,600 the following year. The Institute of Directors indicates that apprenticeships have progressively become an adult skills programme, moving away from those aged under 19."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_56976d4ff683e4653b36f0837d87cc166a39b07614f71282492b02d78bed72ca_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: How immigrants affect public finances\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "unknown. The net fiscal impact of immigration is the difference between the taxes and contributions migrants make to public finances and the costs of the benefits and public services they receive. A Home Office report found that for the fiscal year 1999-2000, UK immigrants contributed £31.2 billion in taxes and used benefits and state services valued at £28.8 billion, resulting in a net fiscal contribution of approximately +£2.5 billion. A 2008 study by Robert Rowthorn calculated that the immigrant population’s contribution in 2003-4 would have been about +£0.6 billion if the UK had been running a balanced budget. A 2014 study from University College London estimated that during the years 1995-2011, the total fiscal impact of EEA migrants in the UK was about +£4.4 billion, while the total fiscal impact of non-EEA migrants was estimated at -£118 billion. In 2016, Migration Watch UK estimated the fiscal impact of immigration for the year 2014/15, finding a fiscal cost overall, with positive contributions only from recent EU14 migrants."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_905c9cb21b4d0836300dd59a651ae98fa8d0732690b7f3ff9ab3deec411ad414_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: Were a quarter of prisoners in care as children?\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "True. While those in the care system account for just one percent of children, a quarter of those in prison were in care as children. According to the Centre for Social Justice, 27% of the prison population, and half of all prisoners under 25, were in care. The Ministry of Justice published research in March that found 24% of surveyed prisoners stated they had been in care at some point during their childhood. The Department for Education reported there were 67,050 looked after children in England at 31 March 2012, indicating approximately half a percent of the 12.7 million 0-18 year olds in England and Wales are in care. The Social Exclusion Unit's assertion that 2% of the general population had been in care at some point during their formative years is taken from the 1991 National Prison Survey."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_90e4e5d41b5368f4720858b25f5c5ebae5875e9d017927c88fd8dbdb1c8af117_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: UK banks have introduced a limit on cash withdrawals for people aged over 65.\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "False. The Financial Conduct Authority (FCA) confirmed that no policy has been introduced limiting cash withdrawals for people aged over 65. There have been no government announcements or credible media reports regarding any age-related cash withdrawal policy. The FCA stated that 'no new limits are being placed on over-65s taking cash out' and described the claims as part of a 'wave of misinformation'. There were no mentions of any such cash withdrawal policy for over 65s in Labour’s 2024 manifesto, the Chancellor’s Spring Statement, or last year’s Autumn Budget. We could not find any reference to the supposed policy by Age UK on its website or social media platforms."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_6865f163d68bd57d1782eeaecc49ea53181a002918479649ab17a0f95347a50c_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: This viral flyer on prescriptions after Brexit isn’t from an official source\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "True. The Department of Health and Social Care confirmed that this is not an official NHS leaflet. Official NHS sources should be trusted for health advice, as this leaflet lacks any official NHS or government branding. The language used in the leaflet is blunt and contains a typo, which is not typical of official documents. Concerns have been raised about the risks of short-term disruptions to the supply of medicines in the event of a no deal Brexit."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_f0dd3845216286048975e004eacef11de1c9aef12efb25b9652f0ece6cd5d53f_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: Grok and Google Lens AI overviews claim fake imagery shows Huntingdon train attack\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "True. Grok claimed that an AI-generated image of an injured man was a genuine photo, despite evidence to the contrary. Google Lens incorrectly identified an AI-generated image as a still from a BBC news report about the Huntingdon attack. The AI overview from Google Lens linked a video of a confrontation on a train to the attack, even though it was not real footage and likely generated with AI. The AI-generated videos shared on social media contained glitches and inconsistencies, indicating they were not real footage of the incident. Google Lens provided false information by stating that an AI-generated image depicted a stabbing incident, despite clear signs of AI creation."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_9608093204d7f390ad62937033106edc17b96cc31e4221751f117bf0c5a48c2d_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: What support do asylum seekers get in the UK?\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "unknown. Asylum seekers (and failed asylum seekers) are not able to claim mainstream benefits like Universal Credit while their asylum claims are being considered. As of 30 June 2025, the number of asylum seekers in receipt of asylum support stood at 106,075, the majority of whom received both housing and financial support. Asylum seekers usually receive £49.18 per week for each person in their household, but those housed in hotels receive less money (£9.95 per week). The government is required by law to provide accommodation for asylum seekers who have nowhere to live, which has increasingly included hotels due to rising numbers and application backlogs. The government does not routinely provide asylum seekers with free iPhones or mobile phones; around 14,000 were given during the pandemic as a temporary measure."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_05b45bc6dc2266586c174b4259d8205c34d5410679f03d6999714c9c24a01f11_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: Is the Health Minister right about a link between deprivation and obesity?\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "True. According to the National Child Measurement Programme, approximately 13.7% of kids in their final year of primary schools in the least deprived 10% of neighbourhoods are obese, while almost a quarter of children of the same age are considered obese in the 10% most deprived schools. While there does seem to be a correlation between the prevalence of childhood obesity and how 'deprived' the school's locale is, we shouldn't assume that one necessarily leads to the other. The data shows that a slightly higher proportion of children attending schools in the most deprived areas are overweight than those in the least deprived, but the overall trend is largely flat."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_9e3e1a3fabd9c44d5ee5762cd0da0b5d1556ab84d8a231ea2fc2878846ffbd77_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: The EU parliament elections this year will be proportional.\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "False. The Green Party stated that tactical lists are not necessary for the proportional representation election, implying that every vote has equal weight. While the voting system is more proportional than Westminster elections, it is not perfectly proportional, and not every vote carries equal weight. The voting system tends to favor larger, unified voting blocs, which means tactical cooperation could potentially change election outcomes. In regions with fewer MEPs, such as the North East of England, a party could receive 20% of the vote and still win 0% of the seats. The D'Hondt method used in Great Britain can result in smaller parties receiving no seats, even if their combined votes could have earned them representation."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_286b4578124c4b3da706175aa59a846a2be4e9f8acaebdb6ed04d8e437919734_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: Are we the STI capital of Europe?\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "unknown. The latest data from the Health Protection Agency indicates that London has the highest rates of STI diagnoses in the UK by a significant amount. The European Centre for Disease Prevention and Control (ECDC) released its first surveillance report on STIs in Europe in 2011, which provides comparative data. The ECDC report warns that international comparisons are hampered by differences in surveillance systems, affecting the quality and coverage of national STI data. The UK's position in STI rankings may be largely due to its more effective STI diagnoses and reporting compared to other countries. The UK's Chlamydia rate for 2009 is likely skewed by a change in reporting method that included data from community-based test settings."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_305a3c5c2b1040e09a4285655ac187a2489ecb8c3b5fbe760ea5fc0761db87ea_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: Labour conference 2013: child poverty, nursery costs and class sizes\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "True. According to the DWP's latest Households Below Average Income release, 17% of children in the UK live in poverty, which equates to approximately 2.3 million children living in households with incomes below 60% of the median household income. The Childcare Costs Survey 2013 indicates that nursery costs for children aged 2 and over rose by 7.9% between December 2011 and December 2012, while median gross weekly earnings for full-time employees increased by only 1.5% during the same period. The percentage of primary school classes with 31 or more pupils increased from 9.4% in 2012 to 9.7% in 2013, while the percentage of secondary school classes with more than 30 pupils decreased from 6.5% in 2012 to 6.2% in 2013. In January 2013, the number of primary schools classified as 'titans' with over 800 pupils rose from 16 in 2010 to 42, accommodating a total of 36,655 pupils, which represents a 167% increase."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_08a6207e0da1a5ec52f8cf74f332cd722b7a243db615919e66c0023b8fa51b6f_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: British old age pensioners who have worked for 45 years get a total yearly benefit of £6,000.\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "False. British pensioners who have worked for 45 years are likely to get a minimum payout of £6,500 a year, which is more than the amount claimed in the image. Those subject to immigration control aren’t eligible for most benefits, and while refugees can claim the same benefits as UK nationals, the figure quoted in the image is unrealistically high. In response to a 2016 petition, the government stated that illegal immigrants and failed asylum seekers are not entitled to benefits from the UK’s welfare system. The £29,900 figure quoted in the image is unusually high, as the benefits cap limits certain types of benefits to a maximum of £23,000 per household in London. Asylum seekers awaiting a decision on their application are not allowed to claim mainstream non-contributory social security benefits and are usually not permitted to work."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_0a7f962ac7ec80db206cedb8b34d0e266484ab25d990f4c9e56338402b6d54a6_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: Funding for rail companies today is four times what British Rail got in the 1970s and 80s.\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "True. Figures indicate that current funding for Britain's privatised railways is about three times what it was at the end of the 1980s. Britain's privatised railways have been receiving around £5 billion on average in government support over the last five years. In the last five years of the 1980s, the average government support for railways was £1.6 billion in today's money. The government paid £5.7 billion worth of loans to Network Rail in 2016/17, which is not included in the government support figures. Network Rail is now classed as a public sector entity and borrows money directly from the government."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_909effc603630e38c52738480eda2aabd87b9f90c6673b2dfbbdbccc05bead12_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: How many more consultants are in A&E?\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "True. Health Minister Dr Dan Poulter stated that there are now 414 more A&E consultants than in 2009. The figure is accurate, although the data it is based on hasn't yet been published. The most up-to-date published information on the number of A&E consultants comes from the NHS Workforce census of September 2012. The Health and Social Care Information Centre confirmed they provided the Department of Health with the numbers on request. The number of consultants with a specialty in emergency medicine has risen by 414 since 2009, according to a 'full-time equivalent' measure."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_36c579bb08735db187a3e8954e9e66080b9f7055cf2aa3f851abf736448d8955_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: GPs numbers 'since the election' - a health warning\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "False. The number of GPs working in England has grown by 1,300 between 2010 and 2014, according to figures published by official sources. The figures are annual and only count the number of GPs as of the end of September each year. The number of GPs fell between September 2009 and September 2010, but the exact timing of that drop relative to the election is unknown. Relevant policy changes took time to implement, and their effects on GP numbers would have been felt later."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_8b8aa9171fd76371b51a5f5ff3bb748617ad720a6a4a020d266ac66cbafd1c81_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: Labour Manifesto: Police Officers\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "True. "
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_00526ad4425368f43f8abd0236df2de07005e51004c8be38b5879b2b304c6663_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: Has long-term youth employment 'doubled' since the election?\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "False. Youth unemployment has changed very little, with 12,000 fewer young people (aged 16-24) unemployed now compared to the election. 929,000 young people were unemployed around the time of the election, and now 917,000 are unemployed. As a proportion of young people in work or looking for it, the unemployment rate has not changed significantly: 19.7% then and 19.9% now. Long-term youth unemployment has only doubled on one of the four measures: the number of young people claiming Jobseeker's Allowance (JSA) for over a year has doubled from 28,000 to 56,000. The number of young people claiming JSA for over six months has changed only slightly, from 102,800 to 103,100."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_3d9dfff7495f95586f9c2f2aae604c645cb84fe43efa64e5c28348c13071a290_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: Being in Europe means lower prices in UK shops, saving the average UK household over £350 a year. If we left Europe, your weekly shop could cost more.\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "unknown. It’s difficult to say what impact being in the EU has had on prices overall, as other global trends such as greater competition from other non-EU countries have also had an impact. The research this figure is based on found that free trade agreements negotiated by the EU had led to lower prices for imported goods that UK consumers buy. The researchers estimated that UK consumers save about £9.5 billion every year on the imported goods they buy due to the free trade agreements negotiated with non-EU countries between 1993 and 2013. If these free trade agreements didn’t exist, the prices of imported goods could be £9.5 billion higher because of the tariffs placed on goods imported from countries outside the EU. It’s widely expected, including by the Governor of the Bank of England, that the short term impact of leaving the EU would include a fall in the pound, which could see prices rising in the short term."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_2de239afe2c4a4b87ed8f9eb4f587a0a0b5ac4dca6002cc612006efb46d54556_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: The share of jobs that are high-skilled is falling. \nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "True. The share of employee jobs classified as 'high-skilled' by the Office for National Statistics increased between 2008 and 2013. In 2014, there was a shift from high-skilled employment to low-skilled employment, but high-skilled jobs still comprised a greater share of employment than before 2013. The fall in the share of high-skilled jobs in 2014 was due to a larger proportion of young and less skilled workers finding work. Over the long run, employment is expected to become more concentrated in high- and low-skilled jobs, with a decline in medium-skilled occupations. An increasingly educated workforce in the UK has led to a replacement of mid-skilled jobs with high-skilled jobs more often than with low-skilled jobs."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_9e453d3745a1b0bf468c9ade84477ac601c1156c62c8572d4cde3ac1d13c4507_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: Growing number paying 40% income tax rate\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "True. It's estimated that 4.4 million people paid the higher rate of income tax in 2013-14. Back in 2009-10, there were 3.2 million paying the higher rate, indicating a significant increase over time. In 1990, barely 7% of taxpayers paid the higher rate, whereas this year almost 15% have."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_94d0d1145b05c8123e3a0635f69fd8a7a55e2f35803610f227e192c6162c56ea_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: Are reading standards falling in primary schools?\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "False. According to teachers' assessments, reading has improved by 1%, but this change is not necessarily significant given that the percentage of students attaining level 4 or above has remained between 83% and 87% for seven years. The Department for Education (DfE) states that differences between provisional figures and revised figures released later are historically between ±1 percentage points, indicating that changes of this magnitude are not necessarily indicative of a change in attainment. The overall pass rate in other subjects assessed through SATs has improved, with a 1% increase in maths and a 2% increase in writing, while reading, writing, and maths combined also saw a 1% increase. The 'Every Child a Reader' (ECaR) programme, which provided one-to-one catch-up tuition, was launched in 2008, but its impact on reading proficiency is difficult to trace from national figures alone. A 2009 Policy Exchange report questioned the value of the ECaR programme, citing a lack of independent evaluations and mixed international evidence regarding its effectiveness."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_ad2ecec6c242e29dc69b572494b88fbe33ac10cf45990883e5aee80eaf0e2940_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: Leaving the EU would cost the average UK household at least £850 a year, and potentially as much as £1,700, according to research released by the London School of Economics. \nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "True. The figures are based on estimates by academics at the London School of Economics, indicating that leaving the EU would reduce trade. The resulting loss to the size of the UK economy — Gross Domestic Product — compared to staying in has been divided across the number of households in the country. In the 'optimistic' case, which produces the lower estimate of £850, it is assumed the UK remains in the single market, minimizing extra barriers to trade. The 'pessimistic' case assumes the UK trades with the EU under World Trade Organisation regulations, which would involve some tariffs. The Treasury has stated that GDP per household is 'not a household income metric'."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_4322ac53d3537e004c4da535c5be667c46c0243424c6013ea3616aa90530d20a_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: BBC Question Time: Recap and Factcheck\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "True. European Council President Donald Tusk stated that the suggested framework for economic cooperation in the Chequers proposal will not work. The UK cannot negotiate separate trade agreements until it leaves the customs union, as it is currently a member. Sir John Curtice indicated that while there is some evidence of a shift in public opinion towards a second referendum, it is not consistent across all polls. The Department for International Trade claims that approximately 90% of global economic growth in the next 10 to 15 years is expected to be generated outside the EU. Network Rail is classified as a public sector company, having been reclassified by the Office for National Statistics in 2013 due to EU reporting requirements."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_5d18c8edd40ea5c84bd5a7dd1948f400ade5cd53544ce882bea5f104f289ec9f_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: EU law overrules UK law. This stops the British public from being able to vote out the politicians who make our laws. EU judges have already overruled British laws on issues like counter-terrorism powers, immigration, VAT, and prisoner voting.\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "False. EU laws in areas for which the EU is responsible override any conflicting laws of member countries. EU judges have made rulings that overrode British laws on immigration and VAT. The European Court of Human Rights has said that the British ban on prisoner votes should be changed, but it isn’t part of the EU. The UK Supreme Court’s decision that EU law doesn’t help prisoners who want to vote for their MEP stands for now. As the Court of Appeal has said, 'EU law has not harmonised the law on access to communications data by the police or intelligence services.'"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_842f0a09f8eb126cf406eda88fa5fc8f4b868c209e27effb33c4ed13535ab267_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: London's most miserable boroughs revealed to be Greenwich and Lambeth. Redbridge was ranked happiest. \nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "True. The Office for National Statistics conducted a survey asking people to rate their happiness on a scale of nought to ten. The difference between the happiest borough (Redbridge) and the saddest borough (Greenwich) is only 0.59 out of ten. The survey's small sample size of 320 people in Greenwich limits the precision of the results. The confidence interval for Greenwich's average happiness estimate is between 6.74 and 7.41, indicating uncertainty. For most boroughs, the confidence intervals overlap, suggesting that true differences in happiness may not exist."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_8782270484a5e824fee72e1c3feb9b7e8cc9c1286fa73a0c1c1323aebef5552c_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: Have apprenticeships been a Coalition success story?\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "True. Over the past two academic years, more than 950,000 apprenticeships have been offered by over 100,000 different employers. In 2005, the unemployment rate for those aged 16-17 was 22.4% and 10.9% for those aged 18-24, prompting the Labour government to revive apprenticeships. As of August 2012, 35.5% of those aged 16-17 and 18.5% of those aged 18-24 were unemployed, indicating a continued need for apprenticeship programs. Between 2009/10 and 2010/11, apprenticeship numbers for over 25s grew by 270%, significantly higher than the growth rates for younger age groups. According to the Richard review of apprenticeships, 70% of apprentices worked for their employer prior to starting their apprenticeship."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_2814b19de1f8ec230e81c8b1b2e678b5aef8f7417a24046db0572a3c66e76cca_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: There are over 13,300 more nurses on our wards since May 2010.\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "True. The government's claims focus on nurses working with adults in 'acute, elderly and general' services, excluding children's nurses, mental health nurses, and others who also work on wards. The Department of Health provided figures specifically for nurses in adult services, which account for the majority of nurses in English hospitals and Clinical Commissioning Groups. Comparing nurse numbers from May 2010 to autumn 2016 is misleading because nurse numbers typically increase significantly in November due to newly-qualified nurses entering the workforce. The overall full-time equivalent number of nurses and health visitors in hospital trusts and CCGs in England has risen by about 6,000 since 2010, with variations across different nursing categories. If children's, maternity, and mental health nurses are included with adult general nurses, the rise in nurses on wards could be around 11,000, indicating a potential discrepancy in the government's claim."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_ca60fce79155c39bea3da2fec1e4fdaf2984c3d1cfdc23febcff7fa1896b1923_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: Police budgets are being cut.\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "True. Police funding in England and Wales has fallen over the last five years, with overall funding decreasing by 18% when adjusted for inflation. Direct government funding for police has fallen by 25% over the same period, which aligns with David Dimbleby's statement. The 2015 Spending Review promised to protect overall police spending in real terms, but central government funding is expected to fall in real terms unless local forces raise additional funds. The average 18% funding loss varies locally, with some forces experiencing a 12% fall while others, like Northumbria, face a 23% decrease due to reliance on government grants. The government committed to increasing counter-terrorism funding by 30% over the Parliament, with £675 million allocated for counter-terrorism in 2017/18."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_5dc91adaef3625a794d445c38c2769602143bbab26276043cae84a42160b5456_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: What you need to know about the Treasury's tax statement\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "unknown. The Treasury's definition of 'welfare' includes public sector pensions, which is not clearly communicated in the tax statements. The amount spent on public sector pensions is overstated as it is presented in gross terms without accounting for current contributions. The tax statement only considers contributions from Income Tax and National Insurance, ignoring indirect taxes like VAT and capital gains tax. Lower earners pay a higher proportion of their income in tax than what is reflected in the Treasury's statement. The poorest 40% receive more in cash from the government than they contribute, which is not mentioned in the statement."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_e55ecfc02b501d433b1a63d6fc415390250f36d4eeec57f4427c108859d3f07d_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: Trade union sign up for those aged between 25 and 34 is 17% and for those aged 16 to 25 it’s 5%.\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "True. Around 4% of all people aged 16 to 35 in the UK were employees and members of a union in 2015, totaling approximately 316,000 individuals. 13% of 25-34 year olds were employee members of a union in 2015, equating to about 1.2 million people. 5% of employee union members in the UK were between the ages of 16 and 24 in 2015, while 18% were between the ages of 25 and 34. 9% of all employees aged 16 to 24 were union members in 2015, and 20% of all employees were aged 25 to 34. Trade union membership was highest among individuals over the age of 50, who accounted for 39% of all union members in 2015."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_016cc7b026b5175f326631221fb8e7500e13640c7f6eceba103f5aa118fb457c_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: 26 May's BBC Question Time, factchecked\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "True. It’s correct that these countries sell more to us than we sell to them. Using UK data, exports of goods and services to other EU countries were worth £230 billion in 2014—about 13% of the value of the British economy. The Commonwealth, a club of mostly former British colonies, is not a trading bloc. The economies of Commonwealth members were worth around $10 trillion in 2015, while the EU was worth $16 trillion. Figures from HM Revenue and Customs found that, in 2013/14, recently-arrived EU nationals contributed £2.5 billion more in income tax and NI contributions than they took out in tax credits and Child Benefit."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_1cb0e197cbe11616dad8ee0509a7a6c2180580efc275dbe465a16b3db93d6f30_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: Who's working in the 'gig economy'?\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "True. Recent estimates from the CIPD and RSA organizations put the number of gig economy workers in the UK at just over a million. Around 15% of workers in the UK are now self-employed, a figure that has been increasing for over a decade. Self-employment has accounted for just over a quarter of the change in employment since 2010, while most of the change is attributed to employees. The growth in self-employed workers in the UK has not been on the same scale as in other G7 economies, with some, like the USA, seeing a shrinking proportion of self-employed workers. The Office for Budget Responsibility forecasts that the growth of owner-managed companies will cost the public finances £3.5 billion a year by 2021 due to reduced income from income tax and national insurance."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_b279f33e9b208e93a7fe2e403671e3523dd29f0bb610647a6f4bfcd040a92144_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: Deaths have risen in the UK since 2011.\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "True. After accounting for changes in the size and age structure of the UK population, rates of deaths have remained about the same since 2011. The data originates from official death statistics published by the Office for National Statistics (ONS). The ONS states that '2018 saw the highest number of deaths since 1999'. The vertical axis on the graph may mislead readers as it starts at 520,000 rather than zero, exaggerating the presented trend. Adjusting for population size and age structure shows that the rate of death remained at about 1,000 per 100,000 people between 2011 and 2018."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_3f848185354443306a169d7d97650236fd8c769f011d3cac76185b26a0ecec42_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: Spending on disability benefits will be higher every year up to 2020 than it was in 2010.\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "True. Mr Robertson is referring to the planned reduction in Employment and Support Allowance for the ‘work related activity group’ of people who receive that benefit. From April 2017, new claimants will get £73.10 instead of the £102.15 per week that current claimants get. Mrs May was correct in her reply that spending on disability benefits overall will increase each year up to 2020. Figures compiled by the House of Commons Library show disability benefit spending in cash terms going from £17.1 billion in 2010/11 to £24.6 billion in 2020/21, rising each individual year in between. But, in real terms, the increase over the decade is several billion smaller, and spending is forecast to drop back this financial year."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_e7b8b9b6b3fb5943798e4e833933b2bbcdfa131e3efe0eeeec2b5a9f26f3041b_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: Under the Conservatives, the state pension has risen by over £1,450.\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "True. In 2010/11, the basic state pension for an individual was around £5,080 per year, and it is currently around £6,550, indicating a cash-value increase of about £1,470. Factoring in inflation, the basic state pension has increased by around £550 in today's money since the Conservatives have been in government. Between 2010/11 and 2017/18, the income of the average 'pensioner unit' increased by £936 in real terms per year before taxes, which is an increase of around 3%. Of the £936 increase in pensioner unit income, £416 was attributed to increases in state benefits, including the state pension."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_c4e96ceb0eb2dfacf5fc4547d4d8f5d80aedbdd58a82d5c599344ad498f8a6f6_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: We pay for the NHS with taxes.\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "True. In 2017/18, around £110 billion was spent on the NHS England budget, with the total cost being £125 billion. General taxation funds about 80% of the NHS budget, while National Insurance contributions cover most of the rest. Total National Insurance contributions to the NHS in 2017/18 were estimated to be just under £24 billion, which is just under 20% of the total budget. National insurance contributions became a much bigger part of the contribution to health spending in 2003, increasing from 12% in 2002 to 20%. Theresa May announced that the NHS in England would get a real terms funding increase of just over £20 billion by 2023/24, implying that some of it would come from taxation."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_0d40a1dc69fa71ebd62670980419994438c03746d5cda70ccd2671b26c679415_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: The EU will continue to control migration, trade, VAT, and vital security policies such as counter-terrorism. EU law will carry on having ultimate authority over British law \nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "False. EU laws in areas for which the EU is responsible override any conflicting laws of member countries. The EU court has the final say on what EU laws mean and whether there is a conflict. Control over immigration from other countries mostly remains in the hands of the British government. VAT is largely harmonised at EU level, and the EU sets minimum VAT rates. EU law has not harmonised the law on access to communications data by the police or intelligence services."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_14728c7070b4fc3ea599ea3d9d3f830ea02c2bb27d7b0ca68365acc9217059c4_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: Accident or emergency? Has the NHS failed to hit the A&E waiting time target for 6 months?\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "True. In the last six months, an extra 107,000 patients have had to wait beyond the four-hour target time compared to the same period last year. The Government has missed the target of seeing 95% of patients within four hours for all A&E departments for the past nine weeks running. For major A&Es, the Government has missed the 95% mark for 26 consecutive weeks. The latest weekly statistics indicate that for the last 26 weeks, 539,000 patients waited more than four hours in A&E. For the same 26 weeks last year, 421,000 patients waited more than four hours, indicating about 118,000 more people waiting compared to this period last year."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_890e016b92eb17b1d5b2480070e54f2a8d43f8f57b7c4ce4afa15cbd16d618a8_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: Winter 2017/18: the worst ever for the NHS?\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "unknown. Health Secretary Jeremy Hunt admitted that the pressures on the system meant it 'probably was the worst ever' winter for the health service. NHS England Chief Executive Simon Stevens stated that February 2018 was probably the 'most pressurised month the NHS has seen in its nearly 70 year history'. Despite an increase in A&E attendances to roughly 5.8 million in the winter months of 2017/18, bed occupancy levels remained stable at around 94%. In winter 2017/18, over 163,000 ambulances were delayed in handing patients over to A&E by 30 minutes or more, a significant increase from previous years. The NHS managed to keep bed occupancy levels stable despite increased pressures by postponing non-urgent procedures and using mixed-sex accommodation."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_1e4a825bc17cc0d08f45dfa7de76f6dcac118582fffef7303591b4b5bc6de9e6_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: Boris Johnson has the support of more than half of the public to deliver Brexit by any means, including suspending Parliament, according to a poll.\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "False. The exact question asked in the poll was: 'Do you agree or disagree with the following statements? Boris needs to deliver Brexit by any means, including suspending parliament if necessary, in order to prevent MPs from stopping it.' 44% agreed with the statement, while 37% disagreed and 19% said they didn’t know, indicating that 44% does not represent more than half of the public. The Telegraph excluded those who said they didn’t know from its reported findings to claim that a majority of the public (54%) agreed, which is inappropriate. The phrasing of the question could lead respondents to agree, as it implies that parliament will definitely stop Brexit, inflating the perceived risk of not proroguing parliament. The poll is only representative of adults in Great Britain and excludes Northern Ireland, which voted to Remain."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_963b207851158db9c1fcf6a150794b29f149022a2e41e3e1e9a013afb23d01f4_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: Class sizes are soaring under the Conservatives.\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "False. There's an extra 0.7 pupils in the average primary school class since 2010, according to official statistics. The average primary class had 26.4 pupils in 2010, and 27.1 in 2016, indicating an increase in class size. Primary school pupil numbers have risen by over 430,000 since 2010, while the number of classes has not kept up. The number of children in an infant class larger than 30 has tripled since 2010, despite a legal limit of 30 pupils per class. In secondary schools, the average class size has decreased from 20.5 pupils in 2010 to 20.4 in 2016."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_1b4f801d7e405095435dde9ebc7f6a768ddb0bd6217e6cf87d8eb78c9084503a_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: The EU currently represents 15% of the world's economy and it’s forecast to go down to 12% by 2030.\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "True. As of October 2017, the EU's share of the world economy is estimated to be between 16% and 22%, indicating a decline. Using Purchasing Power Parity (PPP), the EU's share of world GDP in 2017 is around 16%, which includes the UK. Without the UK, the EU's share would be roughly 14%, showing a steady decline from 30% in 1980. The IMF's figures based on USD show the EU's share declining from 34% in 1980 to an expected 20% by 2022. Estimates from PwC suggest that by 2030, the EU's share of the global economy could be around 12%, assuming the UK is not part of the EU."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_f6c5bc94a5428b368ad5ddeeb09f0d757a2300777678371e0e5e61745cb33efe_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: Wages are lower today than they were ten years ago.\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "True. The official headline measure of median weekly wages for full-time workers is lower now than ten years ago. The real value of the median weekly wage for full-time employees fell every year between 2008 and 2014. Wages have risen each year but prices have risen faster, leading to a decrease in purchasing power. More recent published data suggests that the pace of wage growth might have slowed over the past year. Focusing on median rather than mean average wage means that the picture isn’t disproportionately affected by top earners."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_7cd57389d80f1ba902478da435c9a45ced8c5653d791f386fda98af45b4d3981_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: The housebuilding records of the major parties, graphed\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "True. Tim Farron MP pointed to the Labour Party's record on council housing, stating that the last Labour government built fewer council houses than Thatcher's government. This claim is correct according to historical data on council housing construction. Yvette Cooper MP stated that house building is at its lowest level since the 1920s. Recent data confirms that house building is at its lowest peacetime level since the 1920s, following a steep drop during the Second World War."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_7da2c44b62ecbfa9bfdcb95dae629f06b3c03e7c7c88d52dae01393803ff086a_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: From 1 October this year, free cash withdrawals in Britain will come to an end and from that date, a charge of £1.50 will apply to each ATM transaction.\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "False. UK Finance, which represents hundreds of finance and banking firms across the UK, stated that the claims made in these videos are 'incorrect'. Most ATMs are free to use across the UK and do not charge withdrawal fees. The Financial Conduct Authority confirmed that there are no plans to end free ATM cash withdrawals or introduce £1.50 charges. The audio in the misleading video appears to mimic Prime Minister Sir Keir Starmer's voice, suggesting it may have been created using artificial intelligence. This video is part of a trend on social media involving alarmist and false claims about government changes to finance rules."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_238422c282d59a2274afe2ad52da2db4e0fcc37557dc36f65db1f09367510e1d_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: 6% of students don’t make it from their first year of university to their second year.\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "True. 6.2% of UK young, full-time undergraduate students at university for the first time dropped out after their first year in 2014/15, up from 5.7% in 2012/13—the year that £9,000 tuition fees were introduced. This represents a 0.5 percentage point change over two years, not a percentage change year on year. Overall, it’s projected that 10.3% of students on their first degree will leave without a degree or being transferred to another programme, up slightly from 10.1% in 2012/13. The Higher Education Statistics Agency (HESA) doesn’t have figures on why students are choosing to drop out of their courses. The effect of tuition fee rises on dropout rates isn’t easy to predict, with arguments suggesting that increases in fees may reduce dropout rates."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_534d332846ff3f56d1d440d95675f1bb795a8daf5108ab1a2ebf52631cc80587_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: The number of frontline prison officers has fallen over the last year.\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "True. There are fewer prison officers in public prisons in England and Wales than there were in 2010, and there are fewer since a year ago. At the end of March 2010, almost 19,900 frontline officers were in post, which fell to 15,100 by June 2015, and has decreased another 400 over the last year to 14,700. The staffing figures used are full-time equivalents, meaning a person who works half the hours counts half as much, which provides a clearer picture of the hours worked by officers. Andrew Selous's claim of a net increase in prison officers focuses only on those entering and leaving the service, not accounting for hours worked or promotions. Recruitment and leaving figures do not provide a complete picture of the number of hours officers are working or the overall staffing situation."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_5fa801f10126ca0196102ee1c7b232ba8496125e5dc306f54a08c980a8915a32_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: Clash of the manifestos: the number of apprenticeships\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "True. The Coalition committed to delivering 2 million apprenticeships in England by the time of the upcoming election, which they've achieved and exceeded by 177,000. The Conservatives report this as 2.2 million, while the Liberal Democrats say 2 million, indicating a difference in rounding or target linkage. Apprenticeship starts for those aged 25 and over more than tripled between 2009/10 and 2013/14, while starts increased by only 3% for the under 19s. 4 in 10 of apprenticeship starts since 2010 have been by those aged 25 and over. Starts among the under 25 age group fell slightly from 279,900 in 2012/13 to 278,900 in 2013/14."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_6b7137cc38d6592bb19309985d7177af3078dde08f3225bb2acdf44a8f3cb336_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: A planning notice shows an application has been submitted for a four-storey temporary structure, which would provide accommodation for up to 800 asylum seekers, to be built at St Thomas' Recreation Ground on 147 Hempshaw Lane, Offerton in Stockport, Greater Manchester.\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "False. Stockport Council confirmed to Full Fact the notice is 'not legitimate' and no such planning application has been submitted. We could find no evidence of any planning application matching that described, and searches for the application reference number included in the notice bring up no results. A spokesperson for Stockport Council stated: 'No planning application for temporary asylum accommodation has been submitted or approved.' All genuine applications are published on the council’s website."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_b2807a7589e05e35967ea4edd1ca729a24c1661a8d915769b070833082d9d9d7_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: Has the probation service failed the public?\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "False. The source of the Daily Mail's headline figure is the Ministry of Justice (MOJ), which releases quarterly re-offending statistics. From the MOJ's figures for England and Wales, there were 49,636 criminals who, having received a court order in 2010, committed another offence within the space of a year. This number constitutes 34.1% of the total number of offenders who received a court order in that year. If we compare 2010's figures with those from previous years, we can see a trend that the percentage of criminals re-offending has actually decreased slightly since 2000. Since 2002, there has been a slight but continuous decrease in the proportion of offenders re-offending."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_a5f2602b2df9da792176e34e2cdee1f82b98d4ab0d2652ef303c2f9e1c517b14_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: Bulgarian immigration: has the Home Office failed to reject a single work permit request?\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "False. Since 2007, 65,928 applications for a work permit have been made by Bulgarian nationals, of which 50,798 (77%) have been approved. This leaves over 15,000 work permit applications that have been rejected. The claim that 'not a single work permit request has been rejected in the past six years' contradicts the official statistics. Between a quarter and a fifth of all applications received from Bulgarians have been unsuccessful."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_d8636bfc9c06dc6808a3d68c2b3ce8a01110208941cb5486e7dd3a7f6bc538b8_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: The head of the EU law enforcement agency says that 5,000 terrorists have come into the EU because of its migration policy.\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "True. The boss of Europol, Rob Wainwright, denies that he said any such thing regarding 5,000 jihadis entering the EU. Europol stated that 'we suspect less than one third have and of those the largest proportion are unlikely to pose a terrorist threat.' The claim about 5,000 jihadis was cited from a German newspaper article published in February, which Europol says was incorrect and has since been amended. Neither Europol nor its director link the 'serious terrorist threat' to Europe with EU migration or border policies."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_52b639e0cb4a43dcf63e857da32cedba845935457cd37fe0e79c5381cc730a1e_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: NHS pay has fallen behind inflation since 2010\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "True. The average pay for NHS staff has risen by 6% from £27,980 to £29,750, while inflation increased by 12% from 2010 to 2014. The figures provided do not include agency workers or GPs. The data reflects average pay and does not account for individual pay changes or factors such as working conditions and hours. Wages after inflation across the wider economy have been falling since 2008 and are rising more slowly than inflation."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_67696a3a0225ed6893272a9c87c313b30ceb8f7526a65ccaf00a33c1a6dcd9c0_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: Foreign national offenders: in prison or leaving the country?\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "True. Over the period of 13 years of the last government, the number of foreign national offenders in prisons doubled. Between 2009 and 2012, the number of people being deported actually got less by 18%. The foreign national prisoner population did roughly double under Labour, but the overall prison population also rose significantly. At the end of June 2010, there were 11,135 foreign nationals serving in prison, making up 13% of the 85,000 prisoners in England and Wales. Fewer offenders are being removed from the country each year: about 4,700 each year since 2011 compared to between 5,300 and 5,500 in the years prior to the election."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_f45cc218b3c5cad34d760a309ade58b7318dea08a810780b52cd49c4334e97ae_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: Tuition fees and access to higher education\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "True. In 2012, the government raised the maximum cost of university tuition fees from £3,000 to £9,000 a year, and that has since risen to £9,250. Record numbers of 18 year olds are entering higher education, across all different advantage levels in the last decade. The difference in entry rates between those from the most advantaged backgrounds and those from the most disadvantaged backgrounds had been falling, but this trend has stalled somewhat in the last few years. In 2017, 20% of 18 year olds from the most disadvantaged areas entered higher education, compared to 15% in 2012. The gap in entry rates between the most and least disadvantaged groups is wider when looking at higher tariff providers, with those from the most advantaged group being around 10 times more likely to go to a higher tariff university in 2017 than those from the most disadvantaged group."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_43ccf98ee80d7d795b9af7092eb5b393559b5994a8d7e97eab0e17c71c580201_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: The UK has taken in only 216 Syrian refugees. \nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "False. The UK has taken in about 5,000 Syrian refugees since 2011, granting asylum or humanitarian protection to just under 5,000 Syrians by mid-2015. In addition to these, the UK has resettled 216 Syrian refugees under the Syrian Vulnerable Persons Relocation scheme. A London underground train carries fewer than 900 people, indicating that the claim about fitting all Syrian refugees in the UK on a Tube train is misleading. The Vulnerable Persons Relocation scheme targets the most vulnerable refugees, focusing on those at greatest risk who may not be able to undertake the journey to the UK."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_5573f6f1db192c1b450910b566f8105172980a612c8f86241a394e56b8c8e5bf_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: Out-of-work women over 50: a \"forgotten army\"?\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "True. 111,000 women over the age of 50 were classed as unemployed between February and April 2010, compared to 161,000 in December 2013-February 2014. The proportion of women between 50 and 64 who are in work is at its highest level ever - 63.2 percent, compared to 58.6 percent in 2010. Over the same period, the number of over-50 women in employment has grown by 473,000. The population of female over-50s has risen by 643,000 to nearly 11.8 million over this period. Whereas 34% of women over 50 were economically active in Feb-Apr 2010, nearly 37% were in Dec-Feb 2014, an increase of 524,000 people."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_e4742c5029f315db8af62c463b323f87781580310a17316121e9f868ff4bb1d4_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: The UK received 24,000 asylum applications last year, far fewer than other EU countries. \nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "False. In 2014, Germany received 175,000 asylum applications, while the UK received approximately 31,000 applicants, not 24,000. The figure of 24,000 refers only to main applications for asylum in the UK, excluding family members. There were 25,000 main asylum applications made in the UK in 2014, compared to 24,000 in 2013. The UK ranks sixth in the EU for both the number of asylum applicants and those accepted for international protection. According to the EU Asylum Support Office, the UK is 18th out of 30 European countries in terms of asylum applicants as a share of population."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_bea165a385630731387b7abe64bb929485319ba10bf81a243e51cba5fdf0a117_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: Will banning calculators raise maths performance?\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "False. According to the Government, the problem of maths performance is becoming increasingly prevalent among England's 11-14 year-olds. The Department for Education (DfE) announced that calculators would be banned in maths tests for 11 year-olds from 2014. The Trends in International Mathematics and Science Study (TIMSS) determined that around 98% of 10-year-olds in England are allowed to use calculators in maths lessons, compared to an international average of 46%. The latest TIMSS study confirmed that England ranks bottom of all sampled countries for restricting calculator use in the maths classroom. There is no simple correlation between banning calculators in the classroom and higher attainment, as other factors are likely to be at work."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_32adedf16aebf66a7e70a18825885874982d087388e2416552cadfce8fc09c1a_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: Who’s paying £20 billion for the NHS?\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "unknown. The Prime Minister has announced that the NHS in England will receive a funding increase totalling £20.5 billion in real terms by 2023/24. The Health Foundation think tank has said that this money will 'help stem further decline in the health service, but it’s simply not enough to address the fundamental challenges facing the NHS.' All three think tanks have said that NHS funding would need to increase by at least 4% a year in real terms in order to meet the NHS’s needs. The IFS has estimated that there will be a £3 billion gap in social care spending by 2023/24. The Nuffield Trust has calculated that the increase will amount to around 3% a year, rather than 3.4%."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_2d0af819c1e879789ecaf6770f7b9babb0eba7ada68aee82570697fa44ea3e9b_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: Cash for asylum seekers: hard to say whether we give more\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "unknown. EU weekly asylum support rates show Norway at £88.65, Germany at £67.56, Sweden at £47.60, and the UK at £36.62. According to the Asylum Information Database, asylum seekers in France receive up to £56.62 a week, while Germany and Sweden pay £35.21 and £36.84 respectively. A comparison of asylum support rates is complicated by differences in what the allowances cover, such as accommodation and additional family support. The monthly subsistence allowance for a single person in France with accommodation is currently £32.39, which is lower than the UK rate of £36.95. Support rates in other European countries are similar, but Norway's is significantly higher, while Portugal's is lower than in other western European countries."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_eb78190d765cdbbd220c7630a3ce277693a80c229807e057b671de7d1f5f32ab_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: House building has fallen to its lowest level since the 1920s.\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "True. Mr Corbyn is correct that house building has been at a record low in recent years. England and Wales have seen the fewest new homes completed per year during peacetime since the 1920s, according to official statistics. 2010 saw the lowest level, with 112,000 homes being built across England and Wales. The number of new homes has been falling since the 1960s. Before 2010, the period with the second lowest level of house building was seen under Labour in the early 2000s."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_c94a10879e66341d3a93cf8ff389e98309b70d752b6b70c05dfcc78281e69004_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: Does lung cancer kill more women than breast cancer?\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "True. The Office for National Statistics (ONS) reports that lung cancer is now the biggest killer of women in the UK, with 15,449 deaths in 2010, surpassing breast cancer, which caused 11,556 deaths. Lung cancer overtook breast cancer for female mortality rates in the UK in 2002, driven by a decline in breast cancer rates and a steady rate for lung cancer. Cancer Research UK attributes the reduction in breast cancer mortality to better detection, specialized care, and access to effective treatments. The journal study indicates that the increase in lung cancer mortality in UK women may be temporary, linked to rises in smoking prevalence in the 1970s. The study suggests that favorable trends in younger women may lead to a leveling off and potential decrease in lung cancer mortality rates in the future."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_f46fc1a99ca86be2d7e9096a2d5eb3f8d67229cc88e85f3aa99d1b1044c7f418_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: The majority of Britons say the police have lost control of the streets.\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "True. 57% of people in a ComRes poll agreed that 'police officers have lost control of our streets and criminals no longer have any fear of being caught and brought to justice.' Despite the majority agreeing with the statement, more people rated their local police force as 'good' or 'excellent' than any other option. 92% of respondents felt safe on their streets during daylight hours, while this number dropped to 56% after dark. The Office for National Statistics reported that 38% of individuals who had experienced a crime and informed the police were very satisfied with the police in England and Wales in 2016/17."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_5fce71115b97ebf668c0b32ef3167d873281e0af51253fdd558ddc1eac5304ad_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: Unemployment and jobs: what’s changed under Labour?\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "unknown. The ONS has stated that an increased amount of volatility will remain in the Labour Force Survey estimates from mid-2023 and throughout 2024. As of September 2025, the UK's employment rate was 74.9%, with the number of people in employment at 34.23 million. Between June 2024 and September 2025, the number of unemployed people increased by 352,000 to just over 1.83 million, while the unemployment rate increased by 0.9 percentage points to 5.1%. The number of economically inactive people decreased by 312,000 since June 2024, with a rate of 21% as of September 2025. The number of people in payrolled employment fell by approximately 187,000 between June 2024 and November 2025, while the claimant count increased by approximately 37,800."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_a7f288a9e98edfa6c08d03d4ad6a47a8542be648aced8247ab9e28e1e1387eea_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: How does British defence spending compare with the rest of the world?\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "False. The UK holds the titles of having the second largest defence budget in NATO and the largest in the EU according to the International Institute for Strategic Studies (IISS). The Stockholm International Peace Research Institute (SIPRI) ranks the UK's defence budget as third in NATO and second in the EU, behind France. There is no accepted definition of military expenditure, leading to discrepancies in how different think tanks measure defence budgets. The UK government claimed it had the world's fourth largest defence budget based on SIPRI reports, but later switched to IISS reports after the UK dropped to sixth in SIPRI's rankings."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_929d86b974404b72ac1de2fa019b6baf3330389c3dd0f93eb50a0defda210701_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: Is Chinese investment into the UK at record levels?\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "unknown. UK Trade and Investment did not provide reliable figures to support the claim of increased Chinese investment over the last 18 months compared to the last 30 years. The Foreign and Commonwealth Office (FCO) stated there was 'virtually zero' investment from Chinese companies prior to a few years ago, making the claim plausible. The FCO noted that while the UK ranks 4th in the world for receipts of Chinese investment, much of this money may not remain in the UK as it often goes to third markets. The Office for National Statistics reported £193 million of foreign direct investment from China in 2012, which is significantly lower than other figures and indicates record levels of investment only in recent years."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_cce67f7a143e271ebe8159ec74db4098272001b9c5469ee271bedac264284246_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: Households are £900 worse off due to increased energy bills since 2010.\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "True. The figure of almost £900 is a cumulative total of the increase in energy prices from 2010 to 2016, adjusted for inflation. Energy efficiency has reduced average household energy consumption in recent years, which means actual bills may vary. Labour's figure is based on the government's estimated average household energy bills using a set amount of gas and electricity consumption. Ofgem found that in 2016, the difference between the cheapest tariffs and standard variable tariffs was £300 a year, with 66% of customers on more expensive standard variable schemes. Domestic customers on standard variable tariffs have been paying about £1.4 billion a year more than they would in a properly competitive market."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_a52c2135834edc2bb1677d8ee73b7963d2fc38f16610a08266aede3b0fe9b139_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: Council budgets: power to the people?\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "True. Since 1834, local government in Britain has become increasingly reliant on central government funding, with 60% of its income now coming from direct grants. In the 2010-11 financial year, 64% of local government income was derived from central government grants. The Department for Communities and Local Government (DCLG) indicates that government grants have increased as a proportion of local authorities' funding since 1993. In 2007, the Institute for Fiscal Studies reported that the use of ring-fenced grants grew significantly, with almost half of all government grants being ring-fenced by 2005/06. The Coalition's reforms aim to increase the proportion of local authority income raised locally to 70%, indicating a shift in funding dynamics."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_5763a1a1eb1b46fe65fa8d92d9cfb14fdb472d24309a4bfc9377abf3728be94d_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: We have an ageing population. \nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "True. According to the Office for National Statistics (ONS), 18% of people were aged 65 and over in 2016, and this proportion is predicted to rise to almost 25% by 2046. The proportion of young people aged 15 and under fell from 25% of the population in 1976 to 19% in 2016, with a prediction of 18% by 2046. 15.3 million people attended major A&E departments, which was around 12,000 more than the previous year, indicating a rising trend in A&E visits."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_a1da36c90feff6edc3dd9e769c7f58fd5482ed078d7b6cebe66a6301d055d509_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: What's behind the fall in net migration?\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "unknown. In 2012, the Home Office reported a 29% fall in the number of sponsored student visa applications and a 26% fall in the number of study visas issued. The International Passenger Survey estimates for long term student migration for the year ending March 2012 have fallen by 7% compared with the previous 12 months. Net migration of British nationals has fallen by 46,000, from -33,000 in the year to June 2010 to -79,000 in the year to June 2012. The figures quoted by Ms Cooper match data gathered through the International Passenger Survey and by the Home Office. While the net 46,000 Brits who left the country between June 2010 and June 2012 is proportionate to approximately two thirds of the 72,000 drop in net migration overall, so is the 43,000 net drop in migration from the New Commonwealth."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_a91595dedfecb62cb4d5a2169ec91e0b37fbef2aa731ae126d65e1d1b01da7f4_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: The rise in deaths is the largest for almost fifty years, prompting concerns about a crisis in elderly care.\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "True. Provisional data suggests that the increase in deaths from 2014 to 2015 was the largest annual rise since 1968. There were thought to be around 528,000 deaths last year in England and Wales, an increase of 5% from the 501,000 deaths in 2014. The Office for National Statistics indicated that the flu is behind the higher number of deaths in 2015. The Health Service Journal estimated that there were around 9.1 deaths for every 1,000 people in 2015, an increase of 5% from the rate of 8.7 for every 1,000 in 2014. According to official statisticians, the reason for the rise was people catching the flu, which led to a higher number of deaths in the first three months of 2015."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_40e3ffd565c8b02e97d087f7de671228f1c96ea763b8d7f78125df174106b9a9_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: Are only one in eight Housing Benefit claimants unemployed?\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "True. Only one in eight people drawing Housing Benefit is out of work; the rest are low earners. The economic status of all housing benefit/council tax benefit recipients is not available. Just under 13 per cent of Housing Benefit claimants are also receiving Jobseeker's Allowance. The Department for Work and Pensions admits that a small proportion of passported cases will be in part-time employment. Accurate data on the employment status of Housing Benefit claimants is not available, as the Government admits."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_c2c585734858ea1af9c2370709993f53d1bd4781f0298c4d4b834fec1e59bf79_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: NHS waiting times: one of three 18-week targets has been missed in 10 of 12 months\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "True. The 18 week target for admitted patients has not been met in ten of the twelve months from May 2014 to April 2015. 90% of patients whose treatment involved an admission to hospital should be treated within 18 weeks, which has been missed in ten of twelve months. The target for non-admitted patients is 95%, and it has been missed in two of the months since its introduction in 2008. The remaining 18 week target for all patients on the waiting list has been met since its introduction in 2012, with at least 92% of patients waiting 18 weeks or less. In August 2014, the government announced a shift in priority to treat longer-waiting patients, which was expected to temporarily increase the number of patients waiting longer than 18 weeks."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_3c3a56c60fb7692c64f783e599d722be791f0076e0cf5eb41cb781e722a9c4f3_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: What is the size of the 2025 Budget ‘black hole’?\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "unknown. Estimates put the current government's own 'black hole' at anywhere between £20 billion and £50 billion, indicating a significant budget shortfall. The National Institute of Economic and Social Research (NIESR) forecast a shortfall of £41.2 billion in the 2029/30 financial year, due to higher-than-expected borrowing and lower-than-expected growth. The Institute for Fiscal Studies (IFS) estimated that the fiscal tightening needed at the Budget could be around £22 billion if the chancellor were to keep her fiscal headroom. Changes to forecasts for government revenue from taxes and factors such as higher borrowing costs have reduced the government's fiscal headroom, impacting its ability to meet spending commitments. The Resolution Foundation indicated that higher interest costs on government debt could add £6 billion to borrowing, while policy u-turns since the Spring Statement amount to £7 billion."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_cfbda8edae42a312c99ab720f2b9c328d5b1786728de8ccc2fb530db5cb419a3_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: No gavels please, we're British\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "True. Judges in the courts of England and Wales don't use gavels. Retired Judge Advocate Robert Seymour states that judges have never used gavels in England. The Scottish Court Service has confirmed that no gavels are used in Scotland either. Gavels are used by judges in the United States, which has led to their misrepresentation in UK media. The latest information from HM Courts and Tribunals Service indicates that a gavel is used in Inner London Crown Court to alert parties to the judge's entrance."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_48a9e0917cec597eaaab4041987c5fb3d0cf6ff4417d00b512dc6e3442047457_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: The UK's deficit is one of the highest in the developed world.\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "True. Latest figures forecast the UK to have a budget deficit of 3.7% of its GDP by 2015/16, down from 4.9% in 2014/15. The UK's deficit is one of the highest among developed countries in the OECD. The UK ranks as the country with the 2nd highest deficit within the 34 OECD countries. However, the countries' figures aren't completely comparable and out-of-date UK data is used within the dataset. Some countries' most recent data is as of 2013 and some is of 2014."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_38b1d1b949c813864aa868ebe008d7a55ef18ea4387647f044f3ae5ca88c5762_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: The European Union: some facts\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "unknown. "
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_bd6dac3e45e67c5ed8a712cda0761f3475268ff59b10d694368fa281703e5087_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: How much value do international students add to the UK economy?\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "unknown. The NUS figure of £12.5 billion was based on a 2010 report by the British Council, which estimated the yearly value of UK education and training exports without a detailed breakdown. Migration Watch UK's study estimates the total value of the UK's education exports at £14.1 billion for 2008/09, with Higher Education valued at £7.9 billion. Migration Watch UK's figure of £4.3 billion is derived by excluding components of the BIS calculations that would not be affected by a cap on student visas. The £7.9 billion estimate includes income from EU students, which Migration Watch UK argues should be deducted to focus on non-EU students' contributions. Migration Watch UK proposes a more updated estimate of £5.76 billion for 2010/11, accounting for inflation and an increase in non-EU students."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_76176afbe9efdddf91cd15227a430ed5d577d74ae5f625f23cc298777acce1a7_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: Is the UK the world's 5th or 9th largest economy?\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "True. The UK's GDP in 2016 was £1,940 billion, which converts to $2,629 billion using market exchange rates, ranking it as the 5th largest economy. Using purchasing power parity (PPP) exchange rates, the UK is the 9th largest economy, with countries like India, Russia, Brazil, and Indonesia ahead of it. Market exchange rates can lead to volatility in GDP measured in US$ due to short-term exchange rate movements, as seen after the UK's vote to leave the EU. The purchasing power parity method is more stable than market exchange rates, making it preferable for comparing living standards and changes in ranking over time. The World Bank uses market exchange rates for calculating world GDP, while the IMF uses PPP, leading to differing rankings of the UK's economy."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_e0db08360da20244ef147e0938fa2d39b59d3e5a880b08ef2396a37e740f9793_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: Does smoking cost as much as it makes for the Treasury?\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "unknown. Taxes on cigarettes bring in about £12 billion in direct tax revenues. Estimates suggest costs for NHS treatments due to smoking range between £3 billion and £6 billion annually. The cost of treating smokers in England was estimated at £2.7 billion in 2006, which would be about £3.2 billion today. Policy Exchange estimated the wider costs of smoking to society at £14 billion, including NHS costs. The typical price of a pack of 20 cigarettes was £7.13 in 2013, with £5.89 of that being tax."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_94b2a5f54a7ebca6fed8869dc67b55e0af0ee95181eb89b45f012aa206f6bd3c_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: From 18 September, if you withdraw more than £200 in cash a week your bank must send your transaction details to the UK’s Financial Intelligence Unit.\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "False. A spokesperson for the National Crime Agency (NCA) confirmed that the Financial Intelligence Unit (FIU) does not receive automatic reports on anyone who removes £200 cash in a seven day period. A spokesperson for HMRC stated that the claims regarding cash withdrawals are completely false and designed to cause undue alarm and fear. The Financial Conduct Authority (FCA) indicated that it is not aware of or involved in the guidance mentioned in the videos. The FIU is responsible for receiving intelligence through Suspicious Activity Reports (SARs), but does not automatically receive reports for cash withdrawals over £200 a week. The FCA noted that banks have daily limits on cash withdrawals set for operational reasons, and these do not include automatic reporting of cash withdrawals over £200."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_0a796a5b6fcd8e035fe26f4c0a426d7cc69fc6e82f6b8e336912c1d2dfe8da75_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: It's wrong to say 4 in 5 new nurses are foreign\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "False. The Health and Social Care Information Centre (HSCIC) has corrected inaccurate reporting on the number of new nurses recruited from overseas. The Daily Mail's claim that 'four out of five new nurses on NHS wards are foreign' is based on a flawed calculation. The HSCIC explains that dividing the number of foreign nurses recruited by the net increase in nursing staff does not accurately reflect the proportion of foreign hires. According to the HSCIC's analysis, the actual proportion of new nurses who were non-British was closer to 1 in 5 up to September 2014."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_8a595c0054f46d4ce8538b028f2f326e16ce75e8a1e338db1656ecdf0fe9a2f7_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: The EU Court of Justice has decided that obese people are disabled, and so entitled to protection under employment law. \nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "True. The Court of Justice of the European Union stated that EU law does not establish a general principle of non-discrimination on grounds of obesity as such. The court clarified that obesity itself is not a disability unless it causes a limitation on an individual's ability to work or find employment. The Danish court can determine if Mr. Kaltoft's obesity qualifies as a disability based on its impact on his work capabilities. The judgment emphasizes that the effect of obesity is what matters in determining disability, not the condition itself. The ruling does not affect access to disability benefits or other entitlements outside the workplace."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_da3cdcf6a16e228f349a3d48c871c1aa5143f4f3609162c0aed47afc4e0615f0_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: How soon after childbirth can you have a Covid-19 vaccine?\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "True. The vaccines are recommended at any stage of pregnancy or any time following childbirth. The Royal College of Obstetricians and Gynaecologists (RCOG) guidance states that 'Women in the immediate postpartum period should be offered vaccination in line with the general (non-pregnant) population.' Public Health England (PHE) confirmed that women can have the vaccines at any time during pregnancy or after birth. A PHE spokesperson told Full Fact there is 'no difference in advice following caesarean section.' PHE and the NHS state that the risk of Covid-19 in pregnancy is greatest later in pregnancy."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_bdb56a93b619311867fa9252ec555acf8eedcf62d0bc3cada4b841b644acc0a6_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: How often do patients see their preferred GP?\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "False. 35% of patients are able to see their preferred doctor most of the time, according to a survey of 971,000 patients in England. 56% of patients reported having a preferred GP, while 44% did not have a preferred GP. 63% of patients with a preferred doctor can often see them, but the survey does not quantify how often patients can see their chosen doctor. The survey indicates that 42% of patients do not prefer to see a particular GP, with 2% stating there is usually only one GP available."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_cf7747ae08a97d665394294cb5d182e08791dccd20358c92cfacccc7514db1eb_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: Mobile roaming fees could return for Brits in the EU after Brexit after Theresa May confirms exit from bloc’s digital market.\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "True. Since 2017, EU laws prohibit roaming fees, allowing UK users to pay the same rates abroad as at home. After Brexit, UK network operators can reintroduce roaming charges if they choose, as EU laws will no longer apply. Wholesale prices for UK operators using EU networks are capped under EU law, but this cap will not apply after Brexit, potentially leading to increased roaming fees. The UK government may create its own laws regulating roaming fees, but this would likely require an agreement with the EU as part of a wider trade deal. Mobile operators have publicly stated their intentions to maintain surcharge-free roaming, but the future of roaming charges remains uncertain."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_2e90d56a7f529b26ba41688db33bd0f13b83289c0a7a0a2b8cbe9f1116b1527f_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: Migration misconceptions: what to watch out for as immigration tops the news agenda\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "True. The Office for National Statistics (ONS) is set to publish new net migration estimates on Thursday. False or misleading claims about migration are among the most common we fact check. Claims comparing financial support or other benefits available to asylum seekers with that available to British nationals are particularly common online. Several Labour politicians have recently overstated the number of people who have been 'deported'. Official statistics on migration come with some level of uncertainty."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_8b9fb230ca02648933cc92ecf786a9ec81eb17af8d907990646937851df1d5e4_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: The UK has a trade surplus with America.\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "True. The UK had a trade surplus with the USA of around £34 billion in the year to June 2017, according to the Office for National Statistics. In the same time period, the UK ran a trade deficit with the EU of around £80 billion. In 2015, the trade deficit with the EU was about £66 billion, primarily driven by goods. The UK had a trade deficit of just under £97 billion with the EU during that time, while having a services surplus of £17 billion. Trade asymmetries can lead to significant differences in recorded trade values between countries."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_60542b83d288742ba1b3749245a402bc0f93f31087d9a3c8e25425131cb94ff4_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: \"Why don't we just send them back to where they came from?\" The facts on asylum applications\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "False. In 2011/12, 64% of those seeking asylum had their applications rejected. The Refugee Council warns that many asylum seekers are not able to return home due to danger or refusal of permission. Most failed asylum seekers do not qualify for state support or housing once their applications have been rejected unless they can demonstrate they are planning to leave. Under Section 4 of the Immigration and Asylum Act, failed asylum seekers will receive temporary assistance if they are taking reasonable steps to arrange for their departure. The UK Border Agency does not forcibly return people in large numbers, and some rejected asylum seekers become difficult to trace."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_71528802258fd26711bbacf4d8a9558c8bac175244a85c384da5553b7c7a793e_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: How dangerous are young drivers?\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "True. Transport Minister Patrick McLoughlin stated that 'one fifth of the people killed or seriously injured on roads in 2011 were involved in a collision where at least one driver was aged under 25'. The Department for Transport's annual report on Reported Road Casualties shows that there were more than 150,000 road accidents in Great Britain in 2011, with 24 percent involving young drivers aged between 17 and 24. According to the DfT, young drivers accounted for 412 deaths or 22 percent of the total and 4,894 of them (or 20 percent of the total) were killed or seriously injured. The National Travel Survey reveals that the proportion of young men aged 17-20 holding a full driving licence declined from 41 percent in 2007 to 35 percent in 2010. The survey data indicates that young drivers have reduced their mileage more than any other group, contributing to a decrease in road deaths involving young drivers."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_a333f041fec5746b444e8c374c0eeb8a34a3a6c9fdd92cd89ec210a2594a3b7a_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: A recent Daily Mail headline bears an uncanny resemblance to the front page of a Nazi newspaper from 1933. Both papers branded particular judges as ‘Enemies of the People’.\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "False. The Daily Mail front page from 4 November 2016 depicted three UK judges and called them 'Enemies of the People'. The caption of the meme incorrectly claims that the Nazi newspaper depicted judges and included the subtitle 'get out of the way of the German Common People’s will'. The Illustrierter Beobachter published images of individuals labeled as 'Volksverräter' ('traitors of the people'), not judges. The accompanying text in the Nazi newspaper stated that the citizenship of these 33 'traitors' had been revoked and that they were already outside Germany at that time."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_d7c2d0b91a431c8f978dbceb479bbc411347fed8f7061302f41fe17921b9f8c0_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: How many households have been rehoused since the Grenfell Tower fire?\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "True. As of 13 June 2018, of the 203 households from Grenfell Tower and Grenfell Walk, 83 are now living in a permanent home. 52 are in temporary accommodation, and 68 households are living in emergency accommodation. 184 out of the 203 households have accepted an offer of a permanent home, but they’ve not all moved in yet. 62 of the households who have accepted offers for permanent homes are currently living in emergency housing and 39 are in temporary accommodation. Following the tragedy, 129 households moved out of their homes in the area surrounding Grenfell Tower."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_293528855e33912e8be6fb1e016134f27b7995ec88ffea7741866273d54d8adc_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: More NHS patient are waiting 18 weeks for treatment in England, says the Guardian. Fewer are, says the government. \nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "True. The number and proportion of NHS hospital patients in England waiting more than 18 weeks to begin treatment have risen to their highest levels in almost seven years, according to official statistics. The government's measure indicates that there were fewer patients waiting 18 weeks or more than at any point before 2010, with 7% of the waiting list having waited that long in June. In February, 13% of those admitted to hospital for treatment had waited 18 weeks or more, the highest percentage since April 2008. The total number of waiting list patients who had waited 18 weeks or more was 217,000 in June, lower than at any point before 2010. 18-week waits are also on the rise for non-admitted patients, reaching 5.4% in February, the highest level since July 2008."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_ceaf94a509cf9bf16302b8ddbabdfc65d060cc32e83158a6989ee538246833da_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: Are the British workforce lazy idlers?\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "False. Average working hours for full-timers in the UK are the highest in Europe apart from those of Austria and Greece. UK full-time employees come third on the rankings for highest average working hours according to the latest European Union Labour Force Survey. The average retirement age for men in the UK was 63.6 in 2007, which is below the statutory retirement age for men. The average retirement age for women in the UK was 61.7 in 2007, which is slightly above their state pension age. According to OECD data for 2011, the UK hovers above the OECD average in terms of GDP per hour worked."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_ddd8f8ad228bf743206becd3031a26e54f51fb874010f9cfc8fad1873a5978d4_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: A-Level results: beware of the headlines\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "True. Most year-on-year variation in A-Level performance is very marginal across England, Wales and Northern Ireland. The drop of 0.4% in the number of students achieving a C or above this year is equivalent to just over 3,000 students. In the longer context, performance levels appear fairly stable and are very similar to performance four years ago. The examination format has changed for many A-Levels in England in the last two years, which may affect comparability. Ofqual noted that students tend to perform less well in the first year of a new style of exam, as teachers are less familiar with teaching them."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_8b76a014850f11cc0f7342dbb845ffc5503d07cd7b06b3499845cb63ec7b0d72_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: The UK's record in human rights cases\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "False. Since 1966, individuals have been able to take cases against the British government to the European Court of Human Rights if they feel their ECHR rights have been violated. The overwhelming majority of cases lodged with the European Court fall at the first hurdle, with judges ruling a case 'inadmissible' for various reasons. In 2014, the Court dealt with over 86,000 applications, but only 3% were decided by a final judgment. Between 1959 and 2014, there were 513 judgments against the UK, with 301 defeats, but this does not account for cases dismissed at earlier stages. The rate of applications that led to a 'loss' was 1.8% between 1966 and 2010, indicating a slight improvement in the rate of judgments against the UK."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_67fdcd51f24d267072ae2dfbb6a0e7c84a40fe90602db84eeb41d0daebb27184_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: Trade with the EU is more than double that with Australia, Canada, India, New Zealand and the USA combined.\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "True. The total value of trade with the 27 other countries of the EU is more than double that with the Anglosphere countries, according to figures from the Office for National Statistics. In 2015, the value of trade with the five Anglosphere countries was around £208 billion, while trade with the 27 EU countries was £513 billion. We imported more than three times as many goods and services from the EU as the Anglosphere — £291 billion compared to £85 billion. Exports to the EU were almost double those to the Anglosphere, with £222 billion versus £124 billion. Economic research indicates that trade with distant countries tends to happen less than trade with nearby nations, supporting the claim that geography matters in trade."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_3702c6fc357125b245a28648e76b434f821c624f9af14845d8c76be1a6f9a1c5_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: UK residents over the age of 60 can claim a free lifetime exemption from paying the TV licence.\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "False. Blanket lifetime TV licence exemptions are not available to the over 60s in the UK. A licence is not required for those who only watch on-demand services such as Netflix. While some aged 75 and above can get a free TV licence, this only applies if the person gets Pension Credit or lives with a partner who does. Discounted TV licences are available for qualifying care homes and sheltered accommodation facilities where all residents are over the age of 60 or are disabled. TV licences were free for pensioners over the age of 75 between November 2000 and the end of July 2020, but this changed in 2020."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_9cc14848f0798fdaeb3ae008d2893b68988752df7c0b6f529168d1d097372961_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: Unemployment, nurses, and knife crime: factchecking Prime Minister's Questions\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "True. The unemployment rate is now at the lowest in nearly a decade, at 5.1%; the unemployment rate is now lower than it was at the start of the recession. Figures out today show over 31 million people in work, 600,000 more than last year. 74% of people aged 16-64 are in work—the headline employment rate—which is the highest since records began in the 1970s. 60% of people who applied to nursing courses in England didn’t get a place in 2014, according to the Royal College of Nursing. In August last year, nine out of 10 hospitals in England had fewer nurses than planned during the daytime, according to research by the Health Service Journal. Recorded knife crime in London rose 5% in the year to November 2015, as measured by the Metropolitan Police."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_18dbab58e617bb2d992368b1e8e38b70d01578f4c4d80f631506469d72e1e166_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: Heathrow expansion: what are the facts behind the third runway debate?\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "True. The House of Commons Transport Select Committee rejected the proposal for a new hub airport in the Thames Estuary and recommended expanding Heathrow instead. Heathrow is currently operating at full capacity, with 70 million passengers using the airport in the year to February 2013, which is almost a third of the UK's total airport passengers. The Department for Transport estimates that passenger demand at UK airports will increase from 211 million in 2010 to 315 million by 2030 if no new runways or terminals are built. The Transport Select Committee concluded that a third runway at Heathrow is necessary to meet existing and future demand that can be reasonably predicted. Data from the Civil Aviation Authority shows that 22% of all Heathrow passengers were transferring between flights, highlighting the importance of Heathrow as a hub airport."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_95ed06edf936055316c347e1de038f3afce809e91175b1841feef29b46f72b4a_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: The level of trust in the police\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "True. Trust and confidence in the Metropolitan Police and policing is vital. Policing stands damaged today. The Ellison Review highlighted corruption in the investigation into Stephen Lawrence's murder."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_d08c3915f838e4d388fc2b8e179fade8b5b69007271278fdbffc437c9c9db638_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: Is the UK trading at its biggest loss for decades?\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "True. The UK's balance of payments deficit of £59 billion in 2012 is the highest monetary deficit on record. Evidence from the ONS suggests the Goods deficit is fuelled by large deficits in the foods, drinks and tobacco trade and in manufactured goods. The ONS characterises the trend up to 2007 as driven by a sharp rise in the growth of imports of goods and a fall in the growth of exports of goods. Despite the widening trade deficit, the terms of trade improved up to the start of the 2008 recession, indicating a positive wealth effect."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_5a2d42c59a8e1d72655a52e6be070161569de03b0b902064fb5d0e5375f618e3_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: Tax dodging and benefit grabbing: the scale of the problems\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "False. The £120 billion estimate for tax avoided, evaded, and uncollected is claimed to be four times larger than another estimate, but it is actually closer to fourteen times larger according to the graphic. Estimates of the tax gap from HMRC have acknowledged 'many sources of potential error and uncertainty'. The £120 billion and £30 billion estimates for tax evasion and avoidance cannot both be correct, and neither is likely to be reliable. Tax Research UK claims the £120 billion estimate is based on faulty assumptions, while HMRC disputes this by stating their own statistics are more accurate. The Citizen's Advice Bureau's figures are outdated, now estimating the tax gap at £20 billion, with half attributed to unclaimed means-tested benefits."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_ffebb9d4864fe7464571cec64ce53b0556f1cf445b5bf4f42d2b9a3b4f1d752e_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: Higher education: how does the UK rank internationally?\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "unknown. Domestic tuition fees in England have trebled this academic year, while 80% of direct public funding has been withdrawn from undergraduate teaching. Public spending on higher education in the UK was lower than almost any other developed country, according to OECD data. As of 2009, public institutions in the US charged around £4,000 in annual tuition fees, while Korean universities charged £3,270, compared to England's £3,225 at that time. The UK spent 0.6% of its GDP on public higher education as of 2008, placing it at the bottom of the list of OECD countries. OECD figures indicate that UK public spending on higher education was below both the OECD and EU21 average of 1.6% and 1.9% of GDP, respectively."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_26db146636b0e26974b4a5c1c18fe9f412727c7a376a8483ec5ae231f7e3e907_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: In-work poverty is at record levels.\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "True. Six million jobs were paid less than the living wage in 2015, but this does not equate to six million people as some individuals hold multiple jobs. Last year, it was estimated that at least 5.4 million people were paid less than the living wage in 2014. The living wage used at the time of the survey was £9.15 in London and £7.85 in the rest of the UK, as calculated by the Greater London Authority and Loughborough University. Around 50% of people thought to be living in relative poverty, before housing costs, had at least one member of their family in work, the highest level since records began in 1997. Taking into account housing costs, this rises to 54%, also the highest level recorded."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_a5a93ad42c84d7ce8d0913fefb09dd476c27d8835f93e4947973d34e93447afb_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: Spring Statement 2025: fact checked\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "unknown. While no changes to VAT or employee National Insurance contributions were announced in the Budget last October, the government did increase employer NICs. The increase in employer NICs has led to accusations that Labour had broken its manifesto commitment not to increase taxes on working people. The Treasury audit forecast a £22 billion overspend in departmental day-to-day spending for 2024/25, but the extent to which this was unexpected or inherited from the previous government has been disputed. Defence spending was 2.5% of GDP in 2010, decreased to 2% in 2015, and has fluctuated since then, currently sitting at 2.3% since 2021. The latest figures published by the Office for National Statistics show that in February 2025 public sector borrowing was £10.7 billion, more than forecast."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_791023ada22e63f29a6ad50635a92ca097c8f289472ce8c97d06c1e84483f3c5_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: The government's EU leaflet: alternatives to membership\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "True. A more limited trade deal with the EU would give the UK less access to the single market than we have now, including for services, which make up almost 80% of the UK economy. Canada’s deal with the EU will give limited access for services and has so far been 7 years in the making and is still not in force. The deal has not been signed or brought into force yet due to legal technicalities and requires approval from the EU’s Council, Parliament, and possibly each individual member country. The deal is perceived to allow for fairly free trade in goods, but less free trade in services than if Canada were an EU member."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_f98f59d7fa83072503c8e03120ed111aa67cf618e4b3076e98723e80fe0dec55_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: Budget blues?\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "unknown. David Cameron's claim that youth unemployment increased by 40% under Labour is supported by figures showing it rose from around 14% in 1997 to around 20% in 2010. The youth unemployment rate peaked at over 22% in 2011 and is currently around 21%, which is higher than the 19.6% recorded in 1984, indicating a 'record high' by recent standards. Statistics from the Department for Business, Innovation and Skills confirm that there were an estimated 4.8 million private sector businesses in the UK at the start of 2012, the highest since 2000. Public sector net borrowing fell from £159 billion in 2009/10 to £121 billion in 2011/12, indicating a 24% reduction in the deficit during that period. Comparing net borrowing for the last six months of 2012 to the last six months of 2011 shows an increase of about £6 billion, suggesting fluctuations in the deficit despite an overall reduction."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_6bafc78026019a4904aab71ea662126d8580566f4da27ddecfcf402bdb07a2ba_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: What’s happening to knife crime?\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "True. Knife-related homicides in England and Wales are at their highest level since recording began in 1946, with 285 people killed by knives in 2017/18. Police-recorded knife crime has been rising consistently since 2014, with about 40,000 incidents in the 12 months to September 2018. Hospital admissions for incidents related to sharp objects have been rising and are at near-record levels, with around 5,000 cases in 2017. Knives accounted for 40% of homicide cases in England and Wales in 2017/18, a level that has remained fairly constant over the last ten years. 35% of all crime involving a knife or sharp instrument across England and Wales occurred in London in the 12 months to September 2018."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_8855ad0917625fc7d4eb42f9edbdf40356be25c6f907fd3b108f44081463bebb_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: UK economic growth within the G7\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "False. In the first six months of 2018, the UK was one of the slowest growing economies in the G7, with a growth rate of about 1.2% compared to the US at 2.9% and Germany at 1.9%. The UK economy's growth was regularly over 2% in 2014 and 2015, indicating a significant slowdown by 2018. Bad weather at the start of 2018 reduced construction, and manufacturing fell in both quarters due to a slowdown in exports. The Bank of England states that uncertainty over Brexit has affected some businesses' investment intentions, despite them being broadly positive. Inflation increased due to falls in the value of the pound after the Brexit vote, leading to a slump in household spending."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_fbeae2e07b63a14fa8e31a3314ee2dd29c8fe5e01151e6195cbb570dd22bf2a9_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: London's productivity lead over the rest of the UK\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "False. Today, every region outside London is below the national average when it comes to productivity, while London is 40% above it. The latest Office for National Statistics (ONS) data shows that in 2012 London and the South East were the only UK regions whose productivity was higher than the national average. The best measure shows London 31% above the average and the South East 8% above. The ONS measures regional labour productivity in two ways: Gross Value Added (GVA) per hour worked and GVA per 'filled job'. In 2012, productivity per hour worked was 31% higher in London and 8% higher in the South East than in the UK as a whole."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_07dd844bfbeec142c0e8e65615731cf53f411d491f7fba84000d58ed2c6e8125_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: Conservative conference 2013: exports, jobs and the deficit\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "unknown. The deficit has fallen by 30% since May 2010, which is just shy of a third, according to public sector net borrowing data from the ONS. The current budget deficit shows a reduction of nearly 37%, indicating a significant narrowing in the gap between government spending and income. UK exports to China have grown by 77% since the second quarter of 2010, but this does not account for the value of services sold to Chinese companies. Private sector employment has increased by over 1.4 million since the last full quarter of the previous government, while public sector employment has fallen by 455,000. The rise in private sector employment is only 1.16 million when considering the period solely under the Coalition's watch, excluding job transfers from Further Education colleges."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_2408f6c0c32ba036c3c4e3a697463dee00e8472d13cf8037f6daf39726d26cda_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: The increase in reported hate crimes after the EU referendum was due to the way the crimes were perceived and reported, not the number of hate crimes actually being committed.\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "False. There was a sharp increase in the number of hate crimes being recorded in England and Wales after the EU referendum, with a 41% increase in July 2016 compared to July 2015. The number of racially or religiously aggravated offences recorded by the police in July 2016 was 41% higher than the number recorded in July 2015, marking the biggest year-to-year increase since January 2013. Comparing crime surveys with police reports suggests that hate crimes are underreported, indicating a gap between the number of hate crimes experienced and those reported to the police. The increase in reported hate crimes could be due to a real rise in incidents, greater awareness among victims and witnesses, or increased sensitivity from police in recording such crimes."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "../data/blurred_images_full/blur_0fc6b5a7c1babfbf2ef80438102b4a79e521306afe331a154fe58219b3d31a29_0.png"
+          },
+          {
+            "type": "text",
+            "text": "Claim: The Department of Health and Social Care gave private firms a record £9.2 billion in 2018.\nDetermine the truthfulness and explain briefly."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "True. The Department of Health and Social Care spent roughly £9.2 billion on purchasing healthcare from independent sector providers in 2018/19. That amount represents 7.3% of all the department's budget for day-to-day operations that year. In real terms, more was spent on purchasing services from private providers in both 2015/16 and 2016/17—around £9.4 billion in each year. Research from the health think tank the King’s Fund found that the use of private providers varies across the NHS. The Health Foundation and Institute for Fiscal Studies state that the role of the private sector in providing routine care was formalised and expanded in the 2000s."
+          }
+        ]
+      }
+    ]
+  }
+]
