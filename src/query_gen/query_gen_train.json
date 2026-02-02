@@ -1,0 +1,954 @@
+[
+  {
+    "id": "93c7b044812b8e160f0c43e8ac29607cc8d509e9315e12a9c94f44bf8a467366",
+    "image": [],
+    "conversations": [
+      {
+        "from": "user",
+        "value": "Claim: More than 30,000 children aged between 10 and 15 now say that they are in gangs.\n\nProvide search queries and potential sources to verify this claim."
+      },
+      {
+        "from": "assistant",
+        "value": "{\"keywords\": \"children gangs survey site:ons.gov.uk | children gang participation report site:childrenscommissioner.gov.uk\", \"question\": \"How many children aged between 10 and 15 report being in gangs according to recent studies?\", \"source_hint\": \"ONS\"}"
+      }
+    ]
+  },
+  {
+    "id": "7b5b6da7bb32bf66456e64ea79445faf21221b2776b71cf01411bdba04d22178",
+    "image": [],
+    "conversations": [
+      {
+        "from": "user",
+        "value": "Claim: 800% increases aren't always as big as they look\n\nProvide search queries and potential sources to verify this claim."
+      },
+      {
+        "from": "assistant",
+        "value": "{\"keywords\": \"PCC public engagement site:bbc.co.uk | population data site:gov.uk\", \"question\": \"Why might an 800% increase not be as significant as it initially seems?\", \"source_hint\": \"UK Parliament\"}"
+      }
+    ]
+  },
+  {
+    "id": "d16222bd94d2ff3f9be44a3164bee80d71b5ba78750415d45fbee0a0f6a0e16c",
+    "image": [],
+    "conversations": [
+      {
+        "from": "user",
+        "value": "Claim: There has been a 400% increase in hate crime within the LGBT+ community.\n\nProvide search queries and potential sources to verify this claim."
+      },
+      {
+        "from": "assistant",
+        "value": "{\"keywords\": \"400% increase hate crime LGBT+ site:gov.uk | hate crime statistics England Wales LGBT+ site:ons.gov.uk\", \"question\": \"What is the evidence for a 400% increase in hate crime within the LGBT+ community in England and Wales?\", \"source_hint\": \"UK Government\"}"
+      }
+    ]
+  },
+  {
+    "id": "9a4a2508c57e1429f912b3401bd99a9ed4738d8ddd5e71b09b5555209d83cb5d",
+    "image": [],
+    "conversations": [
+      {
+        "from": "user",
+        "value": "Claim: In London crime has risen five times faster than the rest of the country since Sadiq Khan became Mayor in 2016.\n\nProvide search queries and potential sources to verify this claim."
+      },
+      {
+        "from": "assistant",
+        "value": "{\"keywords\": \"London crime rate rise since 2016 | site:ons.gov.uk London crime statistics\", \"question\": \"Has crime in London increased significantly more than in the rest of the UK since Sadiq Khan became mayor?\", \"source_hint\": \"ONS\"}"
+      }
+    ]
+  },
+  {
+    "id": "a58877e6c4a7bfb68d2e38036bed9a273950305f3405ff70cc14ce982b457a1f",
+    "image": [],
+    "conversations": [
+      {
+        "from": "user",
+        "value": "Claim: Absconding prisoners: the human rights case that wasn't\n\nProvide search queries and potential sources to verify this claim."
+      },
+      {
+        "from": "assistant",
+        "value": "{\"keywords\": \"prisoners absconding policy site:judiciary.gov.uk | royal courts evacuated site:bbc.co.uk\", \"question\": \"What was the High Court's ruling on the policy regarding prisoners with a history of absconding?\", \"source_hint\": \"UK Judiciary\"}"
+      }
+    ]
+  },
+  {
+    "id": "6c38a5f14ff972672d8bb47405abfafd6b630e0efd0678af29d201414b88f4c5",
+    "image": [],
+    "conversations": [
+      {
+        "from": "user",
+        "value": "Claim: Since 30 June 2023 there’s been an increase of over 700 full-time equivalent band 3 to 5 prison staff.\n\nProvide search queries and potential sources to verify this claim."
+      },
+      {
+        "from": "assistant",
+        "value": "{\"keywords\": \"prison staff increase band 3 to 5 June 2023 | site:assets.publishing.service.gov.uk band 3 to 5 prison staff statistics\", \"question\": \"What is the increase in full-time equivalent prison staff from band 3 to 5 since June 2023?\", \"source_hint\": \"UK Government\"}"
+      }
+    ]
+  },
+  {
+    "id": "c4553ec23940c08ec4082f1266519a821ca1f8554ddbd2b78bb02b1a9db8754f",
+    "image": [],
+    "conversations": [
+      {
+        "from": "user",
+        "value": "Claim: About 3-4% of reported rapes are based on false allegations.\n\nProvide search queries and potential sources to verify this claim."
+      },
+      {
+        "from": "assistant",
+        "value": "{\"keywords\": \"false rape allegations statistics site:cps.gov.uk | false rape claims number site:gov.uk\", \"question\": \"What percentage of reported rape cases are found to be false allegations?\", \"source_hint\": \"CPS\"}"
+      }
+    ]
+  },
+  {
+    "id": "90b51162e7d04c991f1dd678d82eba6f723ab18da0047f239b20092cbe64cfab",
+    "image": [
+      {
+        "image_src": "http://fullfact.org/sites/fullfact.org/files/Table1_1.jpg",
+        "image_caption": ""
+      },
+      {
+        "image_src": "http://fullfact.org/sites/fullfact.org/files/Table2.jpg",
+        "image_caption": ""
+      },
+      {
+        "image_src": "http://fullfact.org/sites/fullfact.org/files/Screen%20shot%202013-04-12%20at%2011.35.02.png",
+        "image_caption": ""
+      }
+    ],
+    "conversations": [
+      {
+        "from": "user",
+        "value": "Claim: Is anti-social behaviour on the rise?\n\nProvide search queries and potential sources to verify this claim."
+      },
+      {
+        "from": "assistant",
+        "value": "{\"keywords\": \"anti-social behaviour statistics site:ons.gov.uk | Crime Survey anti-social behaviour\", \"question\": \"What do official surveys say about the rise in anti-social behaviour?\", \"source_hint\": \"UK Legislation\"}"
+      }
+    ]
+  },
+  {
+    "id": "42ff45fd93b1b27f0886ea22d67afec4da5721d3d9c32efbef972e2b9694eabf",
+    "image": [
+      {
+        "image_src": "http://fullfact.org/sites/fullfact.org/files/Crimesurveytable.jpg",
+        "image_caption": ""
+      },
+      {
+        "image_src": "http://fullfact.org/sites/fullfact.org/files/Screen%20shot%202013-04-30%20at%2016.57.46.png",
+        "image_caption": ""
+      }
+    ],
+    "conversations": [
+      {
+        "from": "user",
+        "value": "Claim: Are austerity cuts allowing criminals to get away with violent offences?\n\nProvide search queries and potential sources to verify this claim."
+      },
+      {
+        "from": "assistant",
+        "value": "{\"keywords\": \"austerity cuts crime survey | site:bbc.co.uk austerity cuts police today programme\", \"question\": \"Are austerity measures affecting the prosecution of violent offences in the UK?\", \"source_hint\": \"Home Office\"}"
+      }
+    ]
+  },
+  {
+    "id": "3fe3e3ebd3a880badf557f4945233a21f907fbbc85b65fe43c308cc795c91342",
+    "image": [
+      {
+        "image_src": "https://fullfact.org/media/images/Drug_offences_graph.width-800.png",
+        "image_caption": "Drug_offences_graph.PNG"
+      }
+    ],
+    "conversations": [
+      {
+        "from": "user",
+        "value": "Claim: Primary school children are being used to carry drugs.\n\nProvide search queries and potential sources to verify this claim."
+      },
+      {
+        "from": "assistant",
+        "value": "{\"keywords\": \"primary school children drugs crime | site:nationalcrimeagency.gov.uk county lines drugs\", \"question\": \"Are primary school children being used to carry drugs in the UK?\", \"source_hint\": \"National Crime Agency\"}"
+      }
+    ]
+  },
+  {
+    "id": "149d12ca85e0177500fef047d46a5ea8dae10e644159583b4a16d4b27a2444a8",
+    "image": [
+      {
+        "image_src": "http://fullfact.org/sites/fullfact.org/files/commsent.png",
+        "image_caption": ""
+      },
+      {
+        "image_src": "http://fullfact.org/sites/fullfact.org/files/commsent2.png",
+        "image_caption": ""
+      }
+    ],
+    "conversations": [
+      {
+        "from": "user",
+        "value": "Claim: Are criminals caught in a revolving door of community sentencing?\n\nProvide search queries and potential sources to verify this claim."
+      },
+      {
+        "from": "assistant",
+        "value": "{\"keywords\": \"community sentencing site:sentencingcouncil.judiciary.gov.uk | reoffending figures site:justice.gov.uk\", \"question\": \"How does community sentencing impact reoffending rates?\", \"source_hint\": \"Sentencing Council\"}"
+      }
+    ]
+  },
+  {
+    "id": "16d76ae952d38e64f84dd330dd086ccab01e913eef31d4176577090f6178a281",
+    "image": [
+      {
+        "image_src": "http://fullfact.org/sites/fullfact.org/files/domestic%20violencereferral_1.JPG",
+        "image_caption": ""
+      },
+      {
+        "image_src": "http://fullfact.org/sites/fullfact.org/files/referral%20rate%20from%202007%20to%202012_2.JPG",
+        "image_caption": ""
+      }
+    ],
+    "conversations": [
+      {
+        "from": "user",
+        "value": "Claim: Are domestic abusers escaping justice as a result of police cuts?\n\nProvide search queries and potential sources to verify this claim."
+      },
+      {
+        "from": "assistant",
+        "value": "{\"keywords\": \"domestic violence police cuts site:parliament.uk | cps reports domestic abuse\", \"question\": \"Are domestic abusers escaping justice due to police cuts?\", \"source_hint\": \"UK Parliament\"}"
+      }
+    ]
+  },
+  {
+    "id": "44c5b92b60e91f236709c74a3a538a60a25acc8c025c8d733d95a16f86f21fea",
+    "image": [
+      {
+        "image_src": "http://fullfact.org/sites/fullfact.org/files/assaults.png",
+        "image_caption": ""
+      }
+    ],
+    "conversations": [
+      {
+        "from": "user",
+        "value": "Claim: Are eight prison staff assaulted every day?\n\nProvide search queries and potential sources to verify this claim."
+      },
+      {
+        "from": "assistant",
+        "value": "{\"keywords\": \"prison staff assault statistics site:gov.uk | prison staff daily assault figures\", \"question\": \"Are eight prison staff assaulted every day?\", \"source_hint\": \"UK Government\"}"
+      }
+    ]
+  },
+  {
+    "id": "c9e891bbfcb04f01a3813522c0e27e149c774fd1f47ffa37b3b00e9354b3d511",
+    "image": [
+      {
+        "image_src": "http://fullfact.org/sites/fullfact.org/files/Table2_0.jpg",
+        "image_caption": ""
+      },
+      {
+        "image_src": "http://fullfact.org/sites/fullfact.org/files/table1_0.jpg",
+        "image_caption": ""
+      },
+      {
+        "image_src": "http://fullfact.org/sites/fullfact.org/files/Screen%20shot%202013-05-16%20at%2016.11.16.png",
+        "image_caption": ""
+      },
+      {
+        "image_src": "http://fullfact.org/sites/fullfact.org/files/Detection%20table.jpg",
+        "image_caption": ""
+      },
+      {
+        "image_src": "http://fullfact.org/sites/fullfact.org/files/Detection%20Tabe%202.jpg",
+        "image_caption": ""
+      }
+    ],
+    "conversations": [
+      {
+        "from": "user",
+        "value": "Claim: Are fewer crimes being solved?\n\nProvide search queries and potential sources to verify this claim."
+      },
+      {
+        "from": "assistant",
+        "value": "{\"keywords\": \"crime solved statistics site:gov.uk | police powers procedures crime resolution\", \"question\": \"Are fewer crimes being solved in England and Wales according to recent government reports?\", \"source_hint\": \"UK Government\"}"
+      }
+    ]
+  },
+  {
+    "id": "ab2b15a4a07be5ce90b2ad6d17b4cd579f2f20910649f3125c4d1d4fbd1d142e",
+    "image": [
+      {
+        "image_src": "http://fullfact.org/sites/fullfact.org/files/jury_2_0.png",
+        "image_caption": ""
+      },
+      {
+        "image_src": "http://fullfact.org/sites/fullfact.org/files/jury_1_0.png",
+        "image_caption": ""
+      },
+      {
+        "image_src": "http://fullfact.org/sites/fullfact.org/files/jury_4_0.png",
+        "image_caption": ""
+      }
+    ],
+    "conversations": [
+      {
+        "from": "user",
+        "value": "Claim: Are juries too stupid for justice?\n\nProvide search queries and potential sources to verify this claim."
+      },
+      {
+        "from": "assistant",
+        "value": "{\"keywords\": \"justice system jury site:bbc.co.uk | juries fair PDF site:justice.gov.uk\", \"question\": \"Are juries intelligent enough to administer justice effectively?\", \"source_hint\": \"Ministry of Justice\"}"
+      }
+    ]
+  },
+  {
+    "id": "005d09fe93540f0a4ce616eaa659e54b431e309d764e5a7b113f1f0be6111771",
+    "image": [
+      {
+        "image_src": "https://fullfact.org/media/images/Youth_chart.width-800.png",
+        "image_caption": "Youth_chart.png"
+      },
+      {
+        "image_src": "https://fullfact.org/media/images/All_chart.width-800.png",
+        "image_caption": "All_chart.png"
+      }
+    ],
+    "conversations": [
+      {
+        "from": "user",
+        "value": "Claim: Two thirds of knife offenders under 25 were black or minority ethnic.\n\nProvide search queries and potential sources to verify this claim."
+      },
+      {
+        "from": "assistant",
+        "value": "{\"keywords\": \"knife offenders black minority ethnic | knife crime site:london.gov.uk\", \"question\": \"What percentage of knife offenders under 25 are black or minority ethnic?\", \"source_hint\": \"UK Government\"}"
+      }
+    ]
+  },
+  {
+    "id": "df5cc406da7a91a3501a459070ef80803c46f8bf32c88965e4dae1cd2cce955e",
+    "image": [
+      {
+        "image_src": "http://fullfact.org/sites/fullfact.org/files/Met%20Office%20crime%20screening%20figures%20screeshot.png",
+        "image_caption": ""
+      }
+    ],
+    "conversations": [
+      {
+        "from": "user",
+        "value": "Claim: Are the Metropolitan Police ignoring half of all crimes?\n\nProvide search queries and potential sources to verify this claim."
+      },
+      {
+        "from": "assistant",
+        "value": "{\"keywords\": \"Metropolitan Police ignoring crimes | site:hmic.gov.uk Metropolitan Police crimes\", \"question\": \"Are the Metropolitan Police ignoring half of all crimes?\", \"source_hint\": \"Greater London Authority\"}"
+      }
+    ]
+  },
+  {
+    "id": "31fa1ce0f7a80f467e8a7459931d804f1b5a4eb158dde2b81651f28122f395d6",
+    "image": [
+      {
+        "image_src": "http://fullfact.org/sites/fullfact.org/files/Screen%20shot%202013-04-15%20at%2014.58.32.png",
+        "image_caption": ""
+      }
+    ],
+    "conversations": [
+      {
+        "from": "user",
+        "value": "Claim: Are more married men than women suffering from domestic abuse?\n\nProvide search queries and potential sources to verify this claim."
+      },
+      {
+        "from": "assistant",
+        "value": "{\"keywords\": \"married men women domestic abuse site:ons.gov.uk | Crime Survey England Wales domestic abuse\", \"question\": \"Are more married men than women suffering from domestic abuse?\", \"source_hint\": \"ONS\"}"
+      }
+    ]
+  },
+  {
+    "id": "3fe93c4e2be1183bd02f177d3327bb945d06e71a13df9d2230ab59247bb6c6c0",
+    "image": [
+      {
+        "image_src": "https://fullfact.org/media/images/knife_pros.width-800.png",
+        "image_caption": "knife_pros.png"
+      }
+    ],
+    "conversations": [
+      {
+        "from": "user",
+        "value": "Claim: People convicted for carrying a blade are spending longer in prison.\n\nProvide search queries and potential sources to verify this claim."
+      },
+      {
+        "from": "assistant",
+        "value": "{\"keywords\": \"prison sentencing knife crime site:gov.uk | knife possession prison increase site:ons.gov.uk\", \"question\": \"Are people convicted for carrying a blade spending longer in prison?\", \"source_hint\": \"UK Government\"}"
+      }
+    ]
+  },
+  {
+    "id": "8de68baaad5c01a942e9fa897388e5774bc8cfb1132695f711d4aa09987054d5",
+    "image": [],
+    "conversations": [
+      {
+        "from": "user",
+        "value": "Claim: Are one in 10 prisoners a former soldier?\n\nProvide search queries and potential sources to verify this claim."
+      },
+      {
+        "from": "assistant",
+        "value": "{\"keywords\": \"one in 10 prisoners former soldier | prisoners former soldiers percentage\", \"question\": \"Is one in 10 prisoners a former soldier?\", \"source_hint\": \"unknown\"}"
+      }
+    ]
+  },
+  {
+    "id": "3fa3df29b32c800d3e051e5681a9a1b96651193ba20c076bdaca43a692398b2a",
+    "image": [
+      {
+        "image_src": "http://fullfact.org/sites/fullfact.org/files/styles/large/public/MoJ%20table%201.png?itok=ud4tS3JO",
+        "image_caption": ""
+      },
+      {
+        "image_src": "http://fullfact.org/sites/fullfact.org/files/styles/large/public/disposals%20graph.png?itok=DSmNmNdu",
+        "image_caption": ""
+      }
+    ],
+    "conversations": [
+      {
+        "from": "user",
+        "value": "Claim: Are one in five knife criminals cautioned?\n\nProvide search queries and potential sources to verify this claim."
+      },
+      {
+        "from": "assistant",
+        "value": "{\"keywords\": \"knife crime sentencing statistics site:cps.gov.uk | knife crime prevention act site:legislation.gov.uk\", \"question\": \"What percentage of knife crime offenders receive a caution in the UK?\", \"source_hint\": \"UK Legislation\"}"
+      }
+    ]
+  },
+  {
+    "id": "9f22ca46685f4a275fc05031eb6230b56e1493c4e486f506a5f4f85ed124c904",
+    "image": [
+      {
+        "image_src": "http://fullfact.org/sites/fullfact.org/files/styles/large/public/crime%20detection%20rates.JPG?itok=d7-FplTg",
+        "image_caption": ""
+      },
+      {
+        "image_src": "http://fullfact.org/sites/fullfact.org/files/styles/large/public/crime%20sanction%20detections_0.JPG?itok=lkf71MkF",
+        "image_caption": ""
+      }
+    ],
+    "conversations": [
+      {
+        "from": "user",
+        "value": "Claim: Are police solving fewer crimes?\n\nProvide search queries and potential sources to verify this claim."
+      },
+      {
+        "from": "assistant",
+        "value": "{\"keywords\": \"police crime solving statistics | police crime rates site:homeoffice.gov.uk\", \"question\": \"Are police solving fewer crimes?\", \"source_hint\": \"Home Office\"}"
+      }
+    ]
+  },
+  {
+    "id": "1a71f01a79b04aa16be543a9d6a5351c704d3dab68bb3350e4d438ffb0b381d7",
+    "image": [
+      {
+        "image_src": "https://fullfact.org/media/images/since_16_bar.width-800.png",
+        "image_caption": "since_16_bar.PNG"
+      },
+      {
+        "image_src": "https://fullfact.org/media/images/Last_year_graph_20181207.width-800.png",
+        "image_caption": "Last_year_graph_20181207.PNG"
+      }
+    ],
+    "conversations": [
+      {
+        "from": "user",
+        "value": "Claim: For every three victims of domestic abuse, two will be female, one will be male.\n\nProvide search queries and potential sources to verify this claim."
+      },
+      {
+        "from": "assistant",
+        "value": "{\"keywords\": \"domestic abuse victims percentage Gender | domestic abuse statistics site:ons.gov.uk\", \"question\": \"What is the gender distribution percentage among domestic abuse victims?\", \"source_hint\": \"ONS\"}"
+      }
+    ]
+  },
+  {
+    "id": "b6e79bc86911a4510b21266529a4e0fc2f416a4ec03eadebbc0adfa0a94f4509",
+    "image": [
+      {
+        "image_src": "http://fullfact.org/sites/fullfact.org/files/styles/large/public/Foreign_prisoners_UK_jails_v2.JPG?itok=AqKTSatg",
+        "image_caption": ""
+      }
+    ],
+    "conversations": [
+      {
+        "from": "user",
+        "value": "Claim: Are three quarters of the world's countries represented in our jails?\n\nProvide search queries and potential sources to verify this claim."
+      },
+      {
+        "from": "assistant",
+        "value": "{\"keywords\": \"countries represented in UK prisons | site:publications.parliament.uk inmate nationalities\", \"question\": \"Are three quarters of the world's countries represented in UK jails?\", \"source_hint\": \"Ministry of Justice\"}"
+      }
+    ]
+  },
+  {
+    "id": "9230450f67bf9c7809da00a4b052e909989160e06bd0126cf162b9fa4f0ea54f",
+    "image": [
+      {
+        "image_src": "http://fullfact.org/sites/fullfact.org/files/crime%20trends.png",
+        "image_caption": ""
+      },
+      {
+        "image_src": "http://fullfact.org/sites/fullfact.org/files/crime_gap_1.png",
+        "image_caption": ""
+      }
+    ],
+    "conversations": [
+      {
+        "from": "user",
+        "value": "Claim: Are unreliable police crime statistics concealing rising crime?\n\nProvide search queries and potential sources to verify this claim."
+      },
+      {
+        "from": "assistant",
+        "value": "{\"keywords\": \"unreliable police crime statistics site:ons.gov.uk | National Crime Recording Standard site:gov.uk\", \"question\": \"Are there discrepancies in police crime statistics that might be hiding a rise in crime?\", \"source_hint\": \"ONS\"}"
+      }
+    ]
+  },
+  {
+    "id": "8546b3f9e40d29ef58109ed286d88aa0fff3fb15131e0bac9406eb2a10471d9a",
+    "image": [
+      {
+        "image_src": "http://fullfact.org/sites/fullfact.org/files/Capture_2.PNG",
+        "image_caption": ""
+      }
+    ],
+    "conversations": [
+      {
+        "from": "user",
+        "value": "Claim: Are you more likely to be charged for drugs possession if you're black?\n\nProvide search queries and potential sources to verify this claim."
+      },
+      {
+        "from": "assistant",
+        "value": "{\"keywords\": \"drug possession racial disparity site:ons.gov.uk | likelihood black charged drug possession\", \"question\": \"Are black individuals more likely to be charged with drug possession compared to other ethnicities?\", \"source_hint\": \"ONS\"}"
+      }
+    ]
+  },
+  {
+    "id": "26360c6bd2232384a4e6930c4573f84158f1701bff50dd7d1d8b3f9af5268cca",
+    "image": [
+      {
+        "image_src": "https://fullfact.org/media/images/chart_v2.width-800.png",
+        "image_caption": "chart_v2.png"
+      }
+    ],
+    "conversations": [
+      {
+        "from": "user",
+        "value": "Claim: For every gram of cocaine consumed, four square kilometres of rainforest are destroyed\n\nProvide search queries and potential sources to verify this claim."
+      },
+      {
+        "from": "assistant",
+        "value": "{\"keywords\": \"cocaine rainforest destruction site:gov.uk | Home Office cocaine rainforest\", \"question\": \"What is the impact of cocaine consumption on deforestation according to UK government reports?\", \"source_hint\": \"UK Government\"}"
+      }
+    ]
+  },
+  {
+    "id": "ce3fd39bc278c481827034267f71c59cce760c499084ac4409792d226b85f5ba",
+    "image": [],
+    "conversations": [
+      {
+        "from": "user",
+        "value": "Claim: Being caught urinating in public could put you on the sex offenders register. \n\nProvide search queries and potential sources to verify this claim."
+      },
+      {
+        "from": "assistant",
+        "value": "{\"keywords\": \"urinating in public sex offenders register UK | site:legislation.gov.uk sex offenders register public urination\", \"question\": \"Can urinating in public lead to being placed on the sex offenders register in the UK?\", \"source_hint\": \"UK Legislation\"}"
+      }
+    ]
+  },
+  {
+    "id": "f3cf016c8ae143aa47aa658f11b00d6c5d8e2174a5d05235fb9b08e652933b2e",
+    "image": [],
+    "conversations": [
+      {
+        "from": "user",
+        "value": "Claim: Officers are being injured on duty at a rate of 28 assaults a day.\n\nProvide search queries and potential sources to verify this claim."
+      },
+      {
+        "from": "assistant",
+        "value": "{\"keywords\": \"police officer assaults 28 a day | site:assets.publishing.service.gov.uk officer assaults statistics\", \"question\": \"How frequently are police officers assaulted on duty according to recent government reports?\", \"source_hint\": \"UK Government\"}"
+      }
+    ]
+  },
+  {
+    "id": "05db63e948204ee506f92de920a1ee666976591b951cfbb576ff34db88519626",
+    "image": [
+      {
+        "image_src": "http://fullfact.org/sites/fullfact.org/files/Capture_6.JPG",
+        "image_caption": ""
+      }
+    ],
+    "conversations": [
+      {
+        "from": "user",
+        "value": "Claim: Bad and dangerous to know: do men commit almost all crime?\n\nProvide search queries and potential sources to verify this claim."
+      },
+      {
+        "from": "assistant",
+        "value": "{\"keywords\": \"crime statistics men site:gov.uk | crime perpetrator site:ons.gov.uk\", \"question\": \"Do men commit the majority of crimes?\", \"source_hint\": \"ONS\"}"
+      }
+    ]
+  },
+  {
+    "id": "e1fb87ee610ca6f6418cf9ad62830644565b1b6f27d6ef87164f7a45d0b2d862",
+    "image": [
+      {
+        "image_src": "https://fullfact.org/wp-content/uploads/2014/06/Original-headline.png",
+        "image_caption": "Original headline"
+      }
+    ],
+    "conversations": [
+      {
+        "from": "user",
+        "value": "Claim: BBC withdraws claim that social media crimes 'at least half' of front line policing\n\nProvide search queries and potential sources to verify this claim."
+      },
+      {
+        "from": "assistant",
+        "value": "{\"keywords\": \"BBC withdraws social media crimes headline | site:bbc.co.uk amended headline\", \"question\": \"Did the BBC withdraw a claim about social media crimes and policing?\", \"source_hint\": \"BBC\"}"
+      }
+    ]
+  },
+  {
+    "id": "24ba77bdd2acaaffe9b29bf91bd7eb6121a48e7d92f00d90c786349cfcc8551c",
+    "image": [
+      {
+        "image_src": "https://fullfact.org/media/images/Ethnicity_graphic.width-800.png",
+        "image_caption": "Ethnicity graphic.png"
+      }
+    ],
+    "conversations": [
+      {
+        "from": "user",
+        "value": "Claim: Black people and justice: the viral poster, factchecked\n\nProvide search queries and potential sources to verify this claim."
+      },
+      {
+        "from": "assistant",
+        "value": "{\"keywords\": \"Black people justice UK site:gov.uk | Black Lives Matter protests UK statistics\", \"question\": \"What are the statistics on black people's treatment in the UK criminal justice system and unemployment rates?\", \"source_hint\": \"UK Legislation\"}"
+      }
+    ]
+  },
+  {
+    "id": "fd57caef38c40d18e108496587b904b49447a155403a21c041bd18d059201d6d",
+    "image": [
+      {
+        "image_src": "https://fullfact.org/media/images/Ethnicity_criminal_justice_system_final.width-800.png",
+        "image_caption": "Ethnicity criminal justice system final.png"
+      }
+    ],
+    "conversations": [
+      {
+        "from": "user",
+        "value": "Claim: Black people and criminal justice\n\nProvide search queries and potential sources to verify this claim."
+      },
+      {
+        "from": "assistant",
+        "value": "{\"keywords\": \"black people criminal justice statistics site:gov.uk | criminal justice system racial bias site:ons.gov.uk\", \"question\": \"What evidence is there of racial bias against Black people in the UK criminal justice system?\", \"source_hint\": \"ONS\"}"
+      }
+    ]
+  },
+  {
+    "id": "617a0ec885e1b569bc432ac1b5ed7397ea284d413f923dfb407497c36baee83b",
+    "image": [],
+    "conversations": [
+      {
+        "from": "user",
+        "value": "Claim: While Boris Johnson was mayor, the murder rate fell.\n\nProvide search queries and potential sources to verify this claim."
+      },
+      {
+        "from": "assistant",
+        "value": "{\"keywords\": \"murder rate London Boris Johnson | site:gov.uk historical crime data\", \"question\": \"Did the murder rate in London fall while Boris Johnson was mayor?\", \"source_hint\": \"UK Government\"}"
+      }
+    ]
+  },
+  {
+    "id": "09a4bfc46c5ba4bdb31059120c182edbe1a7a161d5f845f957c5cb48d7183d5a",
+    "image": [
+      {
+        "image_src": "https://fullfact.org/media/images/Vertical_27.width-800.png",
+        "image_caption": "Debunk arresting boys for waving England flag"
+      }
+    ],
+    "conversations": [
+      {
+        "from": "user",
+        "value": "Claim: A video shows UK police arresting an eight-year-old old boy and his friend for waving the English flag in public.\n\nProvide search queries and potential sources to verify this claim."
+      },
+      {
+        "from": "assistant",
+        "value": "{\"keywords\": \"UK police arrest waving English flag video | UK police arrest children site:bbc.co.uk\", \"question\": \"Did UK police arrest two boys for waving the English flag?\", \"source_hint\": \"BBC\"}"
+      }
+    ]
+  },
+  {
+    "id": "1d2f6182f6a862544a2dc3b25cc30b3b7818d674a6bc3dcd1e8b9b352b71c530",
+    "image": [
+      {
+        "image_src": "http://fullfact.org/sites/fullfact.org/files/judiciarysex2_0.jpg",
+        "image_caption": ""
+      }
+    ],
+    "conversations": [
+      {
+        "from": "user",
+        "value": "Claim: Is Britain among Europe's worst for employing female judges?\n\nProvide search queries and potential sources to verify this claim."
+      },
+      {
+        "from": "assistant",
+        "value": "{\"keywords\": \"UK female judges statistics | site:bbc.co.uk UK women judges ranking\", \"question\": \"Is the UK one of the worst in Europe for employing female judges?\", \"source_hint\": \"UK Judiciary\"}"
+      }
+    ]
+  },
+  {
+    "id": "1bebb96635d89f4d8aea46fb132ff7234ccaacd4fb592d196ff723100ff42963",
+    "image": [],
+    "conversations": [
+      {
+        "from": "user",
+        "value": "Claim: Reversing recent cuts to Capital Gains Tax will save £2.7 billion.\n\nProvide search queries and potential sources to verify this claim."
+      },
+      {
+        "from": "assistant",
+        "value": "{\"keywords\": \"Capital Gains Tax revenue savings | site:gov.uk Capital Gains Tax rates changes\", \"question\": \"How much revenue is estimated to be saved by reversing recent cuts to Capital Gains Tax in the UK?\", \"source_hint\": \"UK Parliament\"}"
+      }
+    ]
+  },
+  {
+    "id": "d15cf53f481060411f80609b0be8abd39dc693d2818fd75d43330564b3cd1ee8",
+    "image": [],
+    "conversations": [
+      {
+        "from": "user",
+        "value": "Claim: Recent changes to the law mean killers could avoid whole life terms by pleading guilty.\n\nProvide search queries and potential sources to verify this claim."
+      },
+      {
+        "from": "assistant",
+        "value": "{\"keywords\": \"killers avoid whole life terms guilty | site:legislation.gov.uk whole life tariffs changes\", \"question\": \"What are the recent changes to the law regarding whole life terms for killers pleading guilty?\", \"source_hint\": \"UK Legislation\"}"
+      }
+    ]
+  },
+  {
+    "id": "a14d32e7cac35946d67f09e653ca44120840f700db1dc8f54a1d3bf7aa0eafe7",
+    "image": [
+      {
+        "image_src": "https://fullfact.org/media/images/Prosecutions_10-17.width-800.png",
+        "image_caption": "Prosecutions_10-17.PNG"
+      },
+      {
+        "image_src": "https://fullfact.org/media/images/Prosecutins_other_adults.width-800.png",
+        "image_caption": "Prosecutins_other_adults.PNG"
+      },
+      {
+        "image_src": "https://fullfact.org/media/images/Prosecutions_possession_NOT_INDEXED.width-800.png",
+        "image_caption": "Prosecutions_possession_NOT_INDEXED.PNG"
+      }
+    ],
+    "conversations": [
+      {
+        "from": "user",
+        "value": "Claim: Police catch 11 year-olds being used to sell drugs.\n\nProvide search queries and potential sources to verify this claim."
+      },
+      {
+        "from": "assistant",
+        "value": "{\"keywords\": \"11 year-olds sell drugs police | under-18s prosecuted cannabis\", \"question\": \"How many under-18s are being prosecuted for selling cannabis?\", \"source_hint\": \"unknown\"}"
+      }
+    ]
+  },
+  {
+    "id": "52bd8a8ebcd20d77498102c6928f865ad922d6114e1042aadfcdc0310b381b4c",
+    "image": [
+      {
+        "image_src": "https://fullfact.org/wp-content/uploads/2015/07/justice_delayed2.png",
+        "image_caption": ""
+      },
+      {
+        "image_src": "https://fullfact.org/wp-content/uploads/2015/07/maladministration_of_justice1.png",
+        "image_caption": ""
+      }
+    ],
+    "conversations": [
+      {
+        "from": "user",
+        "value": "Claim: More than half of criminal trials in England and Wales have to rescheduled or called of.\n\nProvide search queries and potential sources to verify this claim."
+      },
+      {
+        "from": "assistant",
+        "value": "{\"keywords\": \"criminal trials rescheduled England Wales site:gov.uk | criminal court trial delay statistics\", \"question\": \"What percentage of criminal trials in England and Wales are rescheduled or canceled?\", \"source_hint\": \"UK Judiciary\"}"
+      }
+    ]
+  },
+  {
+    "id": "6b6cdcea0976ea522adff5e4445080704a753ba6c8ef88caae1312fcdf0d46ed",
+    "image": [
+      {
+        "image_src": "https://fullfact.org/media/images/Crime_in_England_and_Wales.width-800.png",
+        "image_caption": "Crime_in_England_and_Wales.png"
+      },
+      {
+        "image_src": "https://fullfact.org/media/images/Crime_gap.width-800.png",
+        "image_caption": "Crime_gap.png"
+      }
+    ],
+    "conversations": [
+      {
+        "from": "user",
+        "value": "Claim: Crime in England and Wales\n\nProvide search queries and potential sources to verify this claim."
+      },
+      {
+        "from": "assistant",
+        "value": "{\"keywords\": \"crime statistics England Wales site:ons.gov.uk | National Crime Reporting Standards 10%\", \"question\": \"How has crime in England and Wales been reported and what are the criticisms?\", \"source_hint\": \"UK Parliament\"}"
+      }
+    ]
+  },
+  {
+    "id": "9acc73a910c94baad053196256b99bc42028769948573c839dc7eb23fc82bcf6",
+    "image": [],
+    "conversations": [
+      {
+        "from": "user",
+        "value": "Claim: Crime has been falling and not just because of the lockdowns.\n\nProvide search queries and potential sources to verify this claim."
+      },
+      {
+        "from": "assistant",
+        "value": "{\"keywords\": \"crime fall England Wales site:gov.uk | crime statistics lockdown site:ons.gov.uk\", \"question\": \"Has crime decreased in England and Wales not just due to lockdowns?\", \"source_hint\": \"ONS\"}"
+      }
+    ]
+  },
+  {
+    "id": "87fab57d941ac69c361c25d2aa76b057e68cb9db692d8e16498c0b29b8314f86",
+    "image": [],
+    "conversations": [
+      {
+        "from": "user",
+        "value": "Claim: Crime is starting to rise.\n\nProvide search queries and potential sources to verify this claim."
+      },
+      {
+        "from": "assistant",
+        "value": "{\"keywords\": \"crime starting to rise site:ons.gov.uk | violent offences and sexual offences\", \"question\": \"Is crime starting to rise according to recent statistics in England and Wales?\", \"source_hint\": \"ONS\"}"
+      }
+    ]
+  },
+  {
+    "id": "2d9fc76c269783f71d8b7f934df920c009a20cd89b73dfdc07fb4f583ad4a503",
+    "image": [
+      {
+        "image_src": "http://fullfact.org/sites/fullfact.org/files/head_sun.png",
+        "image_caption": ""
+      },
+      {
+        "image_src": "http://fullfact.org/sites/fullfact.org/files/head_mail.png",
+        "image_caption": ""
+      },
+      {
+        "image_src": "http://fullfact.org/sites/fullfact.org/files/policewarnings_0.png",
+        "image_caption": ""
+      }
+    ],
+    "conversations": [
+      {
+        "from": "user",
+        "value": "Claim: Crime statistics: how many warnings do you need?\n\nProvide search queries and potential sources to verify this claim."
+      },
+      {
+        "from": "assistant",
+        "value": "{\"keywords\": \"notifiable offence list site:gov.uk | crime statistics site:ons.gov.uk\", \"question\": \"Where can I find information on crime statistics and notifiable offence lists?\", \"source_hint\": \"ONS\"}"
+      }
+    ]
+  },
+  {
+    "id": "fa9a5725a54422a95683796863ad5960c054d56993a3a2a25389d039a6a63500",
+    "image": [
+      {
+        "image_src": "https://fullfact.org/media/images/crime_in_england_and_wales_y73OsBf.width-800.png",
+        "image_caption": "crime_in_england_and_wales_y73OsBf.png"
+      }
+    ],
+    "conversations": [
+      {
+        "from": "user",
+        "value": "Claim: Reported crime is rising under the Conservatives.\n\nProvide search queries and potential sources to verify this claim."
+      },
+      {
+        "from": "assistant",
+        "value": "{\"keywords\": \"crime rising Conservatives site:ons.gov.uk | crime rise police forces UK\", \"question\": \"Is reported crime rising in the UK under the Conservative government?\", \"source_hint\": \"ONS\"}"
+      }
+    ]
+  },
+  {
+    "id": "3b239f55e4f2dbc0a33ed2b0432ba67c6615e059bfc4488970a10f0c4dcda067",
+    "image": [],
+    "conversations": [
+      {
+        "from": "user",
+        "value": "Claim: If you are in the UK and under coronavirus lockdown with an abusive partner dial 999, wait to be connected, press 55 & hang up.\n\nProvide search queries and potential sources to verify this claim."
+      },
+      {
+        "from": "assistant",
+        "value": "{\"keywords\": \"999 press 55 silent solution | site:policeconduct.gov.uk domestic abuse call 999\", \"question\": \"How can someone in the UK use the Silent Solution system during a lockdown with an abusive partner?\", \"source_hint\": \"IOPC\"}"
+      }
+    ]
+  },
+  {
+    "id": "f2f1107589dd144fa56db03e85def4580b38dc68fcbe2b9e26c2798bf00202a6",
+    "image": [],
+    "conversations": [
+      {
+        "from": "user",
+        "value": "Claim: Did crime rates just double overnight?\n\nProvide search queries and potential sources to verify this claim."
+      },
+      {
+        "from": "assistant",
+        "value": "{\"keywords\": \"crime rates increase site:ons.gov.uk | England and Wales crime figures 2016\", \"question\": \"Did crime rates double overnight in England and Wales?\", \"source_hint\": \"ONS\"}"
+      }
+    ]
+  },
+  {
+    "id": "26911d47753a6998811162721d25f9caa550f2ba7167b50a1ae8bce4b3fed781",
+    "image": [],
+    "conversations": [
+      {
+        "from": "user",
+        "value": "Claim: Difficult to measure off-street prostitution\n\nProvide search queries and potential sources to verify this claim."
+      },
+      {
+        "from": "assistant",
+        "value": "{\"keywords\": \"off-street prostitution measurement | difficulties measuring prostitution\", \"question\": \"Why is it difficult to measure off-street prostitution?\", \"source_hint\": \"unknown\"}"
+      }
+    ]
+  },
+  {
+    "id": "a6db4ea05a6046e5cdad73649e84f8aeb51035034b0195cd3e9532d17d2e7169",
+    "image": [
+      {
+        "image_src": "http://fullfact.org/sites/fullfact.org/files/styles/large/public/BCS_perceptions_of_crime.JPG?itok=p4CusnHt",
+        "image_caption": ""
+      }
+    ],
+    "conversations": [
+      {
+        "from": "user",
+        "value": "Claim: Do crime statistics mask a growing problem with anti-social behaviour?\n\nProvide search queries and potential sources to verify this claim."
+      },
+      {
+        "from": "assistant",
+        "value": "{\"keywords\": \"anti-social behaviour crime statistics site:statisticsauthority.gov.uk | British Crime Survey site:homeoffice.gov.uk\", \"question\": \"Do crime statistics fail to adequately reflect the prevalence of anti-social behaviour?\", \"source_hint\": \"Home Office\"}"
+      }
+    ]
+  },
+  {
+    "id": "f31ed042aaa324fddbc65a8b00483adbb3393d841616ff3b1fdd7e32cce1eace",
+    "image": [
+      {
+        "image_src": "http://fullfact.org/sites/fullfact.org/files/abuse1.jpg",
+        "image_caption": ""
+      },
+      {
+        "image_src": "http://fullfact.org/sites/fullfact.org/files/abuse2.jpg",
+        "image_caption": ""
+      }
+    ],
+    "conversations": [
+      {
+        "from": "user",
+        "value": "Claim: Do half of convicted paedophiles avoid jail?\n\nProvide search queries and potential sources to verify this claim."
+      },
+      {
+        "from": "assistant",
+        "value": "{\"keywords\": \"Criminal Justice Statistics paedophiles jail | site:justice.gov.uk Sexual Offences Act 2003 paedophiles\", \"question\": \"Do half of convicted paedophiles avoid jail in recent years?\", \"source_hint\": \"UK Legislation\"}"
+      }
+    ]
+  }
+]
