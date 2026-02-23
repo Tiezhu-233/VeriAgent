@@ -171,7 +171,7 @@ def validate_query_overlap(claim: str, keywords: str) -> bool:
     return True
 
 
-# 域名->统一 source_hint 映射（可按你的数据继续补）
+# 域名->统一 source_hint 映射
 DOMAIN_HINT = {
     "ons.gov.uk": "ONS",
     "bbc.co.uk": "BBC",
@@ -432,7 +432,7 @@ def main():
     processed_dataset: List[Dict[str, Any]] = []
     fail_count = 0
 
-    LIMIT = int(os.getenv("QUERYGEN_LIMIT", "50"))  # 测试：环境变量可覆盖
+    LIMIT = int(os.getenv("QUERYGEN_LIMIT", "1000"))  # 测试：环境变量可覆盖
     count = 0
 
     for entry in tqdm(read_jsonl(in_path), desc="Generating pseudo queries"):
@@ -470,7 +470,7 @@ def main():
     with out_path.open("w", encoding="utf-8") as f:
         json.dump(processed_dataset, f, ensure_ascii=False, indent=2)
 
-    logging.info(f"✅ Saved {len(processed_dataset)} samples to {out_path}. Failed: {fail_count}")
+    logging.info(f" Saved {len(processed_dataset)} samples to {out_path}. Failed: {fail_count}")
 
 
 if __name__ == "__main__":

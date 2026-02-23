@@ -14,7 +14,7 @@ from peft import LoraConfig, get_peft_model, TaskType, prepare_model_for_kbit_tr
 from qwen_vl_utils import process_vision_info
 
 # ================= 配置 =================
-MODEL_ID = "Qwen/Qwen2-VL-7B-Instruct"  # 或 "Qwen/Qwen2-VL-7B-Instruct" (根据显存选择)
+MODEL_ID = "Qwen/Qwen2-VL-7B-Instruct"  # 或 "Qwen/Qwen2-VL-7B-Instruct"
 DATA_PATH = "./data_qwen/train_qwen.json"
 OUTPUT_DIR = "./output_qwen_lora"
 MAX_LENGTH = 1024
@@ -146,7 +146,7 @@ def main():
         num_train_epochs=2,
         learning_rate=1e-4,
         report_to="wandb",  # <--- 开启 W&B 报告
-        run_name="qwen-vl-optimized-v1",  # <--- 给这次训练起个名字
+        run_name="qwen-vl-optimized-v1",
         logging_steps=1,  # <--- 设为 1，这样每一个 Step 都会画点，曲线最平滑
         save_steps="epoch",
         fp16=False,
