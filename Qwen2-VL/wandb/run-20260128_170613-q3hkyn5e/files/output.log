@@ -1,0 +1,43 @@
+  0%|                                                                                                                                                                             | 0/98 [00:00<?, ?it/s]/mnt/scratch/users/sgrma10/envs/instructblip/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1181: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/mnt/scratch/users/sgrma10/envs/instructblip/lib/python3.12/site-packages/torch/utils/checkpoint.py:232: UserWarning: None of the inputs have requires_grad=True. Gradients will be None
+  check_backward_validity(args)
+`use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`...
+/mnt/scratch/users/sgrma10/envs/instructblip/lib/python3.12/site-packages/torch/autograd/graph.py:865: UserWarning: The AccumulateGrad node's stream does not match the stream of the node that produced the incoming gradient. This may incur unnecessary synchronization and break CUDA graph capture if the AccumulateGrad node's stream is the default stream. This mismatch is caused by an AccumulateGrad node created prior to the current iteration being kept alive. This can happen if the autograd graph is still being kept alive by tensors such as the loss, or if you are using DDP, which will stash a reference to the node. To resolve the mismatch, delete all references to the autograd graph or ensure that DDP initialization is performed under the same stream as subsequent forwards. If the mismatch is intentional, you can use torch.autograd.graph.set_warn_on_accumulate_grad_stream_mismatch(False) to suppress this warning. (Triggered internally at /pytorch/torch/csrc/autograd/input_buffer.cpp:240.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+  2%|███▎                                                                                                                                                                 | 2/98 [00:40<31:56, 19.97s/it][34m[1mwandb[0m: [33mWARNING[0m Fatal error while uploading data. Some run data will not be synced, but it will still be written to disk. Use `wandb sync` at the end of the run to try uploading.
+{'loss': 12.0754, 'grad_norm': 1.9056999683380127, 'learning_rate': 0.0001, 'epoch': 0.02}
+{'loss': 11.9115, 'grad_norm': 1.8679460287094116, 'learning_rate': 9.897959183673469e-05, 'epoch': 0.04}
+ 12%|████████████████████                                                                                                                                                | 12/98 [04:01<28:39, 20.00s/it]Traceback (most recent call last):
+{'loss': 12.4898, 'grad_norm': 2.0019078254699707, 'learning_rate': 9.79591836734694e-05, 'epoch': 0.06}
+{'loss': 12.3305, 'grad_norm': 2.255441427230835, 'learning_rate': 9.693877551020408e-05, 'epoch': 0.08}
+{'loss': 12.5861, 'grad_norm': 2.3743932247161865, 'learning_rate': 9.591836734693878e-05, 'epoch': 0.1}
+{'loss': 12.3821, 'grad_norm': 2.549466371536255, 'learning_rate': 9.489795918367348e-05, 'epoch': 0.12}
+{'loss': 12.7439, 'grad_norm': 2.803157329559326, 'learning_rate': 9.387755102040817e-05, 'epoch': 0.15}
+{'loss': 12.1721, 'grad_norm': 2.81361722946167, 'learning_rate': 9.285714285714286e-05, 'epoch': 0.17}
+{'loss': 11.907, 'grad_norm': 2.947246789932251, 'learning_rate': 9.183673469387756e-05, 'epoch': 0.19}
+{'loss': 11.6587, 'grad_norm': 3.0786287784576416, 'learning_rate': 9.081632653061225e-05, 'epoch': 0.21}
+{'loss': 11.3729, 'grad_norm': 3.082043170928955, 'learning_rate': 8.979591836734695e-05, 'epoch': 0.23}
+{'loss': 11.5542, 'grad_norm': 3.383052349090576, 'learning_rate': 8.877551020408164e-05, 'epoch': 0.25}
+  File "/mnt/scratch/users/sgrma10/fyp/Qwen2-VL/train_qwen_vl.py", line 178, in <module>
+    main()
+  File "/mnt/scratch/users/sgrma10/fyp/Qwen2-VL/train_qwen_vl.py", line 169, in main
+    trainer.train()
+  File "/mnt/scratch/users/sgrma10/envs/instructblip/lib/python3.12/site-packages/transformers/trainer.py", line 2325, in train
+    return inner_training_loop(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/scratch/users/sgrma10/envs/instructblip/lib/python3.12/site-packages/transformers/trainer.py", line 2674, in _inner_training_loop
+    tr_loss_step = self.training_step(model, inputs, num_items_in_batch)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/scratch/users/sgrma10/envs/instructblip/lib/python3.12/site-packages/transformers/trainer.py", line 4071, in training_step
+    self.accelerator.backward(loss, **kwargs)
+  File "/mnt/scratch/users/sgrma10/envs/instructblip/lib/python3.12/site-packages/accelerate/accelerator.py", line 2852, in backward
+    loss.backward(**kwargs)
+  File "/mnt/scratch/users/sgrma10/envs/instructblip/lib/python3.12/site-packages/torch/_tensor.py", line 630, in backward
+    torch.autograd.backward(
+  File "/mnt/scratch/users/sgrma10/envs/instructblip/lib/python3.12/site-packages/torch/autograd/__init__.py", line 364, in backward
+    _engine_run_backward(
+  File "/mnt/scratch/users/sgrma10/envs/instructblip/lib/python3.12/site-packages/torch/autograd/graph.py", line 865, in _engine_run_backward
+    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt

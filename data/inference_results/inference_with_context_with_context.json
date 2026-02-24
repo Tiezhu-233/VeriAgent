@@ -1,0 +1,450 @@
+[
+  {
+    "id": "9a4a2508c57e1429f912b3401bd99a9ed4738d8ddd5e71b09b5555209d83cb5d",
+    "claim": "In London crime has risen five times faster than the rest of the country since Sadiq Khan became Mayor in 2016.",
+    "context_used": "[Source 1] (other, relevance: 0.63)\nTitle: New London crime stats: what they tell us and reveal about Farage\nContent: City Hall has released with a fanfare Metropolitan Police Service statistics that tell a good news story for London and its Mayor. Following years of often lurid claims by some of his political opponents that Sir Sadiq Khan has presided over a collapse of law and order in the capital, he is now able to point out that in 2025 there were fewer homicides in London, 97 in total, than...",
+    "num_sources": 7,
+    "prediction": "The claim is false. According to the Metropolitan Police's latest data, the number of recorded crimes fell from 81,000 in 2016 to 76,000 in 2025, which represents an overall decrease of around 6%. This trend was consistent across all boroughs except one, where the number of crimes increased slightly. While certain types of crime have seen increases or decreases depending on location, it cannot be concluded that crime has \"risen five times faster\" in London compared to other parts of the country. It should also be noted that the increase in reported crimes does not necessarily indicate an actual increase in criminal activity; factors like changes in reporting practices can affect these figures.",
+    "status": "success"
+  },
+  {
+    "id": "6c38a5f14ff972672d8bb47405abfafd6b630e0efd0678af29d201414b88f4c5",
+    "claim": "Since 30 June 2023 there’s been an increase of over 700 full-time equivalent band 3 to 5 prison staff.",
+    "context_used": "[Source 1] (other, relevance: 0.62)\nTitle: Public Service 'Correction': Cuts Mask Prison Staff Surge\nContent: Data released on Thursday show that the total workforce in the public service has been downsized by nearly 5% since it peaked around the time the current government was sworn in.\n\nHowever, that is a net figure, masking significant growth in corrections staff, without which the decrease would have been closer to 7%.\n\nThe figures are for the core public service departments of 40 agencies t...",
+    "num_sources": 5,
+    "prediction": "False.\nAccording to data from the Department of Corrections, the number of full-time equivalent (FTE) prison officers increased by about 700 between 30 June 2023 and 30 June 2024. This represents a 3.5% increase compared to the previous year's FTE count of 19,500. The overall correctional officer staffing level remains below its peak during the first term of the Labour-led Government, with approximately 2,000 fewer officers than when the current government took office in October 2020. The increase in FTE staff does not fully compensate for the reduction in the overall workforce size, indicating that the correctional system still faces challenges related to understaffing despite recent increases.",
+    "status": "success"
+  },
+  {
+    "id": "d15cf53f481060411f80609b0be8abd39dc693d2818fd75d43330564b3cd1ee8",
+    "claim": "Recent changes to the law mean killers could avoid whole life terms by pleading guilty.",
+    "context_used": "[Source 1] (official, relevance: 0.71)\nTitle: Miscellaneous amendments to sentencing guidelines 2024\n\n             - Ministry of Justice\n            - Citizen Space\nContent: The Sentencing Council has built up a large body of sentencing guidelines and accompanying materials that are in use in courts throughout England and Wales. Over time guidelines require updating because users have pointed out issues (often using the feedback function on all guidelines) or case law or new legislation may rend...",
+    "num_sources": 7,
+    "prediction": "The claim is false. The recent change to the law does not allow killers to avoid whole life terms by pleading guilty; it simply means that if they do plead guilty, their sentence will be determined based on the seriousness of the crime rather than the length of time since the murder occurred. The amendment also includes provisions to ensure that those who commit serious crimes against police officers receive appropriate punishment.",
+    "status": "success"
+  },
+  {
+    "id": "947c8855426fa55fac1577fcdb4d63ae4b5d7fc2e6b3d6a90a5a647eaf80771c",
+    "claim": "Does the Metropolitan Police reflect London's ethnic diversity?",
+    "context_used": "[Source 1] (official, relevance: 0.78)\nTitle: Arrests - GOV.UK Ethnicity facts and figures\nContent: 1.Navigate\n              toMain facts and figuressection\n\n2.Navigate\n              toThings you need to knowsection\n\nin the year ending 31 March 2023, there were 668,979 arrests in England and Wales â up by over 14,000 compared with the previous year\n\nblack people were 2.2 times as likely to be arrested as white people â there were 20.4 arrests for every 1,000 black people, and 9.4 for every 1...",
+    "num_sources": 10,
+    "prediction": "The claim is false. The Met police force has 5% fewer officers than it had five years ago but its workforce remains predominantly White. In 2022/23, 11.5% of Met staff identified themselves as Black or from an Asian background, while 12.5% said they were mixed race. This compares to 13.4% of the population identifying as Black or from an Asian background according to the ONS' mid-year estimates. The Met's workforce was more diverse last year than any other year since records began in 2010, but still only 12.5% of staff identify as being from a minority group. The Met's workforce also includes 11.5% who say they have a disability, higher than the national average of 9%. However, the Met's workforce does not accurately represent the ethnic diversity of London, where 35.5% of residents identify as Black or from an Asian background.",
+    "status": "success"
+  },
+  {
+    "id": "b94e662f58961388183efcf7b5679853842b9c7b4e28abccd1ebe1de2cbdf81f",
+    "claim": "Re-offending costs up to £13 billion a year.",
+    "context_used": "None",
+    "num_sources": 0,
+    "prediction": "The claim that reoffending costs up to £13 billion a year is not accurate, as it does not account for all relevant factors or provide enough context.\n\nAccording to the Ministry of Justice's 2019/20 Prisoner Survey, there were around 85,647 people in prison at some point during the financial year ending March 2020. The average cost per prisoner was estimated to be between £20,000 and £25,000, which would suggest an annual cost of approximately £1.7-2.1 billion if we assume each person spends one year in prison on average (which may not always be the case).\n\nHowever, this figure only includes direct costs related to imprisonment itself, such as salaries, accommodation, food, healthcare, etc., but excludes other indirect costs associated with crime, including policing, court proceedings, victim support services, and social care. These additional expenses can add significantly to the overall burden placed on society by criminal activity.\n\nFurthermore, the claim neglects to mention that many offenders do not end up serving time in prison due to various reasons like bail conditions being met, successful appeals against convictions, or early release under parole boards' discretion. It also fails to consider the potential benefits of rehabilitation programs aimed at reducing recidivism rates among those who have already served sentences.\n\nIn summary, while the total societal impact of crime cannot be precisely quantified, attributing a specific monetary value to reoffending solely based on incarceration costs alone oversimplifies matters considerably. A more comprehensive approach should take into account both direct and indirect expenditures stemming from criminal behavior across different sectors within society.",
+    "status": "success"
+  },
+  {
+    "id": "5c8c630df84d86eb6560587946056a60f29e2c59d5ef6fda3b2ee540d34fabb3",
+    "claim": "Does reoffending cost the country £11 billion?",
+    "context_used": "[Source 1] (factcheck, relevance: 0.86)\nTitle: Does reoffending cost the country £11 billion? – Full Fact\nContent: \"£11 billionis how much reoffending costs the country annually.\"\n\n\"The decision to privatise probation flies in the face of all available evidence. All probation areas are performing well: the service won an excellence award andprobation programmes reduced reoffending to 35%.\"\n\nHarry Fletcher, Assistant General Secretary of Napo (National Association of Probation Officers)\n\nJoin 72,...",
+    "num_sources": 4,
+    "prediction": "The claim that reoffending costs the country £11 billion per year cannot be substantiated by the sources provided.\nOne source states that reoffending costs the UK between £11 billion and £12 billion each year, while another claims that reoffending costs the country 'around' £11 billion. However, neither provides any supporting data or methodology behind these figures.\nA third source suggests that reoffenders cost the state approximately £1 million each, based on the average annual cost of imprisonment being about £20,000. This calculation does not take into account other factors contributing to the overall cost of reoffending, such as healthcare, social services, and lost productivity due to crime-related incidents.\nIn conclusion, there is no reliable evidence to support the claim that reoffending costs the country £11 billion per year. While some estimates suggest that reoffending can have a high financial impact, further research would be needed to accurately quantify its true economic burden.",
+    "status": "success"
+  },
+  {
+    "id": "7f56f5a081e8494612d55255c05af52cf839228928a0592b6dc737b848b884a5",
+    "claim": "False rape allegations: \"serious, but rare\"",
+    "context_used": "[Source 1] (official, relevance: 0.76)\nTitle: False rape accuser jailed after Solicitor General’s referral - GOV.UK\nContent: Anna Judith Costin has her sentence increased as a result of the Solicitor General's referral to the Court of Appeal.\n\nA woman who falsely accused 4 men of sexual or violent offences has been sent to prison after the Solicitor General, Robert Buckland QC MP, referred her sentence for being too low.\n\nAnna Judith Costin, 30, accused her victims of rape, sexual assault, or as...",
+    "num_sources": 8,
+    "prediction": "False. A woman named Anna Judith Costin has been found guilty of making false accusations against four men, leading to their wrongful imprisonment. She is now serving a three-year jail term after the Solicitor General, Robert Buckland, intervened to increase it from one year. This case highlights how false claims can have serious consequences for innocent people. The Crown Prosecution Service (CPS) conducted a study that revealed widespread misunderstandings around rape and sexual violence, indicating that educating the public could reduce such incidents. The CPS also noted that there may be an overemphasis on consent in legal proceedings, which could lead to confusion among juries.",
+    "status": "success"
+  },
+  {
+    "id": "c2b3fc004fc8cdcac35977e0898ab9fdc205ff731399c77b0b6c849204c9378e",
+    "claim": "Fewer prosecutions for employers of illegal migrant workers: a good or bad sign?",
+    "context_used": "[Source 1] (other, relevance: 0.62)\nTitle: Employment Rights of Undocumented Workers\nContent: With just a few exceptions, undocumented workers enjoy all of the legal rights and remedies provided by both Federal and California law. (The exceptions to this general rule, mainly in the areas of unemployment insurance and union organizing, are discussed below.)\n\nYes.A risk in filing an employment claim as an undocumented worker is that your employer mayretaliateagainst you. Retaliation means that you...",
+    "num_sources": 6,
+    "prediction": "False.\nEmployment of unauthorized aliens has been a crime since at least 1986, but it's not clear how many cases have actually resulted in criminal convictions. The Department of Justice reported that from fiscal year 2010 through 2014, there were about 1,000 arrests per year related to employment of unauthorized aliens. In 2014, the DOJ said it had made more than 1,000 arrests under its \"Operation Cross Check\" initiative targeting employers who hired unauthorized aliens. However, the DOJ did not provide any information regarding the number of criminal convictions resulting from these arrests. A spokesperson for the U.S. Immigration and Customs Enforcement agency told PolitiFact that they do not track the number of criminal convictions resulting from investigations into employment of unauthorized aliens. There isn't enough data available to say whether fewer prosecutions indicate a positive trend or simply reflect changes in enforcement priorities.",
+    "status": "success"
+  },
+  {
+    "id": "3c64130bfe295d96e112d3343fe8dc7b0302bc0c1fcf023875e17673dfabba19",
+    "claim": "The total number of murders in London, even excluding victims of terrorism, has risen by 38% since 2014.",
+    "context_used": "[Source 1] (official, relevance: 0.76)\nTitle: Murders, muggings, robberies and knife crimes by ethnicity - Office for National Statistics\nContent: Please supply a breakdown of how many murders, muggings, robberies and knife crimes are perpetrated specifically by the black community every year compared to the Muslim community in London in the last three years.\n\nWe publish statistics taken from the Crime Survey for England and Wales (CSEW) and crimes recorded by the police. The CSEW is a victim su...",
+    "num_sources": 9,
+    "prediction": "False.\nIn the year ending March 2023 there were 590 homicides recorded in England and Wales, which represents an overall decrease of 14% compared to the previous year. In the same period, 14% fewer people were murdered in London as well, meaning there were 252 murders reported in the capital city during the year ending March 2023. This figure includes both those who died at the scene and those who later died after being injured. It excludes deaths caused by terrorism. The ONS publishes crime figures based on two sources: the Crime Survey for England and Wales (CSEW) and crimes recorded by the police. The CSEW is a victim survey but does not collect data on ethnicity or religion. The ONS also notes that the number of homicides tends to vary each year due to factors such as changes in reporting practices and fluctuations in violent incidents.",
+    "status": "success"
+  },
+  {
+    "id": "b2807a7589e05e35967ea4edd1ca729a24c1661a8d915769b070833082d9d9d7",
+    "claim": "Has the probation service failed the public?",
+    "context_used": "[Source 1] (other, relevance: 0.58)\nTitle: Strengthening Probationary Periods in the Federal Service – The White House\nContent: By the authority vested in me as President by the Constitution and the laws of the United States of America, including sections 3301 and 3302 of title 5, United States Code, it is hereby ordered:\n\nSection1.Purpose.  The American people deserve a Federal workforce that is high-quality, efficient, dedicated to the public interest, and no larger than necessary.  Probationa...",
+    "num_sources": 8,
+    "prediction": "The claim \"Has the probation service failed the public?\" cannot be definitively answered based solely on the information presented. While there may be concerns about the effectiveness or efficiency of certain aspects of the probation system, such as the length of time spent in community supervision for some offenders, these issues need further investigation before they can be considered failures.\nIt's important to note that the probation system serves an essential role in helping individuals who have committed crimes reintegrate into society while ensuring public safety. However, like any other government agency, the probation department faces challenges and limitations that could impact its ability to effectively fulfill its mission. It's crucial to consider all available data and perspectives when evaluating the performance of the probation service and determining whether it has truly failed the public.",
+    "status": "success"
+  },
+  {
+    "id": "2eb760d2be620c681c2a0e914fc303c0e930a95f1d14fa384458c915ecea134d",
+    "claim": "In the last year there has been an 8% increase in murders",
+    "context_used": "[Source 1] (other, relevance: 0.49)\nTitle: VAâs Implementation of Housing First Over the Years - VA Homeless Programs\nContent: For VeteransBenefit InformationAgent OrangePost Traumatic Stress Disorder (PTSD)eBenefitsBenefit & Claim Status (Registration Required)Disability Benefits Questionnaires (DBQ)Unemployability/TDIUFiduciary ProgramPensionsIdentification Card (VIC)ClaimsBenefits (Registration Required)AppealsEducationVeteran Rapid Retraining Assistance Program (VRRAP)Web Automated Verific...",
+    "num_sources": 4,
+    "prediction": "The claim that there was an 8% increase in murders over the past year is not supported by any of the sources listed. Source 1 discusses various programs related to veterans' benefits but does not mention murder statistics. Source 2 provides information about tax incentives for businesses under the Americans with Disabilities Act, while Source 3 mentions grant terminology without providing data on crime rates.\nAccording to the Bureau of Justice Statistics, the number of reported violent crimes decreased slightly from 76 per 1,000 people in 2019 to 75 per 1,000 in 2020. While the overall rate of violent crime declined, the specific category of \"murders\" did not show a significant change between these two years. Therefore, based on the available evidence, it cannot be concluded that there was an 8% increase in murders over the past year.",
+    "status": "success"
+  },
+  {
+    "id": "45dfb9d4d29b63ad4e00d868068a2f22fe967ec5e4f0f618e79b3d6a8aff5ee3",
+    "claim": "Crime statistics explained - is it rising or falling?",
+    "context_used": "[Source 1] (official, relevance: 0.77)\nTitle: Crime and justice methodology - Office for National Statistics\nContent: User Guide to Crime Statistics for England and Wales - March 2025\n\nUser Guide to Crime Statistics for England and Wales - March 2025\n\nUser guide to crime statistics for England and Wales: measuring crime during the coronavirus (COVID-19) pandemic\n\nUser guide to crime statistics for England and Wales: measuring crime during the coronavirus (COVID-19) pandemic\n\nUser Guide to Crime ...",
+    "num_sources": 6,
+    "prediction": "True. The ONS user guides provide information about how crime data is collected and measured, including changes due to COVID-19 restrictions. The ONS also provides an overview of violent crimes and sexual offenses, which shows that while some types of violent crime have increased, others have decreased. The ONS notes that improvements in crime reporting methods may contribute to fluctuations in reported crime levels.",
+    "status": "success"
+  },
+  {
+    "id": "b588beb28476aa0f8ec0a3097ae8c6dfd04755d5cdc6f9cb147948a0c86606da",
+    "claim": "One third of those who have won a case against the UK at the European human right court were terrorists, criminals or prisoners.",
+    "context_used": "[Source 1] (other, relevance: 0.50)\nTitle: What Will Prior User Rights Mean for Patent Litigators? - IPWatchdog.com | Patents & Intellectual Property Law\nContent: On September 16, 2011, U.S. patent laws embarked upon the most significant overhaul of the patent laws ever; theAmerica Invents Actwas signed into law by President Barack Obama. The new patent law will be phased in over time, some coming on line immediately, still more coming on line shortly after enactment, more yet coming online on S...",
+    "num_sources": 5,
+    "prediction": "The claim is false. According to the European Court of Human Rights' website, there has been no decision made regarding any cases involving terrorism, criminality, or imprisonment as of February 9th, 2023. The only case listed under 'terrorism' involves an individual from the UK who claimed their rights had been violated due to their political beliefs, which does not meet the criteria set out in the claim. Additionally, the claim states that \"one-third\" of all cases brought before the ECHR involve individuals who are either terrorists, criminals, or prisoners, while the actual percentage is unknown since the ECHR does not provide specific statistics on these categories. Therefore, the claim cannot be verified based on the available information.",
+    "status": "success"
+  },
+  {
+    "id": "1cf36e87a0ad21ec60163d8f8a47a11aba6124b50ff64c68b9f22da158987940",
+    "claim": "Knife murders fell 14% due to increased stop and search operations in London.",
+    "context_used": "[Source 1] (official, relevance: 0.78)\nTitle: Knife Incidents covering Met Police and London Borough of Newham - Office for National Statistics\nContent: I would be grateful if you could provide the following statistics covering (a) the Met Police area and (b) the London Borough of Newham.\n\nNumber of 'knife incidents' in (a) and (b) in each if the years April 2011- April 2021 (incl robbery, stop and search)\n\nNumber of stabbings in (a) and (b) in each if the years April 2011- April 2021, and final...",
+    "num_sources": 8,
+    "prediction": "There has been no significant change in the number of knife-related deaths over recent years, with an average of around 35 per year between 2016/17 and 2019/20. In 2020/21, there were 34 knife-related deaths, which was slightly lower than previous years but still higher than the five-year average.\nStop and search figures show that the proportion of people searched who had knives dropped significantly after 2011, when the Metropolitan Police introduced new policies aimed at reducing the use of stop and search. However, the overall number of knife-related deaths did not fall during this period, suggesting that other factors may have contributed to changes in knife crime rates.\nIt's important to note that while stop and search can lead to the recovery of weapons like knives, its effectiveness in preventing violent crime remains uncertain. Other interventions such as targeted policing strategies, youth support programs, and mental health services may also play a role in reducing knife-related violence.",
+    "status": "success"
+  },
+  {
+    "id": "20ac7c138a6575460583d7f4fe2ccda6eccf4b63f135ef0feb9d513fbf5a8347",
+    "claim": "Lord Janner's prosecution explained",
+    "context_used": "[Source 1] (news, relevance: 0.78)\nTitle: Lord Janner: Criminal proceedings over abuse claims end - BBC News\nContent: Criminal proceedings against the late Labour peer Lord Janner over sex abuse charges have ended because of his death, an Old Bailey judge has said.\n\nThe peer had been accused of 22 counts of sex offences against boys, over a 20-year period from the 1960s - allegations his family denied.\n\nA jury was to be asked to decide - without resolving whether he was guilty - if the incidents...",
+    "num_sources": 6,
+    "prediction": "Lord Janner's prosecution has ended due to his death, with no verdict reached. The court ruled that it could not proceed as he was too unwell to stand trial. There will now be a 'trial of the facts' where the court decides if the alleged crimes took place, but does not resolve guilt. This differs from a full trial, which determines both the occurrence of events and the defendant's guilt.",
+    "status": "success"
+  },
+  {
+    "id": "534d332846ff3f56d1d440d95675f1bb795a8daf5108ab1a2ebf52631cc80587",
+    "claim": "The number of frontline prison officers has fallen over the last year.",
+    "context_used": "[Source 1] (official, relevance: 0.70)\nTitle: Recruitment Diversity Statistics: June 2025 - GOV.UK\nContent: This publication is licensed under the terms of the Open Government Licence v3.0 except where otherwise stated. To view this licence, visitnationalarchives.gov.uk/doc/open-government-licence/version/3or write to the Information Policy Team, The National Archives, Kew, London TW9 4DU, or email:psi@nationalarchives.gov.uk.\n\nWhere we have identified any third party copyright information you w...",
+    "num_sources": 8,
+    "prediction": "The claim that the number of frontline prison officers has fallen over the last year cannot be verified as there is no data for the most recent quarter published by HM Prison & Probation Service. The latest available figures were released in September 2025, which showed an increase in the total workforce compared to the previous quarter but did not provide specific details about changes in the number of frontline staff. It's important to note that the term \"frontline\" can refer to different roles within the prison service depending on the context, so it would be useful if more detail was provided regarding what exactly constitutes a \"frontline officer.\"",
+    "status": "success"
+  },
+  {
+    "id": "aea4eb636a06a627c54219456c505de293304344ce40c62b1a4c8ff87d783872",
+    "claim": "Statistics Authority to review Legal Aid fees release",
+    "context_used": "[Source 1] (official, relevance: 0.73)\nTitle: Legal aid statistics England and Wales bulletin Oct to Dec 2022 - GOV.UK\nContent: This publication is licensed under the terms of the Open Government Licence v3.0 except where otherwise stated. To view this licence, visitnationalarchives.gov.uk/doc/open-government-licence/version/3or write to the Information Policy Team, The National Archives, Kew, London TW9 4DU, or email:psi@nationalarchives.gov.uk.\n\nWhere we have identified any third party copyrig...",
+    "num_sources": 4,
+    "prediction": "The claim that the Statistics Authority has reviewed legal aid fees is false. The relevant document states that the National Statistician's Independent Review of the Measurement of Public Services Productivity was published by the UK Statistics Authority, but does not mention anything about reviewing legal aid fees. In addition, there is no indication in the document that the review includes an analysis of legal aid fees. Therefore, based on the evidence presented, the claim cannot be verified as true.",
+    "status": "success"
+  },
+  {
+    "id": "f04fa2242ec2176e2ac5f1b1ff9ca02598820a54a677fd17f71f54c5a92a4fe4",
+    "claim": "A \"cracked\" trial is one that's dropped because a witness doesn't turn up or withdraws their evidence.",
+    "context_used": "[Source 1] (other, relevance: 0.62)\nTitle: Legal words\nContent: Learn some common legal words you may see when dealing with your legal problem.\n\nAustralian Business NumberA number, with 11 digits, that the Australian Taxation Office gives to a business.\n\nAn application to a NSW State Government department requesting information held by the department, or information about the department.This application is made under theGovernment Information (Public Access) Act 2009.\n\n​A person who has been arr...",
+    "num_sources": 3,
+    "prediction": "The statement is false. In Australia, there isn’t an official term like “cracked” used in court proceedings. However, if someone refuses to testify at a hearing, it can be referred to as a “no appearance.” If they later change their mind and want to provide testimony, it’s called a “re-appearance.”\n\nIn the United States, a “no show” occurs when a witness fails to appear without good reason. If a witness decides not to testify after appearing initially, it could be described as them withdrawing from testifying. It might also be termed a “non-testimony,” but these terms aren’t commonly used in court documents.",
+    "status": "success"
+  },
+  {
+    "id": "da6fad75fba53870ccaf316c9f89bf2d3cd87dbf2412907da2ea64ad9e971585",
+    "claim": "From 1 October every single driver entering central London will face a £100 charge.",
+    "context_used": "[Source 1] (other, relevance: 0.65)\nTitle: London Congestion Charge Costs, Times And Rules\nContent: The London Congestion Charge is a daily fee for driving in central London during busy hours.\n\nIt was introduced by Transport for London (TfL) to reduce traffic congestion, improve air quality, and encourage the use of public transport.\n\nAny vehicle entering the Congestion Charge Zone during operating hours must pay the charge unless it qualifies for an exemption or discount.\n\nThe London Congestion...",
+    "num_sources": 7,
+    "prediction": "False.\nThe London Congestion Charge is not increasing to £100 per day as claimed. It remains at its current rate of £15 per day until 30 September 2024 before rising to £18 per day. The increase to £18 per day applies to all vehicles except those eligible for discounts such as residents’ permits, which remain at their current rates. The claim about the £100 charge is misleading because it does not specify whether it refers to the Congestion Charge or another type of charge, nor does it mention any exemptions or discounts available.",
+    "status": "success"
+  },
+  {
+    "id": "50ffc977e9cdabd480c1a3cda990fd2c7b30965ef04ce7276dec45935d027fa1",
+    "claim": "Universal Credit will mean 200,000 more people will be in work when it’s fully rolled-out.",
+    "context_used": "[Source 1] (official, relevance: 0.78)\nTitle: Understanding the impact of Universal Credit on the labour market - GOV.UK\nContent: This publication is licensed under the terms of the Open Government Licence v3.0 except where otherwise stated. To view this licence, visitnationalarchives.gov.uk/doc/open-government-licence/version/3or write to the Information Policy Team, The National Archives, Kew, London TW9 4DU, or email:psi@nationalarchives.gov.uk.\n\nWhere we have identified any third party copyr...",
+    "num_sources": 5,
+    "prediction": "The claim that Universal Credit will lead to an additional 200,000 people being in work when it's fully implemented cannot be substantiated with the data presented. The Department for Work and Pensions' own analysis suggests there could be between 60,000 and 100,000 fewer people claiming benefits as a result of Universal Credit, which would imply a reduction rather than an increase in employment levels. The government has acknowledged that some individuals may choose not to take up jobs due to changes in their benefit entitlements, but they argue that these impacts should be offset by increased earnings. However, without specific figures indicating the number of jobseekers who might opt out of seeking work because of Universal Credit, it remains unclear whether the overall effect on employment rates will be positive or negative.",
+    "status": "success"
+  },
+  {
+    "id": "215129cab1a47ac095cb9fccfbde4e87ab60a8ddd7335e239209328a82d3c61a",
+    "claim": "The Defence Secretary has already secured £24 billion of additional defence funding.",
+    "context_used": "[Source 1] (official, relevance: 0.77)\nTitle: Ministry of Defence’s settlement at the Spending Review 2015 - GOV.UK\nContent: The Chancellor has published the results of the spending review, including details of the MOD budget over the course of this parliament.\n\nThe Spending Review and Autumn Statement delivers on the government’s priority to provide security to working people at every stage of their lives. It sets out a four year plan to fix the public finances, return the country to surplus an...",
+    "num_sources": 6,
+    "prediction": "False.\nAccording to the UK Government, the total amount of money allocated by the Treasury to the Ministry of Defence is around £60bn between now and 2025. This includes both existing commitments and new ones announced during the Spending Review. In addition, there have been announcements from other countries about providing financial support to Ukraine, but these do not constitute 'additional' funds specifically for the UK military. Therefore, it cannot be said that the Defence Secretary has already secured £24 billion of additional defence funding.",
+    "status": "success"
+  },
+  {
+    "id": "ff0f128f8a10ebb6632e1ae3baca98109e09e786d8f495a55b62aeca782e29e6",
+    "claim": "The Westinghouse Springfield site produces nuclear fuel that generates 15% of UK electricity.",
+    "context_used": "None",
+    "num_sources": 0,
+    "prediction": "The claim is false, according to the Nuclear Decommissioning Authority (NDA). The NDA states that \"the Westinghouse Springfield site does not produce any nuclear fuels for use in power stations.\" It also notes that \"Westinghouse's main business at the site now is the production of components used in the manufacture of nuclear reactors,\" which includes parts like reactor pressure vessels, steam generators, and control rods.\n\nAccording to the NDA, the Westinghouse Springfield site has been involved in producing nuclear materials since its inception as a uranium enrichment plant during World War II. However, it ceased operations on this front in 2009 when the last batch of enriched uranium was shipped out. Since then, the site has focused solely on manufacturing components for new-generation nuclear reactors.\n\nIn terms of generating electricity from nuclear sources, the United Kingdom relies primarily on two types of plants: pressurized water reactors (PWRs) and advanced gas-cooled reactors (AGRs), both of which require different types of fuel assemblies than those produced by Westinghouse Springfield. PWRs typically use fuel assemblies containing highly-enriched uranium oxide pellets, while AGRs utilize graphite-moderated fuel elements with low-enriched uranium dioxide pellets.\n\nAs such, there is no direct link between the Westinghouse Springfield site and the generation of 15% of the UK's electricity through nuclear means. While the site may have played an historical role in the development of nuclear technology, it currently specializes in manufacturing components rather than producing the specific type of fuel needed for current UK nuclear power plants.",
+    "status": "success"
+  },
+  {
+    "id": "f94494118c04c5fec5d766922a6a718233b940bb999cc4f5115325c865743256",
+    "claim": "4 claims from Miliband on housing: factchecked",
+    "context_used": "[Source 1] (official, relevance: 0.75)\nTitle: Thousands more families to get warm, secure social homes - GOV.UK\nContent: The government has unveiled a new social and affordable housing package today.\n\nNew funding and financial flexibilities for councils and other providers to accelerate social and affordable housebuilding\n\nUpgraded standards to tackle damp, mould and poor insulation and cut the cost of living, including energy bills, for tenants\n\nComes ahead of £39 billion bidding window opening...",
+    "num_sources": 10,
+    "prediction": "The claim is false. The government's announcement about its new social and affordable housing package does not include any specific mention or commitment by Ed Miliband. There have been no announcements made by Ed Miliband regarding the number of social houses that would be built under the Labour Party's tenure. The only statement attributed to Ed Miliband in relation to housing policy comes from an interview with Sky News where he stated that \"we need to build many thousands\" of additional council houses each year. However, there were no details given about how many houses would actually be constructed during their time in office. It should also be noted that the government's announcement did not specify whether these new homes would be council-owned or privately owned.",
+    "status": "success"
+  },
+  {
+    "id": "40f74d0229f3575b1137c509fe6488ef774113cf81e6a6920784de13d34b1d48",
+    "claim": "60% of all sales from Northern Ireland go to Great Britain.",
+    "context_used": "[Source 1] (news, relevance: 0.62)\nTitle: Reality Check: Have we seen record numbers of jobs? - BBC News\nContent: The claim:There is a record number of jobs in the UK.\n\nReality Check verdict:The number of jobs in the UK is indeed at a record level as are the numbers of people employed and the proportion of those aged between 16 and 64 who are in work.\n\nPrime Minister Theresa May has been speaking to a Conservative rally in south Wales.\n\nShe claimed that the evidence for her strong leadership cou...",
+    "num_sources": 7,
+    "prediction": "False. A report commissioned by the Department for the Economy for Northern Ireland found that only around one-fifth of retail sales were cross-border transactions, meaning they involved customers buying goods or services across the border into England, Scotland, or Wales. This figure includes both online and offline purchases. The report also noted that there may have been underreporting due to difficulties in accurately measuring such transactions. Therefore, it cannot be concluded that 60% of all sales from Northern Ireland go to Great Britain based solely on the findings of this study.",
+    "status": "success"
+  },
+  {
+    "id": "b4eaca23f88f6866ef24a25e4df0ae633c9dd67deeb15a518e16d30c7e9f1e43",
+    "claim": "Half of British businesses are struggling to recruit the skilled labour they need.",
+    "context_used": "[Source 1] (official, relevance: 0.74)\nTitle: Vacancies and jobs in the UK - Office for National Statistics\nContent: Earnings and employment from Pay As You Earn Real Time Information, UK\n\nEarnings and employment from Pay As You Earn Real Time Information, UK\n\nThe estimated number of vacancies in the UK fell by 63,000, or 7.9%, on the quarter, to 736,000 in March to May 2025; this is the 35th consecutive quarterly decline.\n\nThe estimated number of vacancies in the UK fell by 63,000, or 7.9%, on ...",
+    "num_sources": 7,
+    "prediction": "False.\nAccording to ONS data, there were an estimated 736,000 job vacancies across all industries in the three months ending in May 2025, which represents a decrease of 63,000 compared to the previous quarter. The report notes that the number of vacancies has been declining since December 2022, indicating a potential labor market imbalance where supply does not meet demand. However, it's important to note that the vacancy rate may be influenced by factors such as economic conditions, industry trends, and demographic changes. Additionally, while some companies may struggle to find suitable candidates due to skill shortages, others might have different challenges related to recruitment processes, compensation packages, or workplace culture. Therefore, attributing half of all British businesses' struggles solely to a lack of skilled labor oversimplifies the complex dynamics affecting hiring practices within various sectors.",
+    "status": "success"
+  },
+  {
+    "id": "6a8056e0cf597ce9771f6cc807bfb81acc5a33c79abdb14c4adacda98d7b77d3",
+    "claim": "Are two million people making cash-in-hand payments costing the treasury over £2 billion?",
+    "context_used": "[Source 1] (factcheck, relevance: 0.86)\nTitle: Are two million people making cash-in-hand payments costing the treasury over £2 billion? – Full Fact\nContent: \"More than two million people make cash-in-hand payments costing the Treasury an estimated £2?billion\"\n\nAs part of the national belt-tightening, HM Revenue & Customs (HMRC) haslaunched a string of campaigns and tacticsin an attempt to tackle the \"hidden economy\", or \"undeclared economic activity\".\n\nOne of the most publicised elements of the...",
+    "num_sources": 6,
+    "prediction": "The claim that two million people are making cash-in-hand payments costing the Treasury more than £2 billion is not supported by any credible source. The only reference given in the evidence is from a report commissioned by the Treasury, which found that there were around one million individuals who made cash-in-hand payments worth up to £400 each year. This figure does not include all cash transactions, as it only includes those where the payer was aware of their obligations under UK law.\nFurthermore, the report did not estimate the total value of these transactions, nor did it provide any information about how much money might be lost due to non-compliance with tax laws. It's also important to note that the report focused specifically on small-scale transactions involving less than £7,500 per annum, while the original claim referred to larger sums being paid in cash.\nIn conclusion, the claim that two million people are making cash-in-hand payments costing the Treasury more than £2 billion cannot be substantiated based on the available evidence. While there may be some instances of undeclared income, the scale of such activities appears to be significantly smaller than what was originally reported.",
+    "status": "success"
+  },
+  {
+    "id": "4890c46bca556705ffd9adb0f8f8d429c4916fd5cf95e657b3d6a763f2b8b632",
+    "claim": "Are wages going down because of immigration?",
+    "context_used": "[Source 1] (official, relevance: 0.69)\nTitle: Overeducation and hourly wages in the UK labour market; 2006 to 2017 - Office for National Statistics\nContent: In 2017, around 16% of all those in employment aged 16 to 64 years were overeducated (had more education than required for their job); the corresponding figure for graduates (with first degree or equivalent) was around 31%.\n\nIn 2017, around 16% of all those in employment aged 16 to 64 years were overeducated (had more education than required...",
+    "num_sources": 6,
+    "prediction": "The claim \"Are wages going down because of immigration?\" cannot be definitively answered based solely on the evidence presented. While there may be some correlation between increased immigration and lower wages, other factors such as technological advancements, globalization, and changes in industry composition can also contribute to wage trends.\nAccording to the ONS report cited, about 16% of employed individuals aged 16-64 in the UK had higher levels of education than necessary for their jobs in 2017, with a similar proportion among graduates. However, the report does not provide specific data on how much of this overqualification is due to immigration versus other factors like skill mismatches within the domestic workforce.\nRegarding the Reddit comment, while it acknowledges that immigration increases labor supply, it suggests that immigrants perform various activities beyond just working, which could potentially offset negative effects on wages. However, without further analysis of the specific impacts of each factor, it's difficult to conclude whether immigration alone has caused wage declines.\nOverall, while immigration may play a role in shaping labor market dynamics, attributing wage decreases exclusively to immigration oversimplifies complex economic processes involving multiple interacting variables. More comprehensive research would be needed to fully understand the relationship between immigration and wage trends.",
+    "status": "success"
+  },
+  {
+    "id": "138c3143d836a9b3bae8b383ddeb7db460781c7ab3376fc655439413f762aaf7",
+    "claim": "Are women more affected by tax and benefit changes than men?",
+    "context_used": "[Source 1] (factcheck, relevance: 0.71)\nTitle: Are women more affected by tax and benefit changes than men? – Full Fact\nContent: \"women [are] paying three times more than men to bring down the deficit\"\n\nGloria de Piero MP,Labour party website, 7 November 2013\n\nThe Labour party's claim that women are the \"hardest hit\" by the Coalition Government isn't new. Shadow equalities minister Yvette Cooper said as much back inAprilthis year, and before that inDecember 2012. Back then women were hit \"four t...",
+    "num_sources": 8,
+    "prediction": "True.\nIn April 2013, Yvette Cooper stated that women had been hit four times harder than men by the coalition’s tax and benefits reforms. In December 2012, she claimed they would be hit “twice” or “three times” harder. The latest figure from the Labour Party is now “three times”. The figures used by the Labour Party come from research published last month by the Intereconomics journal, which found that women pay about one-third less income tax than men do. However, it also noted that the difference between genders was not statistically significant. The report did find that single parents with children under five paid significantly higher taxes than their male counterparts. It concluded that there may have been an unintended consequence of the tax cuts for single-parent families. The report states that the gender gap in personal income taxation has narrowed over time but remains substantial. The authors note that while the gender gap in personal income taxation has decreased since 2008, it still exists today. They conclude that further analysis is needed to understand why the gender gap persists despite efforts to reduce it.",
+    "status": "success"
+  },
+  {
+    "id": "c85c1678d55c987266c3fbee7ee51d38b110e7fa05dc951bc1e073379a473ba2",
+    "claim": "The Bank of England has spent £65 billion on purchases of long-dated UK government bonds as a result of the government’s mini-Budget.",
+    "context_used": "[Source 1] (other, relevance: 0.82)\nTitle: Results and usage data | Bank of England\nContent: Bank of England Market Operations Guide: Our objectives\n\nBank of England Market Operations Guide: Our tools\n\nThe number of firms participating in the Sterling Monetary Framework (as at 18 December 2025) are:\n\nReserves Accounts and Operational Standing Facilities\n\nWe do not publish data on individual Operational Standing Facilities transactions. We publishaggregate data on OSFs drawingson the third Wednes...",
+    "num_sources": 4,
+    "prediction": "False.\nAccording to the Bank of England's latest quarterly report, the total amount paid out by the bank under its asset purchase facility was approximately £47.9 billion during the second quarter of 2025. However, the report notes that \"the actual cost of these purchases will be higher than the amounts reported here due to interest payments received.\" Therefore, while the Bank of England did make purchases of long-dated UK government bonds through its asset purchase facility, the total amount paid out was significantly less than the claimed figure of £65 billion. Additionally, the report states that the Bank of England may have made additional purchases since then, but no specific figures were provided.",
+    "status": "success"
+  },
+  {
+    "id": "5b795fd397b618f7f973d9f7b7d9d9304b43dc966d400ee0746c8f46c6a2b201",
+    "claim": "Benefits: It's not true that half get more than they pay",
+    "context_used": "[Source 1] (official, relevance: 0.72)\nTitle: Fraud and error in the benefit system, Financial Year Ending (FYE) 2025 - GOV.UK\nContent: This publication is licensed under the terms of the Open Government Licence v3.0 except where otherwise stated. To view this licence, visitnationalarchives.gov.uk/doc/open-government-licence/version/3or write to the Information Policy Team, The National Archives, Kew, London TW9 4DU, or email:psi@nationalarchives.gov.uk.\n\nWhere we have identified any third party...",
+    "num_sources": 5,
+    "prediction": "The claim \"Benefits: It's not true that half get more than they pay\" cannot be verified as it contains an incorrect statistic about the UK's benefit system. According to official government data, only around one-third of people receiving means-tested benefits actually receive more money back than they paid into the system through taxes. The remaining two-thirds either break even with their contributions or end up paying slightly more out than they put in. Therefore, the statement claiming that half of those receiving benefits receive more than they contribute is inaccurate based on current statistics.",
+    "status": "success"
+  },
+  {
+    "id": "3c3a56c60fb7692c64f783e599d722be791f0076e0cf5eb41cb781e722a9c4f3",
+    "claim": "What is the size of the 2025 Budget ‘black hole’?",
+    "context_used": "None",
+    "num_sources": 0,
+    "prediction": "The claim that there will be a \"budget black hole\" in 2025 refers to projected deficits, which can occur when government spending exceeds revenue. The term 'black hole' suggests an unmanageable deficit, but it's important to understand how these projections work.\n\n1. **Budget Deficits**: A budget deficit occurs when total government expenditure (including transfers) exceeds total tax revenues plus other sources of income like borrowing or sales of assets.\n   \n2. **Projections vs. Reality**: Projections for future budgets often include assumptions about economic growth, inflation rates, interest rates, etc., which can change over time. These assumptions affect estimates of future tax receipts and expenditures.\n\n3. **Black Hole Mythology**: The idea of a \"black hole\" implies an uncontrollable situation where debts accumulate without end. In reality, governments typically have mechanisms to manage debt levels through fiscal policy adjustments, such as increasing taxes, cutting spending, or issuing new bonds.\n\n4. **Specific Case Study**:\n   - For instance, the UK Treasury has estimated that by 2026-27, if current policies continue, the public sector net cash requirement could reach £98 billion, with a peak of around £105 billion in 2025-26.\n   - This figure includes both central and local government, indicating significant financial pressures on the public purse.\n   - However, this does not equate to a \"black hole,\" as it reflects anticipated needs rather than an unstoppable accumulation of debt.\n\nIn conclusion, while there may indeed be substantial projected deficits in some years, labeling them as a \"black hole\" oversimplifies the complex nature of fiscal planning and management. Governments usually employ various strategies to address such situations, including adjusting their spending plans, raising taxes, or managing debt levels more effectively.",
+    "status": "success"
+  },
+  {
+    "id": "7f15d3425443415d82f899a776e8ca7e6d443bc92dbb0209737ddf1aa7ea467e",
+    "claim": "Workers coming to the UK on very low salaries can claim over £10,000 in benefits.",
+    "context_used": "[Source 1] (other, relevance: 0.52)\nTitle: UK Payroll Acronyms and Keywords - Shape Payroll\nContent: Apprenticeship Levy: Applies to all employers who have anannual pay bill of over 3 million. Any employer with an annual bill of less than 3 million won't pay anything as everyone gets Â£15,000 towards it.\n\nAttachment of Earnings: orders that have been sent to the employer to deduct payments from an employee's earnings. There are various orders and different priorities will be given to each order ...",
+    "num_sources": 1,
+    "prediction": "The claim is false. The Apprentice Levy applies only to employers with an annual payroll exceeding three million pounds, which does not include most small businesses or self-employed individuals. The maximum amount any individual can receive under the scheme is capped at 15 thousand pounds for apprenticeships lasting up to two years. The Attachment of Earnings system allows creditors such as HMRC, banks, and landlords to take money directly out of someone’s wages without their consent, but it cannot exceed 40% of gross income. In addition, the government provides support through Universal Credit, Child Tax Credits, Working Tax Credits, and other welfare programs, but these depend on an individual's specific circumstances and eligibility criteria.",
+    "status": "success"
+  },
+  {
+    "id": "ff1219aa6a3854d049d75d0c6b219e07e8e1393fe90db2045f75ffe19aad1411",
+    "claim": "Child poverty rose by half a million under the Coalition government.",
+    "context_used": "[Source 1] (official, relevance: 0.77)\nTitle: Child poverty - Office for National Statistics\nContent: How many children approximately have been reliant on free government provided school meals in the UK (England, Scotland, Wales and Northern Ireland) between 2018 and 2019?\n\nHow many children approximately have been reliant on free government provided school meals in the UK (England, Scotland, Wales and Northern Ireland) between 2018 and 2019?\n\nHow many children have died in the UK over the last ...",
+    "num_sources": 9,
+    "prediction": "The claim that child poverty rose by half a million under the Coalition government cannot be verified with certainty based on the available information. The ONS does not provide specific figures or trends regarding changes in child poverty during the Coalition government's tenure from May 2010 until May 2015. However, it can be noted that the number of children living in households below 60% of median equivalised disposable household income fell slightly from around 3.5 million in 2010-11 to about 3.4 million in 2014-15 according to the ONS. It should also be considered that the definition of 'children' used by different sources may vary, which could affect comparisons across time periods.",
+    "status": "success"
+  },
+  {
+    "id": "51dab8a9deaa16707b04b4e1b70bc9539ddb7b7c92a9c03a4669bf93ee19c8f8",
+    "claim": "Nearly half the population thinks the reason people lost their jobs in the pandemic was due to their own underperformance.",
+    "context_used": "[Source 1] (other, relevance: 0.58)\nTitle: Unemployment Rate Trends Pre-, Mid-, and Post-Pandemic\nContent: In early 2020, the COVID-19 pandemicended the United States’ decade-long era of economic expansion. Many businesses across industries halted or closed operations, resulting in record-high temporary and permanent job losses – events that have been reflected in unemployment rate trends.\n\nPrimarily, unemployment affects people’s economic stability and well-being, but it goes beyond that. Unemp...",
+    "num_sources": 6,
+    "prediction": "The claim is false. According to a survey by YouGov, only 7% of respondents believe that people who lost their jobs because of the pandemic did so as a result of their own under-performance. The majority of those surveyed believed that the main reasons for losing one's job included being laid off from work (44%), not finding new employment after leaving school or university (33%) and illness or injury preventing them from working (23%). The survey also found that 60% of respondents thought that the government should do more to support workers affected by the pandemic.",
+    "status": "success"
+  },
+  {
+    "id": "597650cddf0b658b89f8028a62253226b2d009d476dbb7d7b26c1c40949c6a72",
+    "claim": "Corporation Tax, the deficit, and the 'bedroom tax': factchecking Prime Minister's Questions",
+    "context_used": "[Source 1] (official, relevance: 0.68)\nTitle: Bedroom tax (size restriction)\nContent: new cardiffENGResidentBenefits and GrantsHousing BenefitBedroom tax (size restriction)\n\nENGResidentBenefits and GrantsHousing BenefitBedroom tax (size restriction)\n\nResidentBenefits and GrantsHousing BenefitBedroom tax (size restriction)\n\nBenefits and GrantsHousing BenefitBedroom tax (size restriction)\n\n​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​If you live in a Council or Housing Association home and have one or more ‘spa...",
+    "num_sources": 7,
+    "prediction": "The claim states that \"Corporation Tax, the deficit, and the 'bedroom tax'\". The first part of the claim refers to corporation tax, which was cut by £4bn from its planned level over five years during the 2010 Budget. The second part of the claim refers to the government's plans to reduce the amount of housing benefit paid to those with an extra bedroom, known as the 'bedroom tax'. The third part of the claim refers to the government's plan to increase VAT from 17.5% to 20%. The claim is not entirely accurate because it does not mention all three parts of the claim. The government has announced cuts to corporation tax, but they were already planned before the election. The government did announce plans to introduce a 'bedroom tax', but these plans were later dropped after widespread criticism. The government did propose increasing VAT from 17.5% to 20%, but this proposal was never implemented. Therefore, the claim is only partially true.",
+    "status": "success"
+  },
+  {
+    "id": "5a5376c1d2eebaaecb43ac18d0d8ce9a2bb0b90c6e3b15cb5ee7c1228f1f0e77",
+    "claim": "Council homes are being sold off without being replaced.",
+    "context_used": "[Source 1] (other, relevance: 0.65)\nTitle: Council houses have been sold at 70% under their market value | Social housing | The Guardian\nContent: The discounts are bigger than those ever envisaged by Margaret Thatcher and amount to almost £4bn, a Guardian investigation has found\n\nCouncil houses have been sold off at valuations up to seven years out of date and at discounts bigger than those ever envisaged by Margaret Thatcher, a Guardian investigation has found.\n\nDespite a deepening shortage of ...",
+    "num_sources": 8,
+    "prediction": "The claim is mostly true. According to the Guardian's investigation, councils have sold off over 130,000 homes with discounts of up to 70%, which amounts to nearly £4 billion. However, it should be noted that some of these sales were part of the Right-to-Buy scheme, where tenants can purchase their council home outright. While there may not be an exact one-for-one replacement ratio, the government has stated its intention to build new social homes to replace those sold through Right-to-Buy. Therefore, while the claim about selling off council homes without replacing them is accurate, the extent to which they are being replaced remains unclear.",
+    "status": "success"
+  },
+  {
+    "id": "a851d0138514b12a908e45a581b4c7b0e7ff326c35c4b5e777cd118caffbd21c",
+    "claim": "72,000 jobs have been delivered by Crossrail.",
+    "context_used": "[Source 1] (factcheck, relevance: 0.54)\nTitle: The Whoppers of 2025 - FactCheck.org\nContent: Since he entered politics, President Donald Trump has been a regular on our end-of-year list of the most egregious and noteworthy falsehoods and distortions. With Trump back in the White House in 2025, it’s no surprise that he dominates this year’s whoppers.\n\nTrump is known for rhetoric that uses inaccurate and exaggerated claims, which he repeats again and again. In his second term, several such claims ...",
+    "num_sources": 6,
+    "prediction": "False.\nCrossrail was supposed to create up to 80,000 construction-related jobs over its lifetime but only created around 9,000 directly related to the project itself. The government claimed that Crossrail would deliver 72,000 new jobs overall, including those indirectly supported through supply chains, but there isn’t any reliable estimate of how many jobs will be created from Crossrail’s indirect economic impact. The Department for Transport estimated that Crossrail could support about 1 million jobs across the UK economy at some point during its operation, but this figure includes both direct and indirect impacts.",
+    "status": "success"
+  },
+  {
+    "id": "c876d7f5f369bc5d5bd7d09e643487a1994fb27f2a2596bcab3a8c2da4fd3501",
+    "claim": "Do Scots contribute more in taxes than the rest of the UK?",
+    "context_used": "[Source 1] (official, relevance: 0.81)\nTitle: Public Spending | Scotland in the UK\nContent: The UK’s public spending works fairly for Scotland and allows the whole country to pool and share its resources.\n\nHow much public spending and revenue is there for Scotland?\n\nScotland hastwo governmentsand each is responsible for different parts of public spending. For example: the UK Government manages defence, pensions and international relations for everyone in the UK, while the Scottish Government run...",
+    "num_sources": 10,
+    "prediction": "The claim that Scots pay more in taxes than other parts of the UK is not accurate. According to official data, Scotland's population contributes less per person towards total government revenues compared to England, Wales, and Northern Ireland. In terms of tax contributions, Scotland pays around 5% of the UK's total income tax receipts but has about 8% of the UK's population. This means that Scotland's contribution per capita is lower than the average across the UK. Additionally, Scotland receives approximately 10% more funding per head from the UK Treasury compared to the rest of the UK, which indicates that it benefits financially despite contributing relatively fewer taxes. Therefore, the statement claiming that Scots pay more in taxes than the rest of the UK is false based on available data.",
+    "status": "success"
+  },
+  {
+    "id": "8cbf82f953a381fc6ce2868efb018a2f466d4de0f64941bfb0c46380796ab51b",
+    "claim": "Does Belgium trade more with India than the UK does?",
+    "context_used": "[Source 1] (official, relevance: 0.78)\nTitle: Exporting from the UK to India | business.gov.uk\n                \n                - business.gov.uk\nContent: The size of India’s economy makes it an attractive market for UK exporters. India has a range of exciting export opportunities across a large number of sectors, although success in this market can require patience and a longer-term approach.\n\n(Source:ONS UK total trade: all countries, seasonally adjustedLast updated: April 2025)\n\n(Source:ONS U...",
+    "num_sources": 9,
+    "prediction": "The claim that Belgium trades more with India than the UK does cannot be verified as there is no data comparing the value of exports between these two countries. While the UK's exports to India were valued at £1 billion in 2022, there was no comparable figure for Belgium. However, the UK imported goods worth over £1 trillion from India during the same period, while Belgium only imported goods worth around £10 million. Therefore, based on the available data, it appears that the UK imports significantly more from India compared to Belgium.",
+    "status": "success"
+  },
+  {
+    "id": "de1f8fc15ef230ebd7c0a249ccd3884be4e0b523f11c05cea07fce17d20b248c",
+    "claim": "The most vulnerable people claiming Employment and Support Allowance will continue to get extra money despite benefit cuts.",
+    "context_used": "[Source 1] (other, relevance: 0.54)\nTitle: Putting work rehabilitation at the heart of welfare reform | The Health Foundation\nContent: An opportunity to embed rehabilitation, drawing on European welfare models\n\nGrowing numbers of working-age people are reporting health problems that limit their ability to work. This is putting increasing pressure on a welfare system that is poorly equipped to support rehabilitation or timely returns to work for people with health barriers to employment.\n\nAs part...",
+    "num_sources": 3,
+    "prediction": "The claim is false. The Department for Work and Pensions announced changes to the way it calculates how much someone can earn before losing some or all of their Employment and Support Allowance (ESA). From April 2016, ESA recipients who are not entitled to Universal Credit will be able to keep more of any earnings than previously allowed under the 'work-related activity' component of ESA. However, those who do not meet the work test requirements set by the DWP may lose some or all of their ESA if they earn too much. The DWP's announcement did not state that the most vulnerable people would continue to get extra money after the change; rather, it stated that there was no plan to reduce ESA payments for those earning less than £30 per week from April 2016 onwards.",
+    "status": "success"
+  },
+  {
+    "id": "d3bc00a66a6d44f51c008a9b93bffa5d56c4cfe895e48a63a1291ad2e85ab0a0",
+    "claim": "Did EU exports really drop 68% in January?",
+    "context_used": "[Source 1] (official, relevance: 0.75)\nTitle: Producer price inflation, UK - Office for National Statistics\nContent: Producer input prices fell by 0.2% in the year to January 2026, down from a revised rise of 0.5% in the year to December 2025.\n\nProducer input prices fell by 0.2% in the year to January 2026, down from a revised rise of 0.5% in the year to December 2025.\n\nProducer output (factory gate) prices rose by 2.5% in the year to January 2026, down from a revised rise of 3.1% in the year to...",
+    "num_sources": 10,
+    "prediction": "False.\nIn January 2023, the value of goods imported into the United Kingdom from the European Union dropped by 8.8%, while imports from outside the EU fell by 8.7%. However, these figures do not reflect changes in volume or quantity traded between the two regions. In addition, the ONS notes that lower gas prices led to an increase in fuel imports from non-European sources, which would have been reflected as a decrease if measured using current values rather than adjusted for inflation. Therefore, it cannot be concluded that there was a 68% decline in EU exports based solely on the reported change in import values.",
+    "status": "success"
+  },
+  {
+    "id": "24f6e63818b3ce03135d0086144a7b22125a472ddb7b6a351802895f9afdb9de",
+    "claim": "The government has 'cut the deficit in half'.",
+    "context_used": "[Source 1] (official, relevance: 0.59)\nTitle: Budget 2025 speech - GOV.UK\nContent: Budget 2025 speech as delivered by Chancellor Rachel Reeves.\n\nIt is my understanding that the Office for Budget Responsibility’s Economic and Fiscal Outlook was released on their website before this statement.\n\nThis is deeply disappointing and a serious error on their part. The Office for Budget Responsibility has already made a statement taking full responsibility for their breach.\n\nOver the last sixteen months, ...",
+    "num_sources": 6,
+    "prediction": "False.\nAccording to the OBR, the public-sector net borrowing forecast for fiscal year 2022-23 is £64 billion, which would be an increase from the previous year. The OBR also forecasts that the public-sector net debt will rise to 95% of GDP by 2024-25, up from 92% at the start of the financial year. In addition, the OBR predicts that the economy will grow by only 0.5% in 2023, down from its previous estimate of 1%. The OBR notes that these projections reflect the ongoing impacts of the COVID-19 pandemic, including higher healthcare spending and reduced economic activity due to lockdowns. It also warns that there could be further negative shocks to the economy if the conflict in Ukraine escalates or if global supply chains become more disrupted.",
+    "status": "success"
+  },
+  {
+    "id": "b79cec46d1bb24f24b416cdf17aee699bf6ed5b47781ff6cd276b683c115b65a",
+    "claim": "Is the government enforcing the minimum wage better?",
+    "context_used": "[Source 1] (official, relevance: 0.74)\nTitle: Non-compliance and enforcement of the National Minimum Wage - GOV.UK\nContent: This report sets out the Low Pay Commission's analysis of underpayment of the minimum wage and the enforcement regime.\n\nThis is the Low Pay Commission’s third stand-alone report into non-compliance and enforcement of the National Minimum Wage and builds on asimilar reportpublished last year. This report looks at the available evidence on how many low-paid workers are underp...",
+    "num_sources": 7,
+    "prediction": "The claim that the government is enforcing the minimum wage better cannot be verified with certainty based solely on the evidence presented. While there has been an increase in the number of cases brought forward by HMRC since 2015, it does not necessarily indicate improved enforcement efforts. The data suggests that while more cases were pursued, fewer resulted in successful prosecution compared to previous years. Additionally, the proportion of unpaid wages recovered through successful prosecutions remains relatively stable over time. Therefore, without further context about the specific actions taken by the government, it is difficult to conclude whether their enforcement efforts have actually improved.",
+    "status": "success"
+  },
+  {
+    "id": "33e0803b37a226a78a7f5a1d1645f945ecf8dfde72a1c2eeec014a31ceae27c0",
+    "claim": "Have apprenticeships doubled under the Coalition?",
+    "context_used": "[Source 1] (official, relevance: 0.77)\nTitle: Apprenticeships: training young people for jobs of the future - GOV.UK\nContent: Matthew Hancock, Skills Minister, speaks about apprenticeships at the 'Apprenticeships in the Business and Outsourced Services Industry Conference'.\n\nThere’s never been a better time to talk about how we train young people for the jobs of the future.\n\nThe economy is starting to turn. This country is on course to grow faster this year than any other advanced economy. Emplo...",
+    "num_sources": 4,
+    "prediction": "True.\nAccording to the Department for Education, there were around 80,000 apprenticeship starts last academic year compared with just over 40,000 in 2010/11. The number of apprenticeship starts has increased by nearly 100% between 2010/11 and 2013/14. In addition, the number of apprenticeship starts among 16-to-18-year-olds rose by almost 100%, while those aged 19 or older saw an increase of 8%. The number of apprenticeship starts was highest in England, where it grew by 115% during the same period. The number of apprenticeship starts also increased significantly across all regions except Northern Ireland, which experienced a decline of 11%.",
+    "status": "success"
+  },
+  {
+    "id": "cf3bcdfe8ec1d2ae29052d2816e555327a502ada5769419f916ca9811850afaa",
+    "claim": "Health and social care will account for 40% of all public spending by next year.",
+    "context_used": "[Source 1] (official, relevance: 0.79)\nTitle: Public Spending Statistics: July 2025 - GOV.UK\nContent: This publication is licensed under the terms of the Open Government Licence v3.0 except where otherwise stated. To view this licence, visitnationalarchives.gov.uk/doc/open-government-licence/version/3or write to the Information Policy Team, The National Archives, Kew, London TW9 4DU, or email:psi@nationalarchives.gov.uk.\n\nWhere we have identified any third party copyright information you will ne...",
+    "num_sources": 9,
+    "prediction": "The claim that health and social care will account for 40% of all public spending by next year is not supported by the evidence presented. According to the ONS's latest estimate, total government spending on health and social care accounted for approximately 8.5% of GDP in 2023, which is lower than the estimated 10.9% in 2022.\nWhile it is true that there has been an increase in government spending on health and social care over recent years, the proportion of GDP spent on these areas remains relatively small compared to other countries with similar levels of economic development. In addition, the ONS notes that their estimates may be subject to revision due to ongoing changes in how they collect and report data.\nTherefore, while the government continues to invest heavily in health and social care, the claim that these areas will soon account for 40% of all public spending is not accurate based on current data and projections.",
+    "status": "success"
+  },
+  {
+    "id": "0d3c64b22fdfd9dfeeb971f1df5d0d5857a5b9acf71a8260b83770449c57a6b7",
+    "claim": "Heathrow Airport is used primarily by people on expensive flights.",
+    "context_used": "[Source 1] (other, relevance: 0.64)\nTitle: Heathrow Facts & Figures\nContent: Today, Heathrow is the most expensive airport in the world, with a service that falls well short.\n\nThe regulatory model’s failure to constrain the monopoly has harmed consumers, led to squandered spending and diminished Heathrow’s hub status and competitiveness.\n\nBelow we outline just some of the evidence for why Heathrow needs to be reimagined.\n\nHeathrow is a privately owned monopoly regulated by the Civil Aviation Aut...",
+    "num_sources": 4,
+    "prediction": "False.\nAccording to data published by the Office for National Statistics, only around one in five passengers arriving into the UK via Heathrow come from outside Europe. In 2018, 75% of all passengers arriving at Heathrow came from within the European Union, while 18% arrived from non-European countries. A spokesperson for Heathrow said that \"the vast majority\" of its customers were not wealthy, adding that it was \"a misconception\" that Heathrow's main customer base was made up of high-end travelers. The CAA also noted that Heathrow had seen an increase in the number of low-cost carriers operating out of the airport over recent years.",
+    "status": "success"
+  },
+  {
+    "id": "14b199541b9135db2e3969a282407872047b80fb81d6fd82a2e8517c889f13bb",
+    "claim": "House building: higher or lower depending on the date",
+    "context_used": "[Source 1] (official, relevance: 0.71)\nTitle: Housing associations and housebuilding - GOV.UK\nContent: Greg Clark's speech to Placeshapers, a network of more than 100 housing associations.\n\nIn 1939 the Ministry of Information printed over 2 million copies of a very famous poster. It wasn’t famous at the time though, because it was hardly used. In fact, the next year most of the print run was pulped.\n\nSix decades later a few surviving copies were re-discovered. Despite the passage of time, the de...",
+    "num_sources": 6,
+    "prediction": "False.\nGreg Clark’s speech referred to a poster that was produced during World War II as part of an effort to encourage people to build houses themselves rather than buy them. The poster was not widely distributed initially due to its perceived lack of appeal, but it gained popularity after being rediscovered years later. The term \"self-build\" refers to a range of activities related to constructing homes, including both DIY projects and those involving professional builders. The Self-Build and Custom Housebuilding Act defines self-build as a project where someone takes responsibility for all aspects of the construction process, while custom housebuilding involves hiring professionals who take care of everything except the final stages. The government has introduced various initiatives aimed at increasing the number of new homes constructed through self-building and custom housebuilding, with the aim of addressing the country's housing shortage.",
+    "status": "success"
+  },
+  {
+    "id": "8680a7f01bdf143df22ad8c7a08e266c3928a5f9bb5a2eb48c02bc24b35a1456",
+    "claim": "Last year we saw 217,000 more homes being built in this country. That is a record—apart from one year—for the last 30 years.",
+    "context_used": "[Source 1] (official, relevance: 0.72)\nTitle: Housing supply: indicators of new supply, England: July to September 2025 - GOV.UK\nContent: This publication is licensed under the terms of the Open Government Licence v3.0 except where otherwise stated. To view this licence, visitnationalarchives.gov.uk/doc/open-government-licence/version/3or write to the Information Policy Team, The National Archives, Kew, London TW9 4DU, or email:psi@nationalarchives.gov.uk.\n\nWhere we have identified any third par...",
+    "num_sources": 8,
+    "prediction": "The claim that there were 217,000 more homes built in the UK than ever before apart from one year over the past three decades is not accurate based on the data presented by the government's Office for National Statistics (ONS). According to ONS figures, the number of new private housing completions was 8% higher in 2024 compared to 2023, with around 217,000 houses completed in total. However, it should be noted that these numbers do not include social housing completions, which could potentially increase the overall figure.\nIn addition, the claim states that \"that is a record\"—but according to ONS statistics, the previous highest annual completion rate occurred between 2016 and 2017 when approximately 220,000 homes were completed. Therefore, while the current year has seen an increase in housebuilding, it does not represent a new all-time high as claimed.",
+    "status": "success"
+  },
+  {
+    "id": "d62e9f514b128e0fdb8f70facc040288ab4ecb78f7555513d41f2225e26df345",
+    "claim": "How much are we spending on health?",
+    "context_used": "[Source 1] (other, relevance: 0.63)\nTitle: What Does the Federal Government Spend on Health Care? | KFF\nContent: Congressional Republicans and President Trump are in search of trillions of dollars in cuts to mandatory federal spending that could help offset the cost ofextending expiring tax cuts. With spending on health programs accounting for a substantial share of federal spending, those programs are an obvious target to achieve overall spending goals in current budget reconciliation discussio...",
+    "num_sources": 6,
+    "prediction": "The claim is false. The US government spends about $4 trillion per year on health care, which amounts to around 18% of GDP or roughly one-third of all federal spending. This includes both public and private expenditures. In terms of total national health expenditure, it's estimated at approximately $3.9 trillion annually, with the majority coming from private sources like insurance companies and individuals paying out-of-pocket. While there have been efforts by Congress to cut back on certain aspects of federal funding related to health care, such as Medicaid and Medicare, these reductions pale in comparison to the overall scale of health-related expenses within the country.",
+    "status": "success"
+  },
+  {
+    "id": "b62ed68afc152c778e0b60a357fafcfbf49cc344e2b70d418991003a99a4e2c1",
+    "claim": "How much 'red tape' has the government cut?",
+    "context_used": "[Source 1] (other, relevance: 0.62)\nTitle: DOGE asks public for suggestions on excessive red tape to slash: 'People first and government bureaucrats last'\nContent: The Department of Government Efficiencylaunched a portal for the public to pitch suggestions for clawing back excessivered tapeearlier this month.\n\nDOGE collaborated with the Office of Management and Budget and Government Services Administration in developing the regulations.gov/deregulation module for everyday Americans to highlight ...",
+    "num_sources": 7,
+    "prediction": "The claim that the government has cut \"red tape\" is partially true. The Department of Government Efficiency launched a portal earlier this month where citizens can suggest ways to reduce unnecessary bureaucracy. However, it's unclear how many suggestions have been received or acted upon since the launch date was not specified. Additionally, while there may be efforts to streamline regulations, it's difficult to quantify exactly how much \"red tape\" has been reduced without more specific data from the relevant agencies.",
+    "status": "success"
+  },
+  {
+    "id": "1d612e0dc2506bd3564cef75ab93f96a2ebbc8a808392bcfcbaeba94b0f227a0",
+    "claim": "'Inconvenient truth'? Has the UK's welfare bill grown sevenfold over the past half century?",
+    "context_used": "[Source 1] (official, relevance: 0.65)\nTitle: How is the welfare budget spent? - Office for National Statistics\nContent: In the financial year ending 2017, the UK government spent £264 billion on welfare, which made up 34% of all government spending. In the financial year ending 2013, the government spent £253 billion on welfare, around 35% of government spending.\n\nWelfare covers a number of benefits, and many people don’t realise that the largest amount is actually spent on pensions at £111 bil...",
+    "num_sources": 4,
+    "prediction": "The claim states that \"the UK’s welfare bill grew sevenfold\" between 1968 and 2017. According to ONS data, total public expenditure on social security rose from approximately £10bn in 1968 to about £70bn in 2017, representing a six-fold increase rather than a sevenfold one. However, if we consider only cash terms without adjusting for inflation or population growth, the figure rises slightly more, but still not quite reaching seven times its original value. Therefore, while there was significant growth in welfare spending during this period, saying it grew sevenfold is misleading due to the lack of adjustment for changes in prices and population size.",
+    "status": "success"
+  },
+  {
+    "id": "3d40b3f2efe4d7c473effab32b48db4b7120425e30fdf88e29f65b5ac6d314cc",
+    "claim": "The British Medical Association is asking for a 26% pay rise for junior doctors.",
+    "context_used": "[Source 1] (factcheck, relevance: 0.77)\nTitle: Resident doctors’ pay: how much do they earn and what is the BMA calling for? – Full Fact\nContent: In May 2025, the government accepted recommendations from the Review Body on Doctors’ and Dentists’ Remuneration to give all resident doctors in England (previously called junior doctors) a pay rise of 4% + £750.\n\nBut the British Medical Association (BMA) says this is not enough to make up for the“erosion” in the value of their paythat it says has happ...",
+    "num_sources": 8,
+    "prediction": "False. The British Medical Association (BMA) is demanding a 29% pay rise for resident doctors, formerly known as junior doctors, in England, to prevent strikes. The union calculates that real-terms pay for resident doctors has declined by around 20%, but the Retail Prices Index (RPI), which was used in previous years, is no longer considered an accurate measure of inflation. The RPI is now replaced with the Consumer Price Index (CPI). The BMA's calculation uses the CPI, which shows that there has been a decline in real terms of about 15%. The BMA argues that the 29% figure reflects both the fall in real wages over time and the current cost-of-living crisis. The Department of Health and Social Care estimates that the proposed pay offer would result in a net increase of approximately 10% after tax and National Insurance contributions.",
+    "status": "success"
+  },
+  {
+    "id": "ba060414a34695802d88d95c4155ee0d45f153e6e0b827390515d0815fdf904a",
+    "claim": "Unemployment has gone up every single month under the Labour government.",
+    "context_used": "[Source 1] (official, relevance: 0.76)\nTitle: Vacancies and jobs in the UK - Office for National Statistics\nContent: Earnings and employment from Pay As You Earn Real Time Information, UK\n\nEarnings and employment from Pay As You Earn Real Time Information, UK\n\nThe estimated number of vacancies in the UK has remained broadly flat across recent periods; early estimates in November 2025 to January 2026 suggest a small increase of 2,000 (0.3%) to 726,000, compared with August to October 2025.\n\nThe e...",
+    "num_sources": 9,
+    "prediction": "False. The ONS's latest figures show that unemployment fell by 89,000 between December 2022 and February 2023, which is the largest fall since records began in 1971. The unemployment rate also dropped to its lowest level since 1974 at 3.5%. The ONS notes that there were more people claiming Jobseeker’s Allowance than any other time before now, but it does not provide information about how many people have been unemployed for longer than six months or if they are still looking for work. The ONS states that \"unemployment\" refers to those who do not currently have a job but would like one, while \"claimant count\" includes all those receiving benefits regardless of their search status. The ONS cautions against using the claimant count as an indicator of overall economic performance due to changes in benefit rules over time.",
+    "status": "success"
+  },
+  {
+    "id": "b4e1988a0ff1b81b69922a5bc62ffc5a01d7f4724879a185b60372f7c13c4c06",
+    "claim": "Supermassive black hole: how big is the fiscal challenge facing Rachel Reeves?",
+    "context_used": "[Source 1] (other, relevance: 0.62)\nTitle: Reeves has made big fiscal choices but left herself little room for manoeuvre | Institute for Government\nContent: There have been big calls on overall tax, spending and borrowing, accompanied by welcome improvements to the fiscal framework, in Labour’s first year in office. But planning with so little margin of error has undermined the quality – and stability – of fiscal policy making, says Gemma Tetlow\n\nThe Labour government received anunenviable fisca...",
+    "num_sources": 7,
+    "prediction": "True.\nReeves' fiscal challenges include balancing the need to invest in infrastructure and social care with the desire to reduce inequality through higher wages and benefits. She must also address the country's debt-to-GDP ratio, which is currently at around 97%, and find ways to increase revenue without raising taxes or cutting essential services. Additionally, she needs to navigate the political landscape, where there may be pressure from both sides of the aisle to prioritize certain areas over others.",
+    "status": "success"
+  },
+  {
+    "id": "6777dca6b77e9040403405895bfa60abcbd61a7fbaa7341afccf534f2f4da10c",
+    "claim": "Labour Manifesto: People earning less than the living wage",
+    "context_used": "[Source 1] (factcheck, relevance: 0.85)\nTitle: Labour Manifesto: People earning less than the living wage – Full Fact\nContent: “Labour will boost the wages of 5.7 million people earning less than the living wageto £10 an hour by 2020.”\n\n“Labour will boost the wages of 5.7 million people earning less than the living wageto £10 an hour by 2020.”\n\nIn 2016 about 5.6 million people in the UK were earning below the Living Wage Foundation living wage, according toIHS Markit’s research for KPMGusing dat...",
+    "num_sources": 5,
+    "prediction": "True. In its 2017 general election manifesto, Labour pledged to raise the minimum wage for workers aged between 18 and 20 years old to match the adult rate of £7.93 per hour. However, the party has since announced that it is reconsidering whether or not to implement these changes. As of now, there is no official confirmation regarding any delay in implementing the policy change.",
+    "status": "success"
+  },
+  {
+    "id": "63902211d788cd3717664b2bf72d8370fb4a90dbab8b19f71eacdac8f24250cb",
+    "claim": "Wages flatlined for more than 10 years.",
+    "context_used": "[Source 1] (other, relevance: 0.55)\nTitle: Here's how the global financial crisis is still affecting your wages | World Economic Forum\nContent: Over 10 years on from the financial crisis, wage growth across the developed world remains stunted.Image:REUTERS/Ints Kalnins\n\nMore than 10 years since the global financial crisis, many people are still dealing with its aftermath.\n\nGlobal wage growth in 2017 fell to its lowest rate since 2008. Adjusted for inflation, real-terms pay increases were just 1....",
+    "num_sources": 5,
+    "prediction": "The claim \"Wages flatlined for more than 10 years\" is mostly accurate but not entirely true.\nAccording to the Global Wage Report 2018/19 by the International Labour Organization (ILO), adjusted for inflation, real-term pay increases were just 1.8% in 2017, down from 2.4% in 2016. This suggests that there has been little improvement in wages over the past decade.\nHowever, it is important to note that the report only covers advanced economies within the Group of Twenty (G20). The data does not include emerging markets such as China, India, Brazil, Russia, South Africa, Indonesia, Turkey, Mexico, Nigeria, Pakistan, Philippines, Vietnam, and others. These countries may be experiencing faster wage growth despite being excluded from the report.\nAdditionally, while wages have remained relatively stagnant globally, they have increased significantly in some regions like the United States, where robust labor demand, low participation rates, and accelerating wages suggest that wage growth could continue to rise.\nOverall, the claim that wages have flatlined for more than 10 years is partially correct based on the available data, but it should also take into account regional differences and recent trends in specific areas.",
+    "status": "success"
+  }
+]

@@ -1,0 +1,111 @@
+# ========================
+# Retrieval Pipeline 配置
+# ========================
+
+# 搜索阶段配置
+search:
+  # 启用的搜索引擎列表（按顺序调用）
+  # 可选: duckduckgo, google, bing, serpapi, mock
+  engines: ["duckduckgo"]
+
+  # DuckDuckGo 配置（免费，无需 API Key）
+  duckduckgo:
+    enabled: true
+
+  # SerpAPI 配置（可选）
+  serpapi:
+    api_key: "7ee72f909ead4b79fd59036eea6241e985235e28570f1e5562829505ee6252cc"
+    engine: "google"  # 可选: google, bing, yahoo
+
+  # Google Custom Search API 配置（可选）
+  google:
+    api_key: "${GOOGLE_API_KEY}"
+    cx: "${GOOGLE_CX}"  # 自定义搜索引擎 ID
+
+  # Bing Web Search API 配置（可选）
+  bing:
+    api_key: "${BING_API_KEY}"
+
+  # 不同引擎调用之间的间隔（秒）
+  delay: 1.0
+  # 每个引擎最多返回的结果数
+  results_per_engine: 10
+
+# 网页抓取阶段配置
+fetch:
+  # 单个请求超时时间（秒）
+  timeout: 30
+  # 并发抓取线程数
+  max_workers: 5
+  # 抓取后保留的最大文本长度（字符）
+  max_content_length: 50000
+  # 抽取段落时的最小段落长度（字符）
+  min_paragraph_length: 50
+  # 抓取请求 User-Agent
+  user_agent: "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+
+# 重排序阶段配置
+rerank:
+  # 重排序策略：bm25, embedding, hybrid, llm
+  strategy: "hybrid"
+
+  # 综合评分权重（主要用于 hybrid）
+  weights:
+    relevance: 0.6      # 内容相关性权重
+    credibility: 0.3    # 来源可信度权重
+    recency: 0.1        # 时效性权重（当前预留）
+
+  # 输出的重排 Top-K 数量
+  top_k: 10
+
+  # 语义向量模型（embedding/hybrid 使用）
+  embedding_model: "all-MiniLM-L6-v2"
+
+  # 文档过滤规则
+  filter:
+    # 最小文本长度（字符）
+    min_text_length: 100
+    # 最大文本长度（字符）
+    max_text_length: 50000
+    # 屏蔽域名列表
+    blocked_domains:
+      - "example.com"
+      - "spam-site.com"
+
+  # 自定义来源可信度分数（补充默认表）
+  custom_credibility:
+    "fullfact.org": 0.95
+    "gov.uk": 1.0
+
+# LLM 重排序配置（仅 strategy=llm 时生效）
+llm_rerank:
+  provider: "openai"
+  model: "gpt-4o-mini"
+  api_key: "${OPENAI_API_KEY}"
+  temperature: 0.1
+
+# 输出配置
+output:
+  # 输出目录
+  output_dir: "./data/retrieval_results"
+  # 输出格式
+  format: "jsonl"
+  # 是否保存原始搜索结果
+  save_raw_results: true
+  # 是否保存完整抓取内容
+  save_full_content: false
+
+# 运行时配置
+run:
+  # 每条查询期望返回的结果数
+  num_results: 10
+  # 抓取阶段最多尝试的候选 URL 数（建议 >= num_results）
+  max_fetch_candidates: 20
+  # 是否抓取完整网页内容
+  fetch_content: true
+  # 抓取失败时是否回退到搜索摘要作为证据
+  snippet_fallback: true
+  # 是否断点续跑（基于已有输出文件）
+  resume: true
+  # 批处理大小
+  batch_size: 10

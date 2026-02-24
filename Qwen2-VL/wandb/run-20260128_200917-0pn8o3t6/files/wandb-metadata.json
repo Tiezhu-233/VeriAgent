@@ -1,0 +1,43 @@
+{
+  "os": "Linux-5.14.0-503.35.1.el9_5.x86_64-x86_64-with-glibc2.34",
+  "python": "CPython 3.12.11",
+  "startedAt": "2026-01-28T20:09:17.947086Z",
+  "program": "/mnt/scratch/users/sgrma10/fyp/Qwen2-VL/train_qwen_vl.py",
+  "codePath": "train_qwen_vl.py",
+  "codePathLocal": "train_qwen_vl.py",
+  "email": "tiezhuma520@gmail.com",
+  "root": "/mnt/scratch/users/sgrma10/fyp/Qwen2-VL",
+  "host": "viz2.barkla2.liv.alces.network",
+  "executable": "/mnt/scratch/users/sgrma10/envs/instructblip/bin/python",
+  "cpu_count": 168,
+  "cpu_count_logical": 168,
+  "gpu": "NVIDIA L4",
+  "gpu_count": 2,
+  "disk": {
+    "/": {
+      "total": "16729894912",
+      "used": "9870204928"
+    }
+  },
+  "memory": {
+    "total": "1622193852416"
+  },
+  "gpu_nvidia": [
+    {
+      "name": "NVIDIA L4",
+      "memoryTotal": "24152899584",
+      "cudaCores": 7424,
+      "architecture": "Ada",
+      "uuid": "GPU-dcba4540-f46b-9dbb-a36e-d9e5533c5fd2"
+    },
+    {
+      "name": "NVIDIA L4",
+      "memoryTotal": "24152899584",
+      "cudaCores": 7424,
+      "architecture": "Ada",
+      "uuid": "GPU-0bcba2bf-91af-1c77-38d6-2582accec272"
+    }
+  ],
+  "cudaVersion": "12.8",
+  "writerId": "98qsa28d4x158ch5wcl2k5y82fy0apet"
+}

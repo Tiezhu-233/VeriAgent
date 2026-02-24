@@ -1,0 +1,91 @@
+======================================================================
+INFERENCE RESULTS COMPARISON REPORT
+======================================================================
+
+Ground truth loaded: 1336 samples
+
+Loaded with_context_with_context: 56 samples from data/inference_results/inference_with_context_with_context.json
+Loaded with_context_without_context: 56 samples from data/inference_results/inference_with_context_without_context.json
+
+----------------------------------------------------------------------
+INDIVIDUAL CONFIGURATION ANALYSIS
+----------------------------------------------------------------------
+
+>>> with_context_with_context
+  Total samples: 56
+  Verdict distribution:
+    FALSE: 29 (51.8%)
+    UNKNOWN: 20 (35.7%)
+    TRUE: 6 (10.7%)
+    MISLEADING: 1 (1.8%)
+  Samples with context: 53
+  Avg sources used: 6.12
+  Ground Truth Evaluation:
+    Matched: 24, Unmatched: 32
+    Accuracy: 29.17% (7/24)
+    Per-class F1:
+      TRUE: F1=0.143 (n=12)
+      UNKNOWN: F1=0.167 (n=2)
+      FALSE: F1=0.455 (n=10)
+  Text Generation Metrics (n=24):
+    BLEU-1: 0.2778
+    BLEU-2: 0.1109
+    BLEU-4: 0.0218
+    ROUGE-1: 0.3235
+    ROUGE-2: 0.0567
+    ROUGE-L: 0.1687
+
+>>> with_context_without_context
+  Total samples: 56
+  Verdict distribution:
+    UNKNOWN: 24 (42.9%)
+    FALSE: 18 (32.1%)
+    TRUE: 12 (21.4%)
+    MISLEADING: 2 (3.6%)
+  Samples with context: 53
+  Avg sources used: 6.12
+  Ground Truth Evaluation:
+    Matched: 24, Unmatched: 32
+    Accuracy: 33.33% (8/24)
+    Per-class F1:
+      TRUE: F1=0.500 (n=12)
+      UNKNOWN: F1=0.250 (n=2)
+      FALSE: F1=0.250 (n=10)
+  Text Generation Metrics (n=24):
+    BLEU-1: 0.2720
+    BLEU-2: 0.1135
+    BLEU-4: 0.0288
+    ROUGE-1: 0.3229
+    ROUGE-2: 0.0643
+    ROUGE-L: 0.1592
+
+----------------------------------------------------------------------
+PAIRWISE COMPARISONS
+----------------------------------------------------------------------
+
+>>> with_context_with_context vs with_context_without_context
+  Common claims: 56
+  Agreement rate: 42.86%
+  Agreements: 24
+  Disagreements: 32
+
+  Sample disagreements (first 5):
+    Claim: House building: higher or lower depending on the date
+      with_context_with_context: FALSE
+      with_context_without_context: UNKNOWN
+    Claim: Statistics Authority to review Legal Aid fees release
+      with_context_with_context: FALSE
+      with_context_without_context: TRUE
+    Claim: Do Scots contribute more in taxes than the rest of the UK?
+      with_context_with_context: FALSE
+      with_context_without_context: UNKNOWN
+    Claim: 60% of all sales from Northern Ireland go to Great Britain.
+      with_context_with_context: FALSE
+      with_context_without_context: UNKNOWN
+    Claim: How much 'red tape' has the government cut?
+      with_context_with_context: UNKNOWN
+      with_context_without_context: MISLEADING
+
+======================================================================
+END OF REPORT
+======================================================================

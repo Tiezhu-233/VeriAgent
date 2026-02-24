@@ -1,0 +1,103 @@
+# ======================================
+# Agent Fact-Checking Configuration
+# ======================================
+# This config is used by run_agent_fact_check.py
+# and controls the ReAct agent loop behaviour.
+
+# ------ Agent loop settings ------
+agent:
+  # Maximum reasoning turns before forcing a verdict
+  max_turns: 10
+  # Maximum web_search tool calls per claim
+  max_searches: 8
+  # Print each turn to stdout
+  verbose: true
+  # Force one web search (via querygen model) before the first model turn.
+  # Prevents the model from skipping search entirely on easy-looking claims.
+  force_initial_search: true
+  # Verdict generation style:
+  #   "react_rag" — multi-turn ReAct loop; first user message uses the RAG-format
+  #                 prompt from training data (test_qwen_rag.json) with evidence
+  #                 already embedded. Model can still call tools for follow-up.
+  #                 Best of both worlds when LoRA is loaded. (recommended)
+  #   "direct"   — single-shot RAG-format inference, no ReAct loop. Fast but
+  #                 cannot do follow-up searches.
+  #   "react"    — original multi-turn ReAct with plain user prompt. Use without LoRA.
+  verdict_prompt_style: "react_rag"
+  # Top-K evidence items injected into the prompt after each web_search
+  # and into the forced-submission nudge (RetrievedContext style)
+  top_k_context: 5
+  # Max characters of evidence context per injection (prevent prompt overflow)
+  max_context_length: 2000
+  # Keep legacy "user" role for tool feedback by default.
+  # Set true to emit role="tool" feedback messages.
+  use_tool_role: false
+
+# ------ Model settings ------
+model:
+  # HuggingFace model id or local path
+  base_model_path: "Qwen/Qwen2-VL-7B-Instruct"
+  # Optional LoRA adapter directory (set to null to disable)
+  # Use the same adapter that produced the best inference_results scores.
+  lora_adapter_path: "Qwen2-VL/output_qwen_lora_with_penalty_all"
+  # Device map for multi-GPU ("auto", "cuda:0", etc.)
+  device: "auto"
+  # Generation parameters
+  max_new_tokens: 512
+  do_sample: false
+  temperature: 0.1
+  repetition_penalty: 1.2
+
+# ------ Search API settings (reuses retrieval_config format) ------
+# engines 可选: "serpapi", "google", "bing", "duckduckgo", "mock"
+#   - duckduckgo: 完全免费, 无需API key
+#   - mock: 调试模式, 返回缓存或模拟结果, 不消耗任何配额
+search:
+  engines: ["duckduckgo"]  # 免费方案, 不消耗API配额
+  google:
+    api_key: "AIzaSyAwevhuqweyUezKtU3fTqyolE5vsnZA43I" 
+    cx: "YOUR_ACTUAL_CX_ID_HERE"  # Replace with the real CX ID from Google CSE console
+  serpapi:
+    api_key: "ce805468848f86f5f33022533c56240bcd807ef9bea55f505d7eae431f127151"
+    engine: "google"
+  bing:
+    api_key: "YOUR_BING_API_KEY_HERE"  # Replace with your Bing Web Search API key
+  delay: 1.0
+  results_per_engine: 5
+
+# ------ Content fetcher settings ------
+fetch:
+  timeout: 30
+  max_workers: 5
+  max_content_length: 50000
+  min_paragraph_length: 50
+  user_agent: "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+
+# ------ Query expansion + reranking (optional) ------
+# 启用后, 每次 web_search 会自动从 claim 扩展出 2-3 条多元查询,
+# 去重聚合结果后用 BM25+来源可信度 重排再返回给模型.
+#
+# model_dir 选项:
+#   null                              → 规则扩展 (无需GPU/额外模型)
+#   "src/query_gen/qwen25-1p5b-querygen-text-sft"  → 启用微调的 1.5B query-gen 模型
+query_engine:
+  enabled: true              # false = 跳过扩展重排, 直接单条搜索
+  model_dir: "src/query_gen/qwen25-1p5b-querygen-text-sft"           # null = 规则扩展; 填路径 = 加载微调模型
+  # Optional domain constraints for querygen:
+  # - if non-empty, generated keywords must include at least one site:<allowed_domain>
+  # - only one query needs site:, not both
+  # allow_domains: ["gov.uk", "ons.gov.uk", "parliament.uk"]
+  rerank:
+    strategy: "hybrid"         # bm25(纯BM25) | hybrid(BM25+credibility, 若安装sentence-transformers可用embedding)
+    top_k: 3                 # 返回重排后的前 N 条
+    filter:
+      min_text_length: 20    # 搜索snippet较短, 调低过滤阈值
+
+# ------ Data paths ------
+paths:
+  # Input dataset (JSONL with claim, image_path, label fields)
+  input_dataset: "./Qwen2-VL/data_qwen/test_qwen.json"
+  # Image directory
+  image_dir: "./data/blurred_images_full"
+  # Output file for agent results
+  output_file: "./data/inference_results/agent_results.json"

@@ -1,0 +1,251 @@
+{
+  "configs": [
+    "with_context_with_context",
+    "with_context_without_context"
+  ],
+  "sample_counts": {
+    "with_context_with_context": 56,
+    "with_context_without_context": 56
+  },
+  "ground_truth_count": 1336,
+  "evaluations": {
+    "with_context_with_context": {
+      "ground_truth_eval": {
+        "accuracy": 0.2916666666666667,
+        "correct": 7,
+        "total": 24,
+        "prediction_distribution": {
+          "FALSE": 12,
+          "UNKNOWN": 10,
+          "TRUE": 2
+        },
+        "reference_distribution": {
+          "TRUE": 12,
+          "FALSE": 10,
+          "UNKNOWN": 2
+        },
+        "class_metrics": {
+          "TRUE": {
+            "precision": 0.5,
+            "recall": 0.08333333333333333,
+            "f1": 0.14285714285714285,
+            "count": 12
+          },
+          "UNKNOWN": {
+            "precision": 0.1,
+            "recall": 0.5,
+            "f1": 0.16666666666666669,
+            "count": 2
+          },
+          "FALSE": {
+            "precision": 0.4166666666666667,
+            "recall": 0.5,
+            "f1": 0.45454545454545453,
+            "count": 10
+          }
+        },
+        "matched_count": 24,
+        "unmatched_count": 32,
+        "text_generation_metrics": {
+          "avg_bleu_1": 0.2778323363174996,
+          "avg_bleu_2": 0.11087728877996123,
+          "avg_bleu_3": 0.04676572838501152,
+          "avg_bleu_4": 0.02180934387569201,
+          "avg_rouge_1": 0.32353681620946334,
+          "avg_rouge_2": 0.056682030853940746,
+          "avg_rouge_l": 0.16873112247521624,
+          "num_samples": 24,
+          "nltk_available": true,
+          "rouge_available": true
+        },
+        "text_eval_samples": 24,
+        "sample_matches": [
+          {
+            "claim": "Fewer prosecutions for employers of illegal migrant workers: a good or bad sign?",
+            "pred": "FALSE",
+            "ref": "True",
+            "match": false
+          },
+          {
+            "claim": "The total number of murders in London, even excluding victims of terrorism, has risen by 38% since 2",
+            "pred": "FALSE",
+            "ref": "True",
+            "match": false
+          },
+          {
+            "claim": "Has the probation service failed the public?",
+            "pred": "UNKNOWN",
+            "ref": "False",
+            "match": false
+          },
+          {
+            "claim": "In the last year there has been an 8% increase in murders",
+            "pred": "UNKNOWN",
+            "ref": "False",
+            "match": false
+          },
+          {
+            "claim": "Crime statistics explained - is it rising or falling?",
+            "pred": "TRUE",
+            "ref": "unknown",
+            "match": false
+          },
+          {
+            "claim": "One third of those who have won a case against the UK at the European human right court were terrori",
+            "pred": "FALSE",
+            "ref": "False",
+            "match": true
+          },
+          {
+            "claim": "The number of frontline prison officers has fallen over the last year.",
+            "pred": "UNKNOWN",
+            "ref": "True",
+            "match": false
+          },
+          {
+            "claim": "From 1 October every single driver entering central London will face a £100 charge.",
+            "pred": "FALSE",
+            "ref": "False",
+            "match": true
+          },
+          {
+            "claim": "The Westinghouse Springfield site produces nuclear fuel that generates 15% of UK electricity.",
+            "pred": "FALSE",
+            "ref": "True",
+            "match": false
+          },
+          {
+            "claim": "60% of all sales from Northern Ireland go to Great Britain.",
+            "pred": "FALSE",
+            "ref": "True",
+            "match": false
+          }
+        ]
+      },
+      "context_impact": {
+        "with_context_count": 53,
+        "without_context_count": 3,
+        "avg_sources_used": 6.125
+      }
+    },
+    "with_context_without_context": {
+      "ground_truth_eval": {
+        "accuracy": 0.3333333333333333,
+        "correct": 8,
+        "total": 24,
+        "prediction_distribution": {
+          "FALSE": 6,
+          "TRUE": 4,
+          "UNKNOWN": 14
+        },
+        "reference_distribution": {
+          "TRUE": 12,
+          "FALSE": 10,
+          "UNKNOWN": 2
+        },
+        "class_metrics": {
+          "TRUE": {
+            "precision": 1.0,
+            "recall": 0.3333333333333333,
+            "f1": 0.5,
+            "count": 12
+          },
+          "UNKNOWN": {
+            "precision": 0.14285714285714285,
+            "recall": 1.0,
+            "f1": 0.25,
+            "count": 2
+          },
+          "FALSE": {
+            "precision": 0.3333333333333333,
+            "recall": 0.2,
+            "f1": 0.25,
+            "count": 10
+          }
+        },
+        "matched_count": 24,
+        "unmatched_count": 32,
+        "text_generation_metrics": {
+          "avg_bleu_1": 0.27204889032795304,
+          "avg_bleu_2": 0.11345929542191584,
+          "avg_bleu_3": 0.052359229360526206,
+          "avg_bleu_4": 0.028785080962302544,
+          "avg_rouge_1": 0.3228895387046548,
+          "avg_rouge_2": 0.06425299886627737,
+          "avg_rouge_l": 0.1592126485477775,
+          "num_samples": 24,
+          "nltk_available": true,
+          "rouge_available": true
+        },
+        "text_eval_samples": 24,
+        "sample_matches": [
+          {
+            "claim": "Fewer prosecutions for employers of illegal migrant workers: a good or bad sign?",
+            "pred": "FALSE",
+            "ref": "True",
+            "match": false
+          },
+          {
+            "claim": "The total number of murders in London, even excluding victims of terrorism, has risen by 38% since 2",
+            "pred": "TRUE",
+            "ref": "True",
+            "match": true
+          },
+          {
+            "claim": "Has the probation service failed the public?",
+            "pred": "UNKNOWN",
+            "ref": "False",
+            "match": false
+          },
+          {
+            "claim": "In the last year there has been an 8% increase in murders",
+            "pred": "UNKNOWN",
+            "ref": "False",
+            "match": false
+          },
+          {
+            "claim": "Crime statistics explained - is it rising or falling?",
+            "pred": "UNKNOWN",
+            "ref": "unknown",
+            "match": true
+          },
+          {
+            "claim": "One third of those who have won a case against the UK at the European human right court were terrori",
+            "pred": "FALSE",
+            "ref": "False",
+            "match": true
+          },
+          {
+            "claim": "The number of frontline prison officers has fallen over the last year.",
+            "pred": "TRUE",
+            "ref": "True",
+            "match": true
+          },
+          {
+            "claim": "From 1 October every single driver entering central London will face a £100 charge.",
+            "pred": "FALSE",
+            "ref": "False",
+            "match": true
+          },
+          {
+            "claim": "The Westinghouse Springfield site produces nuclear fuel that generates 15% of UK electricity.",
+            "pred": "FALSE",
+            "ref": "True",
+            "match": false
+          },
+          {
+            "claim": "60% of all sales from Northern Ireland go to Great Britain.",
+            "pred": "UNKNOWN",
+            "ref": "True",
+            "match": false
+          }
+        ]
+      },
+      "context_impact": {
+        "with_context_count": 53,
+        "without_context_count": 3,
+        "avg_sources_used": 6.125
+      }
+    }
+  }
+}
