@@ -83,3 +83,8 @@ Qwen2-VL/output_qwen_lora_with_penalty_qv/
 Qwen2-VL/output_qwen_lora_with_prompt_qv/
 Qwen2-VL/wandb/
 *.safetensors
+*.safetensors
+Qwen2-VL/output_qwen_lora_*/
+Qwen2-VL/output_qwen_lora_with_*/
+Qwen2-VL/wandb/
+src/query_gen/qwen25-1p5b-querygen-text-sft/
