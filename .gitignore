@@ -66,4 +66,8 @@ InstructBlip/instructblip_fullfact.jsonl
 .DS_Store
 
 # Windows
-Thumbs.db
+Thumbs.dbQwen2-VL/output_qwen_lora_with_penalty_all/ 
+Qwen2-VL/output_qwen_lora_with_prompt_all/ 
+Qwen2-VL/output_qwen_lora_with_penalty_qv/ 
+Qwen2-VL/output_qwen_lora_with_prompt_qv/ 
+Qwen2-VL/wandb/ 
