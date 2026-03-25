@@ -221,39 +221,6 @@ This repository appears to include configuration patterns for API-backed service
 
 VeriAgent is an active experimental codebase. Some modules reflect earlier project stages, and naming conventions are not fully uniform across the repository. Expect a mixture of current pipelines and historical scripts.
 
-## Contributing
-
-Contributions are welcome, especially in the following areas:
-
-- retrieval quality improvements
-- evaluation reproducibility
-- configuration cleanup
-- documentation and onboarding
-- security hardening for secrets and config handling
-
-If you plan to contribute, a good starting point is:
-
-1. Open an issue describing the bug, experiment, or proposed improvement
-2. Keep changes scoped to a single pipeline or module where possible
-3. Include the exact command used for verification when relevant
-4. Avoid committing secrets, API keys, or machine-specific paths
-
-At the moment there is no dedicated `CONTRIBUTING.md`, so this section serves as the lightweight contribution guide.
-
-## Citation
-
-If you use this repository in academic work, please cite it as software for now.
-
-```bibtex
-@software{veriagent,
-  title = {VeriAgent: A Multimodal Fact-Checking Research Pipeline},
-  author = {Tiezhu-233},
-  year = {2026},
-  url = {https://github.com/Tiezhu-233/VeriAgent}
-}
-```
-
-If you later publish a paper associated with this repository, replace this section with the official citation.
 
 ## License
 
