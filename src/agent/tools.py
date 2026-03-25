@@ -7,6 +7,7 @@ SearchClient and ContentFetcher).
 """
 
 import logging
+import re
 from typing import List, Dict, Any, Optional
 from dataclasses import dataclass, field
 
@@ -15,6 +16,41 @@ from src.retrieval.fetcher import ContentFetcher
 from src.agent.query_engine import AgentQueryEngine
 
 logger = logging.getLogger(__name__)
+
+
+def _truncate_safely(text: str, max_chars: int) -> str:
+    if len(text) <= max_chars:
+        return text
+    cut = text[:max_chars]
+    sentence_breaks = [cut.rfind(". "), cut.rfind("! "), cut.rfind("? "), cut.rfind("。")]
+    sentence_idx = max(sentence_breaks)
+    if sentence_idx >= int(max_chars * 0.6):
+        return cut[:sentence_idx + 1].rstrip()
+    space_idx = cut.rfind(" ")
+    if space_idx >= int(max_chars * 0.8):
+        return cut[:space_idx].rstrip()
+    return cut.rstrip() + "..."
+
+
+def _clean_justification(text: Any, max_chars: int = 3000) -> str:
+    if text is None:
+        return ""
+    cleaned = str(text).strip()
+    cleaned = re.sub(
+        r'^\s*(?:(?:i\s+(?:apologize|apologise|am\s+sorry)|sorry)\b[^.\n]*[.\n]\s*)+',
+        "",
+        cleaned,
+        flags=re.IGNORECASE,
+    ).strip()
+    cleaned = re.sub(
+        r'^\s*here\s+is\s+the\s+(?:corrected|revised|updated)\s+response\s*:\s*',
+        "",
+        cleaned,
+        flags=re.IGNORECASE,
+    ).strip()
+    if max_chars and len(cleaned) > max_chars:
+        cleaned = _truncate_safely(cleaned, max_chars)
+    return cleaned
 
 
 # ---------------------------------------------------------------------------
@@ -393,7 +429,7 @@ class ToolExecutor:
             )
 
         verdict = args.get("verdict", "Unverifiable")
-        justification = args.get("justification", "")
+        justification = _clean_justification(args.get("justification", ""))
         confidence = args.get("confidence", 0.5)
 
         return ToolResult(

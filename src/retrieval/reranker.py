@@ -555,7 +555,8 @@ Example: {{"0": 0.9, "1": 0.3, "2": 0.7}}
                     {"role": "system", "content": "You are a relevance scoring assistant."},
                     {"role": "user", "content": prompt}
                 ],
-                temperature=0.1
+                temperature=0.1,
+                max_tokens=256
             )
             
             try:

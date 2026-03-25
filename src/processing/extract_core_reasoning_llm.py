@@ -22,6 +22,7 @@ cfg = load_config()
 llm_cfg = cfg['processing']['llm_reasoning']
 MODEL_NAME = llm_cfg.get('model_name', 'gpt-4o-mini')
 TEMPERATURE = llm_cfg.get('temperature', 0.2)
+MAX_TOKENS = llm_cfg.get('max_tokens', 512)
 
 # 获取 API Key
 api_key = os.getenv("OPENAI_API_KEY")
@@ -82,6 +83,7 @@ def extract_core_reasoning_llm(justification: str):
         resp = client.chat.completions.create(
             model=MODEL_NAME,
             messages=[{"role": "user", "content": prompt}],
+            max_tokens=MAX_TOKENS,
             temperature=TEMPERATURE,
         )
         raw = resp.choices[0].message.content.strip()
@@ -112,6 +114,7 @@ def determine_label_llm(claim: str, justification: str):
         resp = client.chat.completions.create(
             model=MODEL_NAME,
             messages=[{"role": "user", "content": prompt}],
+            max_tokens=MAX_TOKENS,
             temperature=0.0,  # 分类任务使用 0 温度
         )
         label = resp.choices[0].message.content.strip().replace(".", "")

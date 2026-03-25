@@ -18,6 +18,7 @@ from src.utils.config_loader import load_config
 logging.basicConfig(level=logging.INFO, format="%(asctime)s - %(levelname)s - %(message)s")
 
 MODEL_NAME = os.getenv("OPENAI_MODEL", "gpt-4o")
+MAX_TOKENS = int(os.getenv("OPENAI_MAX_TOKENS", "512"))
 
 
 # -----------------------
@@ -228,6 +229,7 @@ Return JSON with keys exactly: ["keywords", "question", "source_hint"].
             resp = client.chat.completions.create(
                 model=MODEL_NAME,
                 messages=[{"role": "user", "content": prompt}],
+                max_tokens=MAX_TOKENS,
                 response_format={"type": "json_object"},
             )
             out = json.loads(resp.choices[0].message.content)
@@ -243,6 +245,7 @@ Return JSON with keys exactly: ["keywords", "question", "source_hint"].
             resp2 = client.chat.completions.create(
                 model=MODEL_NAME,
                 messages=[{"role": "user", "content": strict}],
+                max_tokens=MAX_TOKENS,
                 response_format={"type": "json_object"},
             )
             out2 = json.loads(resp2.choices[0].message.content)

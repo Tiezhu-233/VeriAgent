@@ -43,17 +43,27 @@ model:
   # Device map for multi-GPU ("auto", "cuda:0", etc.)
   device: "auto"
   # Generation parameters
-  max_new_tokens: 512
+  max_new_tokens: 1024
   do_sample: false
   temperature: 0.1
   repetition_penalty: 1.2
 
 # ------ Search API settings (reuses retrieval_config format) ------
-# engines 可选: "serpapi", "google", "bing", "duckduckgo", "mock"
+# engines 可选: "tavily", "serpapi", "google", "bing", "duckduckgo", "mock"
 #   - duckduckgo: 完全免费, 无需API key
 #   - mock: 调试模式, 返回缓存或模拟结果, 不消耗任何配额
 search:
-  engines: ["duckduckgo"]  # 免费方案, 不消耗API配额
+  # 推荐顺序: tavily 主检索 + duckduckgo 兜底
+  engines: ["tavily", "duckduckgo"]
+  tavily:
+    api_key: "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"
+    search_depth: "advanced"   # basic | advanced
+    topic: "general"           # general | news
+    include_answer: false
+    include_raw_content: false
+    max_retries: 4
+    base_backoff: 1.5
+    timeout: 30
   google:
     api_key: "AIzaSyAwevhuqweyUezKtU3fTqyolE5vsnZA43I" 
     cx: "YOUR_ACTUAL_CX_ID_HERE"  # Replace with the real CX ID from Google CSE console

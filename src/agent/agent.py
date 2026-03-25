@@ -85,6 +85,7 @@ except the JSON object.
 - Cite specific evidence from fetched pages in your justification.
 - If the image is relevant, call `verify_image` early.
 - Use DIVERSE search queries 鈥?do not repeat similar searches.
+- Do NOT use apology/refusal preambles (e.g., "I apologize", "I'm sorry").
 """
 
 
@@ -520,13 +521,24 @@ class FactCheckAgent:
                         evidence_items = getattr(self.executor, "_evidence_items", 0)
                         can_submit_without_fetch = evidence_items >= 5
                         if not can_submit_without_fetch:
-                            nudge = (
-                                "Before finalizing, you MUST read at least one full source.\n"
-                                "Call fetch_page_content on the most relevant URL, then submit_verdict."
+                            logger.warning(
+                                "Force-finalizing from repeated plain-text verdict "
+                                "(same_label_rounds=%d, evidence_items=%d, fetch_count=%d)",
+                                same_plain_verdict_rounds,
+                                evidence_items,
+                                getattr(self.executor, "fetch_count", 0),
                             )
-                            messages.append({"role": "user", "content": nudge})
-                            episode.turns.append(AgentTurn(role="user", content=nudge))
-                            continue
+                            episode.verdict = fallback_verdict.get("verdict", "Unverifiable")
+                            episode.justification = AgentOutputParser.clean_justification(
+                                fallback_verdict.get("justification") or assistant_text
+                            )
+                            episode.confidence = min(
+                                fallback_verdict.get("confidence", 0.55),
+                                0.5,
+                            )
+                            episode.finished = True
+                            episode.num_searches = self.executor.search_count
+                            return episode
                         logger.info(
                             "Minimum fetch unavailable, but evidence_items=%d; "
                             "proceeding with auto submit.",
@@ -535,7 +547,7 @@ class FactCheckAgent:
 
                     auto_justification = (
                         fallback_verdict.get("justification")
-                        or assistant_text.strip()[:500]
+                        or AgentOutputParser.clean_justification(assistant_text)
                     )
                     auto_args = {
                         "verdict": fallback_verdict.get("verdict", "Unverifiable"),
@@ -587,16 +599,24 @@ class FactCheckAgent:
                     if not fetched_ok:
                         evidence_items = getattr(self.executor, "_evidence_items", 0)
                         if evidence_items < 5:
-                            nudge = (
-                                "Your output was not parseable as tool_call.\n"
-                                "Reply with ONLY:\n"
-                                "```tool_call\n"
-                                '{"name":"submit_verdict","arguments":{"verdict":"False","justification":"concise evidence-based reason"}}\n'
-                                "```"
+                            logger.warning(
+                                "Force-finalizing after parse failures "
+                                "(parse_fail_streak=%d, evidence_items=%d, fetch_count=%d)",
+                                parse_fail_streak,
+                                evidence_items,
+                                getattr(self.executor, "fetch_count", 0),
                             )
-                            messages.append({"role": "user", "content": nudge})
-                            episode.turns.append(AgentTurn(role="user", content=nudge))
-                            continue
+                            episode.verdict = fallback_verdict.get("verdict", "Unverifiable")
+                            episode.justification = AgentOutputParser.clean_justification(
+                                fallback_verdict.get("justification") or assistant_text
+                            )
+                            episode.confidence = min(
+                                fallback_verdict.get("confidence", 0.55),
+                                0.5,
+                            )
+                            episode.finished = True
+                            episode.num_searches = self.executor.search_count
+                            return episode
                         logger.info(
                             "Protocol recovery submit without fetch; evidence_items=%d",
                             evidence_items,
@@ -606,7 +626,7 @@ class FactCheckAgent:
                         "verdict": fallback_verdict.get("verdict", "Unverifiable"),
                         "justification": (
                             fallback_verdict.get("justification")
-                            or assistant_text.strip()[:500]
+                            or AgentOutputParser.clean_justification(assistant_text)
                         ),
                         "confidence": fallback_verdict.get("confidence", 0.55),
                     }

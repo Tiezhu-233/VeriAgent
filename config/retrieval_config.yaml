@@ -5,8 +5,20 @@
 # 搜索阶段配置
 search:
   # 启用的搜索引擎列表（按顺序调用）
-  # 可选: duckduckgo, google, bing, serpapi, mock
-  engines: ["duckduckgo"]
+  # 可选: tavily, duckduckgo, google, bing, serpapi, mock
+  # 推荐顺序: tavily 主检索 + duckduckgo 兜底
+  engines: ["tavily", "duckduckgo"]
+
+  # Tavily 配置（推荐）
+  tavily:
+    api_key: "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"
+    search_depth: "advanced"   # basic | advanced
+    topic: "general"           # general | news
+    include_answer: false
+    include_raw_content: false
+    max_retries: 4
+    base_backoff: 1.5
+    timeout: 30
 
   # DuckDuckGo 配置（免费，无需 API Key）
   duckduckgo:

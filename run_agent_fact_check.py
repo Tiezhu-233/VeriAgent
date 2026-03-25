@@ -34,6 +34,10 @@ import logging
 from typing import Dict, Any, List, Optional
 
 import yaml
+try:
+    from dotenv import load_dotenv
+except Exception:
+    load_dotenv = None
 
 # Add project root to Python path
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -44,6 +48,28 @@ from src.agent.model_client import QwenToolCallingClient
 from src.agent.query_engine import AgentQueryEngine
 
 logger = logging.getLogger(__name__)
+
+
+def _load_env_file_fallback(env_path: str) -> None:
+    """
+    Minimal .env loader used when python-dotenv is unavailable.
+    Supports simple KEY=VALUE lines.
+    """
+    if not os.path.exists(env_path):
+        return
+    try:
+        with open(env_path, "r", encoding="utf-8") as f:
+            for raw in f:
+                line = raw.strip()
+                if not line or line.startswith("#") or "=" not in line:
+                    continue
+                key, val = line.split("=", 1)
+                key = key.strip()
+                val = val.strip().strip('"').strip("'")
+                if key and key not in os.environ:
+                    os.environ[key] = val
+    except Exception as exc:
+        logger.warning("Failed to load .env via fallback loader: %s", exc)
 
 
 # ---------------------------------------------------------------------------
@@ -298,6 +324,13 @@ def load_dataset(path: str, limit: Optional[int] = None) -> List[Dict[str, Any]]
 # ---------------------------------------------------------------------------
 
 def main():
+    # Load .env so ${TAVILY_API_KEY} and other env placeholders can resolve.
+    env_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), ".env")
+    if load_dotenv is not None:
+        load_dotenv(env_path)
+    else:
+        _load_env_file_fallback(env_path)
+
     args = parse_args()
 
     # ---- Load config ----
@@ -343,7 +376,7 @@ def main():
     print("=" * 60)
     print("  Agent-Based Fact-Checking")
     print("=" * 60)
-    print(f"Config:        {args.config}")
+    print(f"Config:        {os.path.abspath(args.config)}")
     print(f"Input:         {input_path}")
     print(f"Output:        {output_path}")
     print(f"Base model:    {model_cfg.get('base_model_path')}")

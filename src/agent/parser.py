@@ -6,6 +6,7 @@ from typing import Any, Dict, List, Optional, Set
 
 class AgentOutputParser:
     """Parse and normalize model outputs for tool-calling and fallback verdicts."""
+    MAX_JUSTIFICATION_CHARS = 3000
 
     def __init__(self, tool_names: Optional[Set[str]] = None):
         self.tool_names = set(tool_names or {
@@ -38,9 +39,44 @@ class AgentOutputParser:
 
         return {
             "verdict": verdict,
-            "justification": text,
+            "justification": self.clean_justification(text),
             "confidence": 0.7,
         }
+
+    @classmethod
+    def clean_justification(cls, text: str, max_chars: int = MAX_JUSTIFICATION_CHARS) -> str:
+        if text is None:
+            return ""
+        stripped = str(text).strip()
+        stripped = re.sub(
+            r'^\s*(?:(?:i\s+(?:apologize|apologise|am\s+sorry)|sorry)\b[^.\n]*[.\n]\s*)+',
+            "",
+            stripped,
+            flags=re.IGNORECASE,
+        ).strip()
+        stripped = re.sub(
+            r'^\s*here\s+is\s+the\s+(?:corrected|revised|updated)\s+response\s*:\s*',
+            "",
+            stripped,
+            flags=re.IGNORECASE,
+        ).strip()
+        if max_chars and len(stripped) > max_chars:
+            stripped = cls._truncate_safely(stripped, max_chars)
+        return stripped
+
+    @staticmethod
+    def _truncate_safely(text: str, max_chars: int) -> str:
+        if len(text) <= max_chars:
+            return text
+        cut = text[:max_chars]
+        sentence_breaks = [cut.rfind(". "), cut.rfind("! "), cut.rfind("? "), cut.rfind("。")]
+        sentence_idx = max(sentence_breaks)
+        if sentence_idx >= int(max_chars * 0.6):
+            return cut[:sentence_idx + 1].rstrip()
+        space_idx = cut.rfind(" ")
+        if space_idx >= int(max_chars * 0.8):
+            return cut[:space_idx].rstrip()
+        return cut.rstrip() + "..."
 
     def parse_needs_more_info(self, text: str) -> Optional[List[str]]:
         lower = text.lower().strip()
@@ -213,7 +249,7 @@ class AgentOutputParser:
                 jm = re.search(r'"?justification"?\s*:\s*"?(.*)', text, re.IGNORECASE | re.DOTALL)
                 if vm:
                     verdict_raw = vm.group(1).strip().lower()
-                    justification = jm.group(1).strip()[:500] if jm else ""
+                    justification = self.clean_justification(jm.group(1) if jm else "")
                     return self.normalise_tool_call({
                         "name": "submit_verdict",
                         "arguments": {
@@ -277,7 +313,7 @@ class AgentOutputParser:
             jm = re.search(r"\bjustification\s*:\s*(.+)", text, re.IGNORECASE | re.DOTALL)
             if vm:
                 verdict_raw = vm.group(1).strip().lower()
-                justification = jm.group(1).strip() if jm else ""
+                justification = self.clean_justification(jm.group(1) if jm else "")
                 return self.normalise_tool_call({
                     "name": "submit_verdict",
                     "arguments": {
@@ -401,12 +437,7 @@ class AgentOutputParser:
             "unknown": "Unverifiable",
         }
         stripped = (text or "").strip()
-        stripped_wo_preface = re.sub(
-            r'^\s*(?:(?:i\s+(?:apologize|am\s+sorry|apologise)|sorry)\b[^.\n]*[.\n]\s*)+',
-            "",
-            stripped,
-            flags=re.IGNORECASE,
-        ).strip()
+        stripped_wo_preface = self.clean_justification(stripped, max_chars=0)
         insufficiency_patterns = [
             r"\bneed(?:s)?\s+more\s+info(?:rmation)?\b",
             r"\binsufficient\s+evidence\b",
@@ -430,7 +461,7 @@ class AgentOutputParser:
                 if has_insufficient_signal and mapped in {"True", "False", "Mixture"}:
                     mapped = "Unverifiable"
                 rest = candidate_text[len(first_token):].strip(" \n\t-:,.")
-                justification = rest[:500] if rest else ""
+                justification = self.clean_justification(rest)
                 return {
                     "verdict": mapped,
                     "justification": justification,
@@ -449,7 +480,7 @@ class AgentOutputParser:
                     if matched.lower() == value.lower():
                         return {
                             "verdict": value,
-                            "justification": stripped[:500],
+                            "justification": self.clean_justification(stripped),
                             "confidence": 0.55,
                         }
 
@@ -492,7 +523,7 @@ class AgentOutputParser:
             if has_insufficient_signal:
                 return {
                     "verdict": "Unverifiable",
-                    "justification": stripped[:500],
+                    "justification": self.clean_justification(stripped),
                     "confidence": 0.5,
                 }
             return None
@@ -514,13 +545,13 @@ class AgentOutputParser:
         for jp in just_patterns:
             jm = re.search(jp, text, re.IGNORECASE | re.DOTALL)
             if jm:
-                justification = jm.group(1).strip()[:500]
+                justification = self.clean_justification(jm.group(1))
                 break
 
         if not justification:
             sentences = [s.strip() for s in text.split('.') if len(s.strip()) > 20]
             if sentences:
-                justification = sentences[-1][:500]
+                justification = self.clean_justification(sentences[-1])
 
         return {
             "verdict": matched_verdict,

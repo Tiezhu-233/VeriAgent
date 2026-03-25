@@ -7,6 +7,7 @@ import json
 import time
 import hashlib
 import re
+import random
 import requests
 from typing import List, Dict, Optional, Any
 from dataclasses import dataclass
@@ -32,6 +33,20 @@ class BaseSearchClient(ABC):
     @abstractmethod
     def search(self, query: str, num_results: int = 10) -> List[SearchResult]:
         pass
+
+
+def _resolve_env(value: Any) -> Any:
+    """
+    Resolve ${ENV_VAR} style placeholders from config files.
+    Leaves non-string values unchanged.
+    """
+    if not isinstance(value, str):
+        return value
+    m = re.fullmatch(r"\$\{([A-Za-z_][A-Za-z0-9_]*)\}", value.strip())
+    if not m:
+        return value
+    env_name = m.group(1)
+    return os.getenv(env_name, "")
 
 
 class GoogleSearchClient(BaseSearchClient):
@@ -148,6 +163,124 @@ class SerpAPIClient(BaseSearchClient):
             logger.error(f"SerpAPI search error: {e}")
         
         return results
+
+
+class TavilySearchClient(BaseSearchClient):
+    """Tavily Search API client with retry/backoff for rate limits."""
+
+    def __init__(
+        self,
+        api_key: str,
+        search_depth: str = "advanced",
+        topic: str = "general",
+        include_answer: bool = False,
+        include_raw_content: bool = False,
+        max_retries: int = 4,
+        base_backoff: float = 1.5,
+        timeout: int = 30,
+    ):
+        self.api_key = api_key
+        self.search_depth = search_depth
+        self.topic = topic
+        self.include_answer = include_answer
+        self.include_raw_content = include_raw_content
+        self.max_retries = max_retries
+        self.base_backoff = base_backoff
+        self.timeout = timeout
+        self.base_url = "https://api.tavily.com/search"
+
+    def _sleep_backoff(self, attempt: int) -> None:
+        # Exponential backoff with jitter to reduce synchronized retries.
+        jitter = random.uniform(0.0, 0.5)
+        sleep_s = self.base_backoff * (2 ** (attempt - 1)) + jitter
+        time.sleep(sleep_s)
+
+    def search(self, query: str, num_results: int = 10) -> List[SearchResult]:
+        if not self.api_key:
+            logger.error("Tavily search skipped: missing API key")
+            return []
+
+        payload: Dict[str, Any] = {
+            "api_key": self.api_key,
+            "query": query,
+            "search_depth": self.search_depth,
+            "topic": self.topic,
+            "include_answer": self.include_answer,
+            "include_raw_content": self.include_raw_content,
+            "max_results": num_results,
+        }
+        headers = {"Content-Type": "application/json"}
+        retriable_codes = {403, 429, 500, 502, 503, 504}
+
+        for attempt in range(1, self.max_retries + 1):
+            try:
+                resp = requests.post(
+                    self.base_url,
+                    json=payload,
+                    headers=headers,
+                    timeout=self.timeout,
+                )
+
+                if resp.status_code in retriable_codes:
+                    logger.warning(
+                        "Tavily HTTP %d (attempt %d/%d): query=%r",
+                        resp.status_code,
+                        attempt,
+                        self.max_retries,
+                        query[:80],
+                    )
+                    if attempt < self.max_retries:
+                        self._sleep_backoff(attempt)
+                        continue
+
+                resp.raise_for_status()
+                data = resp.json()
+
+                items = data.get("results", []) or []
+                results: List[SearchResult] = []
+                for i, item in enumerate(items[:num_results]):
+                    snippet = item.get("content", "") or item.get("raw_content", "") or ""
+                    results.append(
+                        SearchResult(
+                            title=item.get("title", ""),
+                            url=item.get("url", ""),
+                            snippet=snippet,
+                            source="tavily",
+                            rank=i + 1,
+                        )
+                    )
+
+                return results
+
+            except requests.HTTPError as e:
+                status = e.response.status_code if e.response is not None else None
+                logger.error(
+                    "Tavily HTTP error status=%s attempt=%d/%d: %s",
+                    status,
+                    attempt,
+                    self.max_retries,
+                    e,
+                )
+                if status in retriable_codes and attempt < self.max_retries:
+                    self._sleep_backoff(attempt)
+                    continue
+                return []
+            except requests.RequestException as e:
+                logger.warning(
+                    "Tavily request error attempt=%d/%d: %s",
+                    attempt,
+                    self.max_retries,
+                    e,
+                )
+                if attempt < self.max_retries:
+                    self._sleep_backoff(attempt)
+                    continue
+                return []
+            except Exception as e:
+                logger.error("Tavily search parse error: %s", e)
+                return []
+
+        return []
 
 
 class DuckDuckGoClient(BaseSearchClient):
@@ -443,21 +576,44 @@ class SearchClient:
         engines = self.config.get("engines", [])
         
         if "google" in engines and "google" in self.config:
+            google_cfg = self.config["google"]
             self.clients["google"] = GoogleSearchClient(
-                api_key=self.config["google"]["api_key"],
-                cx=self.config["google"]["cx"]
+                api_key=_resolve_env(google_cfg.get("api_key", "")),
+                cx=_resolve_env(google_cfg.get("cx", "")),
             )
         
         if "bing" in engines and "bing" in self.config:
+            bing_cfg = self.config["bing"]
             self.clients["bing"] = BingSearchClient(
-                api_key=self.config["bing"]["api_key"]
+                api_key=_resolve_env(bing_cfg.get("api_key", "")),
             )
         
         if "serpapi" in engines and "serpapi" in self.config:
+            serp_cfg = self.config["serpapi"]
             self.clients["serpapi"] = SerpAPIClient(
-                api_key=self.config["serpapi"]["api_key"],
-                engine=self.config["serpapi"].get("engine", "google")
+                api_key=_resolve_env(serp_cfg.get("api_key", "")),
+                engine=serp_cfg.get("engine", "google")
             )
+
+        if "tavily" in engines and "tavily" in self.config:
+            tavily_cfg = self.config["tavily"]
+            tavily_key = _resolve_env(tavily_cfg.get("api_key", ""))
+            if tavily_key:
+                self.clients["tavily"] = TavilySearchClient(
+                    api_key=tavily_key,
+                    search_depth=tavily_cfg.get("search_depth", "advanced"),
+                    topic=tavily_cfg.get("topic", "general"),
+                    include_answer=bool(tavily_cfg.get("include_answer", False)),
+                    include_raw_content=bool(tavily_cfg.get("include_raw_content", False)),
+                    max_retries=int(tavily_cfg.get("max_retries", 4)),
+                    base_backoff=float(tavily_cfg.get("base_backoff", 1.5)),
+                    timeout=int(tavily_cfg.get("timeout", 30)),
+                )
+            else:
+                logger.warning(
+                    "Engine 'tavily' enabled but api_key is empty. "
+                    "Set search.tavily.api_key or TAVILY_API_KEY."
+                )
 
         if "duckduckgo" in engines:
             self.clients["duckduckgo"] = DuckDuckGoClient()
@@ -467,6 +623,12 @@ class SearchClient:
                 "cache_dir", "./data/search_cache"
             )
             self.clients["mock"] = MockSearchClient(cache_dir=cache_dir)
+
+        active = list(self.clients.keys())
+        missing = [e for e in engines if e not in self.clients]
+        logger.info("SearchClient engines requested=%s active=%s", engines, active)
+        if missing:
+            logger.warning("SearchClient engines not activated=%s", missing)
     
     def search(
         self, 
@@ -487,6 +649,7 @@ class SearchClient:
         """
         all_results = []
         use_engines = engines or list(self.clients.keys())
+        logger.info("SearchClient.search use_engines=%s query=%r", use_engines, query[:80])
         
         for engine in use_engines:
             if engine not in self.clients:
