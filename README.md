@@ -28,8 +28,6 @@ VeriAgent is best viewed as an experimental pipeline rather than a packaged prod
 - [Typical Workflow](#typical-workflow)
 - [Security Note](#security-note)
 - [Project Status](#project-status)
-- [Contributing](#contributing)
-- [Citation](#citation)
 - [License](#license)
 - [Roadmap](#roadmap)
 - [Acknowledgements](#acknowledgements)
