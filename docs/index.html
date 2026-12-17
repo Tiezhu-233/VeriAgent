@@ -3,134 +3,571 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>VeriAgent 介绍视频</title>
+  <meta name="description" content="VeriAgent — 基于视觉语言模型的可解释多模态事实核查智能体，融合 RAG、LoRA 微调与 ReAct 工具调用。">
+  <title>VeriAgent — 可解释的多模态事实核查智能体</title>
   <style>
     :root {
       color-scheme: light;
       --bg: #ffffff;
-      --fg: #1f2328;
-      --muted: #656d76;
-      --border: #d0d7de;
-      --link: #0969da;
-      --accent: #0969da;
+      --bg-soft: #f6f8fc;
+      --bg-tint: #eef2ff;
+      --fg: #1a2233;
+      --fg-soft: #4a5568;
+      --muted: #6b7688;
+      --border: #e2e8f0;
+      --primary: #4f46e5;
+      --primary-dark: #3730a3;
+      --primary-soft: #eef2ff;
+      --accent: #0ea5e9;
+      --good: #0f9d58;
+      --shadow: 0 1px 2px rgba(16, 24, 40, .04), 0 8px 24px rgba(16, 24, 40, .06);
+      --shadow-lg: 0 12px 40px rgba(16, 24, 40, .12);
+      --radius: 16px;
+      --max: 1080px;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        color-scheme: dark;
+        --bg: #0d1117;
+        --bg-soft: #141b25;
+        --bg-tint: #161e2e;
+        --fg: #e6edf3;
+        --fg-soft: #c2ccd6;
+        --muted: #8b98a9;
+        --border: #263140;
+        --primary: #818cf8;
+        --primary-dark: #a5b4fc;
+        --primary-soft: #1b2340;
+        --accent: #38bdf8;
+        --good: #4ade80;
+        --shadow: 0 1px 2px rgba(0, 0, 0, .3), 0 8px 24px rgba(0, 0, 0, .35);
+        --shadow-lg: 0 16px 48px rgba(0, 0, 0, .5);
+      }
     }
     * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 72px; }
     body {
       margin: 0;
-      padding: 32px 16px 64px;
       background: var(--bg);
       color: var(--fg);
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans SC", Helvetica, Arial, sans-serif;
-      line-height: 1.6;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", Helvetica, Arial, sans-serif;
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
     }
-    main { max-width: 860px; margin: 0 auto; }
-    h1 { font-size: 28px; margin: 0 0 8px; }
-    .back { margin: 0 0 20px; }
-    a { color: var(--link); text-decoration: none; }
+    a { color: var(--primary); text-decoration: none; }
     a:hover { text-decoration: underline; }
-    video {
-      width: 100%;
-      max-height: 70vh;
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      background: #000;
+    img, svg { max-width: 100%; }
+    code, pre { font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace; }
+    .wrap { max-width: var(--max); margin: 0 auto; padding: 0 24px; }
+
+    /* Nav */
+    header.nav {
+      position: sticky; top: 0; z-index: 50;
+      background: color-mix(in srgb, var(--bg) 88%, transparent);
+      backdrop-filter: saturate(180%) blur(12px);
+      border-bottom: 1px solid var(--border);
     }
-    .chapters {
-      margin-top: 24px;
-      padding: 16px 20px;
-      border: 1px solid var(--border);
-      border-radius: 8px;
+    .nav-inner { display: flex; align-items: center; justify-content: space-between; height: 62px; gap: 20px; }
+    .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 18px; color: var(--fg); letter-spacing: -.02em; }
+    .brand:hover { text-decoration: none; }
+    .brand-mark {
+      width: 30px; height: 30px; border-radius: 9px; display: grid; place-items: center;
+      background: linear-gradient(135deg, var(--primary), var(--accent)); color: #fff; font-size: 15px; font-weight: 800;
     }
-    .chapters h2 { font-size: 18px; margin: 0 0 12px; }
-    .chapters ul { list-style: none; margin: 0; padding: 0; }
-    .chapters li { margin: 8px 0; }
-    .chapters a {
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-      padding: 6px 10px;
-      border: 1px solid transparent;
-      border-radius: 6px;
+    .nav-links { display: flex; gap: 22px; align-items: center; font-size: 14px; font-weight: 600; }
+    .nav-links a { color: var(--fg-soft); }
+    .nav-links a:hover { color: var(--primary); text-decoration: none; }
+    .nav-cta {
+      padding: 8px 14px; border-radius: 9px; background: var(--fg); color: var(--bg) !important;
     }
-    .chapters a:hover { border-color: var(--border); text-decoration: none; background: #f6f8fa; }
-    .time {
-      display: inline-block;
-      min-width: 48px;
-      padding: 2px 8px;
-      border-radius: 999px;
-      background: #ddf4ff;
-      color: var(--accent);
-      font-variant-numeric: tabular-nums;
-      font-weight: 600;
-      text-align: center;
+    .nav-cta:hover { opacity: .9; }
+    @media (max-width: 720px) { .nav-links a:not(.nav-cta) { display: none; } }
+
+    /* Hero */
+    .hero { position: relative; overflow: hidden; border-bottom: 1px solid var(--border); }
+    .hero::before {
+      content: ""; position: absolute; inset: 0;
+      background:
+        radial-gradient(900px 420px at 12% -10%, color-mix(in srgb, var(--primary) 16%, transparent), transparent 60%),
+        radial-gradient(700px 380px at 92% 0%, color-mix(in srgb, var(--accent) 14%, transparent), transparent 60%),
+        linear-gradient(180deg, var(--bg-soft), var(--bg));
     }
-    .hint { margin-top: 16px; color: var(--muted); font-size: 14px; }
-    code { padding: 2px 5px; border-radius: 4px; background: #f6f8fa; }
+    .hero-grid {
+      position: relative; display: grid; grid-template-columns: 1.15fr .85fr; gap: 48px; align-items: center;
+      padding: 76px 0 68px;
+    }
+    @media (max-width: 900px) { .hero-grid { grid-template-columns: 1fr; gap: 32px; padding: 52px 0 44px; } }
+    .eyebrow {
+      display: inline-flex; align-items: center; gap: 8px; padding: 5px 12px; border-radius: 999px;
+      background: var(--primary-soft); color: var(--primary-dark); font-size: 12.5px; font-weight: 700; letter-spacing: .04em;
+      border: 1px solid color-mix(in srgb, var(--primary) 22%, transparent);
+    }
+    .eyebrow .dot { width: 7px; height: 7px; border-radius: 50%; background: var(--good); box-shadow: 0 0 0 4px color-mix(in srgb, var(--good) 18%, transparent); }
+    h1.title {
+      margin: 18px 0 6px; font-size: clamp(40px, 6vw, 68px); line-height: 1.05; letter-spacing: -.045em; font-weight: 850;
+      background: linear-gradient(120deg, var(--fg) 30%, var(--primary) 100%);
+      -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;
+    }
+    .subtitle { margin: 0 0 18px; font-size: clamp(17px, 2.2vw, 22px); font-weight: 700; color: var(--fg); }
+    .lede { margin: 0 0 26px; font-size: 16px; color: var(--fg-soft); max-width: 620px; }
+    .badges { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 30px; }
+    .badge {
+      padding: 5px 11px; border-radius: 8px; font-size: 12.5px; font-weight: 650;
+      background: var(--bg); border: 1px solid var(--border); color: var(--fg-soft);
+    }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 8px; padding: 12px 20px; border-radius: 11px;
+      font-weight: 700; font-size: 14.5px; border: 1px solid transparent; transition: transform .15s ease, box-shadow .15s ease, background .15s ease;
+    }
+    .btn:hover { text-decoration: none; transform: translateY(-1px); }
+    .btn-primary { background: linear-gradient(135deg, var(--primary), var(--primary-dark)); color: #fff; box-shadow: var(--shadow); }
+    .btn-ghost { background: var(--bg); border-color: var(--border); color: var(--fg); }
+    .btn svg { width: 17px; height: 17px; }
+
+    /* Hero visual: pipeline card */
+    .hero-card {
+      background: var(--bg); border: 1px solid var(--border); border-radius: 20px; padding: 22px; box-shadow: var(--shadow-lg);
+    }
+    .hero-card h3 { margin: 0 0 4px; font-size: 14px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+    .flow { display: flex; flex-direction: column; gap: 10px; margin-top: 16px; }
+    .flow-step {
+      display: flex; align-items: center; gap: 12px; padding: 11px 13px; border-radius: 11px;
+      background: var(--bg-soft); border: 1px solid var(--border); font-size: 14px; font-weight: 600;
+    }
+    .flow-step .num {
+      flex: 0 0 26px; height: 26px; border-radius: 8px; display: grid; place-items: center;
+      background: var(--primary-soft); color: var(--primary-dark); font-size: 12px; font-weight: 800;
+    }
+    .flow-arrow { text-align: center; color: var(--muted); font-size: 12px; line-height: 1; margin: -4px 0; }
+
+    /* Stats */
+    .stats { border-bottom: 1px solid var(--border); background: var(--bg); }
+    .stats-grid { display: grid; grid-template-columns: repeat(4, 1fr); }
+    @media (max-width: 760px) { .stats-grid { grid-template-columns: repeat(2, 1fr); } }
+    .stat { padding: 26px 12px; text-align: center; border-right: 1px solid var(--border); }
+    .stat:last-child { border-right: 0; }
+    @media (max-width: 760px) { .stat:nth-child(2) { border-right: 0; } .stat:nth-child(-n+2) { border-bottom: 1px solid var(--border); } }
+    .stat-num { font-size: clamp(26px, 4vw, 36px); font-weight: 850; letter-spacing: -.03em; color: var(--primary); line-height: 1.1; }
+    .stat-label { font-size: 13px; color: var(--muted); margin-top: 4px; font-weight: 600; }
+
+    /* Sections */
+    section { padding: 68px 0; border-bottom: 1px solid var(--border); }
+    section.alt { background: var(--bg-soft); }
+    .sec-head { margin-bottom: 34px; max-width: 720px; }
+    .kicker { font-size: 12.5px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; color: var(--primary); }
+    h2 { margin: 8px 0 10px; font-size: clamp(26px, 3.6vw, 38px); letter-spacing: -.03em; line-height: 1.2; }
+    .sec-desc { margin: 0; color: var(--fg-soft); font-size: 15.5px; }
+
+    /* Feature cards */
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+    @media (max-width: 860px) { .grid-3, .grid-2 { grid-template-columns: 1fr; } }
+    .card {
+      background: var(--bg); border: 1px solid var(--border); border-radius: var(--radius);
+      padding: 22px; box-shadow: var(--shadow); transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease;
+    }
+    .card:hover { transform: translateY(-3px); box-shadow: var(--shadow-lg); border-color: color-mix(in srgb, var(--primary) 30%, var(--border)); }
+    .icon {
+      width: 42px; height: 42px; border-radius: 12px; display: grid; place-items: center; margin-bottom: 14px;
+      background: var(--primary-soft); color: var(--primary-dark);
+    }
+    .icon svg { width: 22px; height: 22px; }
+    .card h3 { margin: 0 0 7px; font-size: 17px; letter-spacing: -.01em; }
+    .card p { margin: 0; color: var(--fg-soft); font-size: 14.5px; }
+    .card code { font-size: 12.5px; background: var(--bg-soft); padding: 1px 5px; border-radius: 5px; }
+
+    /* Architecture layers */
+    .layers { display: flex; flex-direction: column; gap: 12px; }
+    .layer {
+      display: grid; grid-template-columns: 150px 1fr; gap: 18px; align-items: center;
+      background: var(--bg); border: 1px solid var(--border); border-left: 4px solid var(--primary);
+      border-radius: 12px; padding: 15px 18px; box-shadow: var(--shadow);
+    }
+    @media (max-width: 640px) { .layer { grid-template-columns: 1fr; gap: 4px; } }
+    .layer-name { font-weight: 800; font-size: 15px; }
+    .layer-name small { display: block; font-weight: 600; color: var(--muted); font-size: 11.5px; letter-spacing: .04em; }
+    .layer-desc { color: var(--fg-soft); font-size: 14px; }
+    .layer:nth-child(2) { border-left-color: #6366f1; }
+    .layer:nth-child(3) { border-left-color: #0ea5e9; }
+    .layer:nth-child(4) { border-left-color: #14b8a6; }
+    .layer:nth-child(5) { border-left-color: #f59e0b; }
+    .pipeline-note {
+      margin-top: 20px; padding: 16px 18px; border-radius: 12px; background: var(--bg-tint);
+      border: 1px solid var(--border); font-size: 14px; color: var(--fg-soft);
+    }
+    .pipeline-note strong { color: var(--fg); }
+
+    /* Demo */
+    .demo-layout { display: grid; grid-template-columns: 1fr 300px; gap: 22px; align-items: start; }
+    @media (max-width: 900px) { .demo-layout { grid-template-columns: 1fr; } }
+    .player-wrap {
+      background: #000; border-radius: 14px; overflow: hidden; box-shadow: var(--shadow-lg); border: 1px solid var(--border);
+    }
+    video { width: 100%; display: block; max-height: 60vh; background: #000; }
+    .chapters { background: var(--bg); border: 1px solid var(--border); border-radius: var(--radius); padding: 18px; box-shadow: var(--shadow); }
+    .chapters h3 { margin: 0 0 4px; font-size: 16px; }
+    .chapters .hint { margin: 0 0 14px; font-size: 12.5px; color: var(--muted); }
+    .chapter-list { display: flex; flex-direction: column; gap: 8px; }
+    .chapter {
+      display: flex; align-items: center; gap: 11px; padding: 9px 11px; border-radius: 10px;
+      border: 1px solid var(--border); background: var(--bg-soft); color: var(--fg); cursor: pointer;
+      font-size: 14px; font-weight: 600; text-align: left; width: 100%; transition: background .15s ease, border-color .15s ease, transform .1s ease;
+    }
+    .chapter:hover { background: var(--primary-soft); border-color: color-mix(in srgb, var(--primary) 35%, transparent); text-decoration: none; transform: translateX(2px); }
+    .chapter:active { transform: translateX(0); }
+    .chapter .time {
+      flex: 0 0 auto; padding: 2px 8px; border-radius: 999px; background: var(--primary);
+      color: #fff; font-size: 12px; font-weight: 800; font-variant-numeric: tabular-nums;
+    }
+    .timeline-static { margin-top: 20px; }
+    .timeline-static h3 { margin: 0 0 10px; font-size: 16px; }
+    .timeline-static ul { margin: 0; padding-left: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 8px 18px; }
+    .timeline-static li { font-size: 14px; color: var(--fg-soft); }
+    .timeline-static li b { color: var(--primary-dark); font-variant-numeric: tabular-nums; }
+
+    /* Results */
+    .result-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 26px; align-items: center; }
+    @media (max-width: 860px) { .result-grid { grid-template-columns: 1fr; } }
+    .bars { display: flex; flex-direction: column; gap: 16px; }
+    .bar-row .bar-label { display: flex; justify-content: space-between; font-size: 14px; font-weight: 700; margin-bottom: 6px; }
+    .bar-track { height: 14px; border-radius: 999px; background: var(--bg-tint); border: 1px solid var(--border); overflow: hidden; }
+    .bar-fill { height: 100%; border-radius: 999px; }
+    .bar-fill.base { width: 42.75%; background: linear-gradient(90deg, #94a3b8, #64748b); }
+    .bar-fill.ft { width: 59.42%; background: linear-gradient(90deg, var(--primary), var(--accent)); }
+    .result-note { margin: 0 0 18px; color: var(--fg-soft); font-size: 14.5px; }
+    .result-note strong { color: var(--fg); }
+    .metric-list { margin: 0; padding: 0; list-style: none; }
+    .metric-list li { display: flex; justify-content: space-between; gap: 12px; padding: 9px 0; border-bottom: 1px solid var(--border); font-size: 14px; }
+    .metric-list li:last-child { border-bottom: 0; }
+    .metric-list span:first-child { color: var(--fg-soft); }
+    .metric-list span:last-child { font-weight: 750; font-variant-numeric: tabular-nums; }
+    .caveat {
+      margin-top: 20px; padding: 14px 16px; border-radius: 12px; background: color-mix(in srgb, #f59e0b 10%, var(--bg));
+      border: 1px solid color-mix(in srgb, #f59e0b 30%, transparent); font-size: 13.5px; color: var(--fg-soft);
+    }
+
+    /* Quick start */
+    pre {
+      margin: 0; padding: 18px 20px; border-radius: var(--radius); overflow-x: auto;
+      background: #0d1117; color: #e6edf3; font-size: 13.5px; line-height: 1.65; box-shadow: var(--shadow);
+    }
+    pre .cmt { color: #8b949e; }
+    pre .cmd { color: #7ee787; }
+    .qs-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+    @media (max-width: 860px) { .qs-grid { grid-template-columns: 1fr; } }
+
+    /* Footer */
+    footer { padding: 40px 0 54px; color: var(--muted); font-size: 13.5px; }
+    .footer-inner { display: flex; justify-content: space-between; gap: 18px; flex-wrap: wrap; }
+    .footer-inner a { font-weight: 700; }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
   </style>
 </head>
 <body>
-  <main>
-    <p class="back"><a href="https://github.com/Tiezhu-233/VeriAgent">&larr; 返回 VeriAgent 仓库</a></p>
-    <h1>VeriAgent 介绍视频</h1>
 
-    <video id="demo" controls preload="metadata" playsinline src="./demo.mp4">
-      你的浏览器不支持 HTML5 视频，请<a href="./demo.mp4">下载视频</a>观看。
-    </video>
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="#top"><span class="brand-mark">V</span> VeriAgent</a>
+    <nav class="nav-links">
+      <a href="#overview">概览</a>
+      <a href="#features">能力</a>
+      <a href="#architecture">架构</a>
+      <a href="#demo">演示</a>
+      <a href="#results">结果</a>
+      <a class="nav-cta" href="https://github.com/Tiezhu-233/VeriAgent" target="_blank" rel="noopener">GitHub 仓库</a>
+    </nav>
+  </div>
+</header>
 
-    <section class="chapters">
-      <h2>章节跳转</h2>
-      <ul>
-        <li><a href="#t=270" data-time="270"><span class="time">4:30</span> 项目正式 Demo</a></li>
-      </ul>
-    </section>
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow"><span class="dot"></span> COMP390 Research Project · 实验性系统</span>
+      <h1 class="title">VeriAgent</h1>
+      <p class="subtitle">可解释的多模态事实核查智能体</p>
+      <p class="lede">以视觉语言模型为推理核心，融合检索增强生成（RAG）、LoRA 微调与 ReAct 工具调用，对图文声明进行核查，并给出有证据支撑、可追溯的判断。</p>
+      <div class="badges">
+        <span class="badge">Python 3.10+</span>
+        <span class="badge">Qwen2-VL</span>
+        <span class="badge">InstructBLIP</span>
+        <span class="badge">RAG</span>
+        <span class="badge">LoRA</span>
+        <span class="badge">ReAct Agent</span>
+      </div>
+      <div class="actions">
+        <a class="btn btn-primary" href="#demo">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+          观看演示
+        </a>
+        <a class="btn btn-ghost" href="https://github.com/Tiezhu-233/VeriAgent" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5A11.5 11.5 0 0 0 .5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56v-2.2c-3.2.7-3.88-1.36-3.88-1.36-.52-1.34-1.28-1.7-1.28-1.7-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.19a11 11 0 0 1 5.79 0c2.2-1.5 3.17-1.19 3.17-1.19.63 1.59.23 2.76.12 3.05.74.81 1.18 1.84 1.18 3.1 0 4.43-2.68 5.4-5.24 5.69.41.36.78 1.06.78 2.14v3.17c0 .31.21.68.8.56A11.5 11.5 0 0 0 23.5 12 11.5 11.5 0 0 0 12 .5z"/></svg>
+          查看源码
+        </a>
+      </div>
+    </div>
 
-    <p class="hint">点击章节即可跳到对应时间；直接访问带 <code>#t=270</code> 的链接也会自动定位。</p>
-  </main>
+    <div class="hero-card" aria-label="端到端流水线示意">
+      <h3>端到端流水线</h3>
+      <div class="flow">
+        <div class="flow-step"><span class="num">01</span> 数据解析与标签归一化</div>
+        <div class="flow-arrow">↓</div>
+        <div class="flow-step"><span class="num">02</span> 图像下载与预处理</div>
+        <div class="flow-arrow">↓</div>
+        <div class="flow-step"><span class="num">03</span> 多模态训练数据转换</div>
+        <div class="flow-arrow">↓</div>
+        <div class="flow-step"><span class="num">04</span> LoRA 微调 · RAG 检索重排</div>
+        <div class="flow-arrow">↓</div>
+        <div class="flow-step"><span class="num">05</span> RAG 推理 / Agent 执行 · 评估</div>
+      </div>
+    </div>
+  </div>
+</section>
 
-  <script>
-    (function () {
-      var video = document.getElementById('demo');
+<div class="stats">
+  <div class="wrap stats-grid">
+    <div class="stat"><div class="stat-num">59.42%</div><div class="stat-label">微调后最佳准确率</div></div>
+    <div class="stat"><div class="stat-num">42.75%</div><div class="stat-label">基线准确率</div></div>
+    <div class="stat"><div class="stat-num">+16.67<span style="font-size:.6em">pp</span></div><div class="stat-label">准确率提升</div></div>
+    <div class="stat"><div class="stat-num">3</div><div class="stat-label">条主要执行路径</div></div>
+  </div>
+</div>
 
-      function seekTo(seconds) {
-        if (!video) return;
-        var target = Math.max(0, Number(seconds) || 0);
-        function apply() {
-          video.currentTime = Math.min(target, video.duration || target);
-        }
-        if (video.readyState >= 1) {
-          apply();
-        } else {
-          video.addEventListener('loadedmetadata', apply, { once: true });
-        }
+<section id="overview">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Overview</div>
+      <h2>为什么需要多模态事实核查？</h2>
+      <p class="sec-desc">社交平台上的虚假信息常以“文字声明 + 图片证据”的形式传播。纯文本模型难以理解图片与声明之间的关系，也缺乏实时获取外部证据的能力。VeriAgent 让模型同时看懂图文、主动检索证据，并把推理过程暴露出来。</p>
+    </div>
+    <div class="grid-3">
+      <div class="card">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg></div>
+        <h3>图文联合理解</h3>
+        <p>以 Qwen2-VL 等视觉语言模型为推理核心，直接处理声明文本与相关图像，建立视觉与文本的语义关联。</p>
+      </div>
+      <div class="card">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.3-4.3"/></svg></div>
+        <h3>外部证据检索</h3>
+        <p>多引擎搜索、页面抓取、内容清洗与重排，把可信来源注入提示词，缓解模型幻觉与知识过期。</p>
+      </div>
+      <div class="card">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v3m0 12v3M3 12h3m12 0h3"/><circle cx="12" cy="12" r="4"/></svg></div>
+        <h3>透明 Agent 行为</h3>
+        <p>ReAct 式多轮工具调用，保留搜索、抓取、图像核验与提交判断的过程，让结论有据可查。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="features" class="alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Key Features</div>
+      <h2>核心能力</h2>
+      <p class="sec-desc">一个实验性端到端流水线，支持受控消融与自主 Agent 执行两种研究路径。</p>
+    </div>
+    <div class="grid-3">
+      <div class="card">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h10"/></svg></div>
+        <h3>数据流水线</h3>
+        <p>基于 FullFact 公开数据，完成 URL 抓取、标签归一化、坏图修复与训练格式转换。</p>
+      </div>
+      <div class="card">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div>
+        <h3>RAG 检索管线</h3>
+        <p>查询构建、多路搜索、正文抓取、snippet 兜底与 BM25 / 向量 / 混合重排。</p>
+      </div>
+      <div class="card">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></div>
+        <h3>LoRA 微调</h3>
+        <p>支持全模块适配器与 q/v 投影轻量适配两类设置，便于对比适配范围对效果的影响。</p>
+      </div>
+      <div class="card">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg></div>
+        <h3>ReAct 智能体</h3>
+        <p><code>web_search</code>、<code>fetch_page_content</code>、<code>verify_image</code>、<code>submit_verdict</code> 四类工具。</p>
+      </div>
+      <div class="card">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/></svg></div>
+        <h3>可解释输出</h3>
+        <p>最终结果包含判定、证据来源与推理依据，并保存逐轮工具轨迹用于审查。</p>
+      </div>
+      <div class="card">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/></svg></div>
+        <h3>评估与对比</h3>
+        <p>Accuracy、F1、BLEU、ROUGE 与混淆矩阵，支持实验设置之间的成对比较。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="architecture">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Architecture</div>
+      <h2>分层智能体架构</h2>
+      <p class="sec-desc">系统按感知、推理、检索、行动、评估五层组织，既能支撑受控实验，也能支撑自主 Agent 执行。</p>
+    </div>
+    <div class="layers">
+      <div class="layer"><div class="layer-name">感知层<small>PERCEPTION</small></div><div class="layer-desc">解析声明文本与图像输入，完成图像修复、缩放与视觉特征提取。</div></div>
+      <div class="layer"><div class="layer-name">推理层<small>REASONING</small></div><div class="layer-desc">以 Qwen2-VL / InstructBLIP 为推理核心，结合 LoRA 适配进行多模态判断。</div></div>
+      <div class="layer"><div class="layer-name">检索层<small>RETRIEVAL</small></div><div class="layer-desc">查询扩展、网页搜索、正文抓取、去重与重排，生成可注入的证据上下文。</div></div>
+      <div class="layer"><div class="layer-name">行动层<small>ACTION</small></div><div class="layer-desc">工具执行器统一调度搜索、抓取、图像核验与最终判定，并限制调用次数。</div></div>
+      <div class="layer"><div class="layer-name">评估层<small>EVALUATION</small></div><div class="layer-desc">保存预测与工具轨迹，计算分类与生成指标，支持消融对比与人工审查。</div></div>
+    </div>
+    <div class="pipeline-note"><strong>三条执行路径：</strong>数据流水线（<code>main.py</code>）· 检索 + 推理流水线（<code>run_retrieval.py</code> → <code>run_inference_with_context.py</code>）· Agent 流水线（<code>run_agent_fact_check.py</code>）。</div>
+  </div>
+</section>
+
+<section id="demo" class="alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Demo</div>
+      <h2>项目介绍视频</h2>
+      <p class="sec-desc">点击右侧章节刻度即可在当前页面跳转到对应片段，无需打开新页面。</p>
+    </div>
+    <div class="demo-layout">
+      <div class="player-wrap">
+        <video id="demo" controls preload="metadata" playsinline poster="" src="./demo.mp4">
+          你的浏览器不支持 HTML5 视频，请<a href="./demo.mp4">下载视频</a>观看。
+        </video>
+      </div>
+      <div class="chapters">
+        <h3>章节跳转</h3>
+        <p class="hint">点击即定位到对应时间点</p>
+        <div class="chapter-list">
+          <button class="chapter" type="button" data-time="0"><span class="time">0:00</span> 标题页 / 项目概览</button>
+          <button class="chapter" type="button" data-time="190"><span class="time">3:10</span> 系统架构</button>
+          <button class="chapter" type="button" data-time="248"><span class="time">4:08</span> 进入代码演示环境</button>
+          <button class="chapter" type="button" data-time="270"><span class="time">4:30</span> 项目正式 Demo</button>
+        </div>
+        <div class="timeline-static">
+          <h3>时间轴</h3>
+          <ul>
+            <li><b>0:00</b> 标题页 / 项目概览</li>
+            <li><b>3:10</b> 系统架构</li>
+            <li><b>4:08</b> 进入代码演示环境</li>
+            <li><b>4:30</b> 项目正式 Demo（终端运行与输出）</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="results">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Evaluation</div>
+      <h2>实验结果</h2>
+      <p class="sec-desc">在 138 条转换为 Qwen2-VL 对话格式的测试样本上，比较基线模型与微调模型。</p>
+    </div>
+    <div class="result-grid">
+      <div>
+        <div class="bars">
+          <div class="bar-row">
+            <div class="bar-label"><span>基线模型 · Base</span><span>42.75%</span></div>
+            <div class="bar-track"><div class="bar-fill base"></div></div>
+          </div>
+          <div class="bar-row">
+            <div class="bar-label"><span>LoRA 微调 · 最佳配置</span><span>59.42%</span></div>
+            <div class="bar-track"><div class="bar-fill ft"></div></div>
+          </div>
+        </div>
+        <p class="result-note" style="margin-top:20px">最佳配置为 <strong>penalty + all modules LoRA</strong>；准确率由 42.75% 提升至 59.42%，ROUGE-1 由 0.3023 提升至 0.3466。</p>
+      </div>
+      <div>
+        <ul class="metric-list">
+          <li><span>最佳准确率（Accuracy）</span><span>59.42%</span></li>
+          <li><span>ROUGE-1（基线 → 微调）</span><span>0.3023 → 0.3466</span></li>
+          <li><span>BLEU（基线 → 微调）</span><span>0.0340 → 0.0589</span></li>
+          <li><span>True 类正确预测</span><span>71 / 76</span></li>
+          <li><span>主要指标</span><span>Accuracy · BLEU · ROUGE</span></li>
+        </ul>
+        <div class="caveat"><strong>局限：</strong>检索质量显著影响最终判定；模型仍可能产生无证据支撑的解释，对 unknown 类和不确定的数值核查较弱；多轮生成与外部检索的计算成本较高，尚不适合实时部署。</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="start" class="alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Quick Start</div>
+      <h2>快速开始</h2>
+      <p class="sec-desc">环境建议 Python 3.10+；本地运行多模态模型需按 CUDA 版本安装 PyTorch。</p>
+    </div>
+    <div class="qs-grid">
+      <pre><span class="cmt"># 安装依赖</span>
+<span class="cmd">python</span> -m venv .venv
+.venv\Scripts\activate
+<span class="cmd">pip</span> install -r requirements.txt
+
+<span class="cmt"># 数据流水线</span>
+<span class="cmd">python</span> main.py fetch_urls
+<span class="cmd">python</span> main.py download_images
+<span class="cmd">python</span> main.py process_image</pre>
+      <pre><span class="cmt"># 检索 → 推理</span>
+<span class="cmd">python</span> run_retrieval.py --config config/retrieval_config.yaml
+<span class="cmd">python</span> run_inference_with_context.py --with-images
+
+<span class="cmt"># Agent 事实核查</span>
+<span class="cmd">python</span> run_agent_fact_check.py --limit 10
+
+<span class="cmt"># 评估</span>
+<span class="cmd">python</span> evaluate_inference_results.py --results-dir data/inference_results</pre>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap footer-inner">
+    <div>VeriAgent · 可解释的多模态事实核查智能体 · 实验性研究项目</div>
+    <div><a href="https://github.com/Tiezhu-233/VeriAgent" target="_blank" rel="noopener">GitHub 仓库</a> · <a href="#top">回到顶部 ↑</a></div>
+  </div>
+</footer>
+
+<script>
+  (function () {
+    var video = document.getElementById('demo');
+
+    function seekTo(seconds) {
+      if (!video) return;
+      var target = Math.max(0, Number(seconds) || 0);
+      function apply() {
+        video.currentTime = Math.min(target, video.duration || target);
       }
+      if (video.readyState >= 1) {
+        apply();
+      } else {
+        video.addEventListener('loadedmetadata', apply, { once: true });
+      }
+    }
 
-      Array.prototype.forEach.call(document.querySelectorAll('[data-time]'), function (link) {
-        link.addEventListener('click', function (event) {
-          event.preventDefault();
-          var t = link.getAttribute('data-time');
-          seekTo(t);
-          if (window.history && history.replaceState) {
-            history.replaceState(null, '', '#t=' + t);
-          } else {
-            window.location.hash = 't=' + t;
+    Array.prototype.forEach.call(document.querySelectorAll('.chapter'), function (btn) {
+      btn.addEventListener('click', function () {
+        var t = btn.getAttribute('data-time');
+        seekTo(t);
+        if (window.history && history.replaceState) {
+          history.replaceState(null, '', '#t=' + t);
+        }
+        if (video && video.paused) {
+          var p = video.play();
+          if (p && typeof p.catch === 'function') {
+            p.catch(function () {});
           }
-          if (video && video.paused) {
-            var p = video.play();
-            if (p && typeof p.catch === 'function') {
-              p.catch(function () {});
-            }
-          }
-        });
+        }
       });
+    });
 
-      function seekFromHash() {
-        var match = /(?:^|&)t=(\d+)/.exec((window.location.hash || '').replace(/^#/, ''));
-        if (match) seekTo(match[1]);
-      }
-
-      window.addEventListener('hashchange', seekFromHash);
-      seekFromHash();
-    })();
-  </script>
+    function seekFromHash() {
+      var match = /(?:^|&)t=(\d+)/.exec((window.location.hash || '').replace(/^#/, ''));
+      if (match) seekTo(match[1]);
+    }
+    window.addEventListener('hashchange', seekFromHash);
+    seekFromHash();
+  })();
+</script>
 </body>
 </html>
