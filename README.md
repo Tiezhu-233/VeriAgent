@@ -4,6 +4,12 @@
 ![Status](https://img.shields.io/badge/status-experimental-orange)
 ![Research](https://img.shields.io/badge/focus-multimodal%20fact--checking-green)
 
+## Demo Video
+
+https://github.com/user-attachments/assets/5dd50713-08e2-459a-bf6e-4b5e412e93de
+
+*Project introduction video. Use the player controls to play and unmute.*
+
 VeriAgent is a research-oriented multimodal fact-checking project for verifying news claims and public statements with retrieval, vision-language models, and agentic tool use.
 
 The codebase combines several workflows that were developed over time:
@@ -19,6 +25,7 @@ VeriAgent is best viewed as an experimental pipeline rather than a packaged prod
 
 ## Table of Contents
 
+- [Demo Video](#demo-video)
 - [Overview](#overview)
 - [Key Features](#key-features)
 - [Repository Layout](#repository-layout)
