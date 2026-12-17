@@ -10,6 +10,10 @@ https://github.com/user-attachments/assets/5dd50713-08e2-459a-bf6e-4b5e412e93de
 
 *Project introduction video. Use the player controls to play and unmute.*
 
+Chapters with direct seek: [4:30 — Project demo](https://tiezhu-233.github.io/VeriAgent/#t=270) · [Open the chapter-enabled player](https://tiezhu-233.github.io/VeriAgent/)
+
+> The inline GitHub player does not support timestamp links. Use the chapter-enabled player above to jump directly to a section.
+
 VeriAgent is a research-oriented multimodal fact-checking project for verifying news claims and public statements with retrieval, vision-language models, and agentic tool use.
 
 The codebase combines several workflows that were developed over time:

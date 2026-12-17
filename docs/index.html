@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VeriAgent 介绍视频</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #ffffff;
+      --fg: #1f2328;
+      --muted: #656d76;
+      --border: #d0d7de;
+      --link: #0969da;
+      --accent: #0969da;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 32px 16px 64px;
+      background: var(--bg);
+      color: var(--fg);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans SC", Helvetica, Arial, sans-serif;
+      line-height: 1.6;
+    }
+    main { max-width: 860px; margin: 0 auto; }
+    h1 { font-size: 28px; margin: 0 0 8px; }
+    .back { margin: 0 0 20px; }
+    a { color: var(--link); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    video {
+      width: 100%;
+      max-height: 70vh;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      background: #000;
+    }
+    .chapters {
+      margin-top: 24px;
+      padding: 16px 20px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+    }
+    .chapters h2 { font-size: 18px; margin: 0 0 12px; }
+    .chapters ul { list-style: none; margin: 0; padding: 0; }
+    .chapters li { margin: 8px 0; }
+    .chapters a {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 6px 10px;
+      border: 1px solid transparent;
+      border-radius: 6px;
+    }
+    .chapters a:hover { border-color: var(--border); text-decoration: none; background: #f6f8fa; }
+    .time {
+      display: inline-block;
+      min-width: 48px;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: #ddf4ff;
+      color: var(--accent);
+      font-variant-numeric: tabular-nums;
+      font-weight: 600;
+      text-align: center;
+    }
+    .hint { margin-top: 16px; color: var(--muted); font-size: 14px; }
+    code { padding: 2px 5px; border-radius: 4px; background: #f6f8fa; }
+  </style>
+</head>
+<body>
+  <main>
+    <p class="back"><a href="https://github.com/Tiezhu-233/VeriAgent">&larr; 返回 VeriAgent 仓库</a></p>
+    <h1>VeriAgent 介绍视频</h1>
+
+    <video id="demo" controls preload="metadata" playsinline src="./demo.mp4">
+      你的浏览器不支持 HTML5 视频，请<a href="./demo.mp4">下载视频</a>观看。
+    </video>
+
+    <section class="chapters">
+      <h2>章节跳转</h2>
+      <ul>
+        <li><a href="#t=270" data-time="270"><span class="time">4:30</span> 项目正式 Demo</a></li>
+      </ul>
+    </section>
+
+    <p class="hint">点击章节即可跳到对应时间；直接访问带 <code>#t=270</code> 的链接也会自动定位。</p>
+  </main>
+
+  <script>
+    (function () {
+      var video = document.getElementById('demo');
+
+      function seekTo(seconds) {
+        if (!video) return;
+        var target = Math.max(0, Number(seconds) || 0);
+        function apply() {
+          video.currentTime = Math.min(target, video.duration || target);
+        }
+        if (video.readyState >= 1) {
+          apply();
+        } else {
+          video.addEventListener('loadedmetadata', apply, { once: true });
+        }
+      }
+
+      Array.prototype.forEach.call(document.querySelectorAll('[data-time]'), function (link) {
+        link.addEventListener('click', function (event) {
+          event.preventDefault();
+          var t = link.getAttribute('data-time');
+          seekTo(t);
+          if (window.history && history.replaceState) {
+            history.replaceState(null, '', '#t=' + t);
+          } else {
+            window.location.hash = 't=' + t;
+          }
+          if (video && video.paused) {
+            var p = video.play();
+            if (p && typeof p.catch === 'function') {
+              p.catch(function () {});
+            }
+          }
+        });
+      });
+
+      function seekFromHash() {
+        var match = /(?:^|&)t=(\d+)/.exec((window.location.hash || '').replace(/^#/, ''));
+        if (match) seekTo(match[1]);
+      }
+
+      window.addEventListener('hashchange', seekFromHash);
+      seekFromHash();
+    })();
+  </script>
+</body>
+</html>
