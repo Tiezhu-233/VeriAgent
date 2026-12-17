@@ -10,10 +10,16 @@ https://github.com/user-attachments/assets/5dd50713-08e2-459a-bf6e-4b5e412e93de
 
 *Project introduction video. Use the player controls to play and unmute.*
 
-**Timestamps**
+**Timeline**
 
-- 0:00 — 视频开始
-- 4:30 — 项目正式 Demo
+- 0:00 — 标题页 / 项目概览
+- 0:14 — 项目动机（Project Motivation）
+- 1:00 — 研究问题与挑战（Research Question & Challenges）
+- 2:01 — 已有工作与创新（Existing Work & Innovation）
+- 3:10 — 系统架构（System Architecture）
+- 4:08 — 进入代码演示环境
+- 4:30 — 项目正式 Demo（终端运行与输出）
+- 7:07 — 局限与未来工作（Limitations & Future Work）
 
 VeriAgent is a research-oriented multimodal fact-checking project for verifying news claims and public statements with retrieval, vision-language models, and agentic tool use.
 
