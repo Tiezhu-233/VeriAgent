@@ -10,7 +10,7 @@ https://github.com/user-attachments/assets/5dd50713-08e2-459a-bf6e-4b5e412e93de
 
 *Project introduction video. Use the player controls to play and unmute.*
 
-Chapters with direct seek: [4:30 — Project demo](https://tiezhu-233.github.io/VeriAgent/#t=270) · [Open the chapter-enabled player](https://tiezhu-233.github.io/VeriAgent/)
+Chapters with direct seek: [4:30 — 项目正式 Demo](https://tiezhu-233.github.io/VeriAgent/#t=270) · [Open the chapter-enabled player](https://tiezhu-233.github.io/VeriAgent/)
 
 > The inline GitHub player does not support timestamp links. Use the chapter-enabled player above to jump directly to a section.
 
