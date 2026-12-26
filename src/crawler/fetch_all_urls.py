@@ -1,16 +1,17 @@
+import logging
+import os
+import time
+
 import requests
 from bs4 import BeautifulSoup
-import logging
-import time
-import os
+
+from src.utils.config_loader import load_config
 
 # 配置日志
-logging.basicConfig(level=logging.INFO, format='%(asctime)s - %(levelname)s - %(message)s')
+logging.basicConfig(level=logging.INFO, format="%(asctime)s - %(levelname)s - %(message)s")
 
 BASE = "https://fullfact.org"
-HEADERS = {
-    "User-Agent": "Mozilla/5.0 (compatible; FullFactCrawler/1.0; +https://fullfact.org)"
-}
+HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; FullFactCrawler/1.0; +https://fullfact.org)"}
 
 # 定义你想爬取的所有分支
 CATEGORIES = [
@@ -21,7 +22,7 @@ CATEGORIES = [
     "immigration",
     "law",
     "europe",
-    "environment"
+    "environment",
 ]
 
 
@@ -46,9 +47,12 @@ def crawl_category_urls(category):
 
             # 兼容多种页面结构的提取逻辑 (沿用你原有的逻辑)
             links = soup.select("div.c-article-card a.c-article-card__link")
-            if not links: links = soup.select("h2.article__title a")
-            if not links: links = soup.select("ul.archive-list li a")
-            if not links: links = soup.select(f'a[href^="/{category}/"]:not([href="/{category}/"])')
+            if not links:
+                links = soup.select("h2.article__title a")
+            if not links:
+                links = soup.select("ul.archive-list li a")
+            if not links:
+                links = soup.select(f'a[href^="/{category}/"]:not([href="/{category}/"])')
 
             page_urls = []
             for a in links:
@@ -95,7 +99,7 @@ def main():
         logging.info(f"=== Finished {cat}, Total accumulated: {len(all_unique_urls)} ===")
 
     # 确保输出目录存在 (相对于运行脚本的根目录)
-    output_file = "./data/all_urls.txt"
+    output_file = load_config()["crawler"]["url_source_file"]
     os.makedirs(os.path.dirname(output_file), exist_ok=True)
 
     with open(output_file, "w", encoding="utf-8") as f:

@@ -1,0 +1,22 @@
+name: Independent corpus benchmark
+on:
+  workflow_dispatch:
+    inputs:
+      split:
+        type: choice
+        options: [val, test]
+        required: true
+        default: val
+permissions:
+  contents: read
+jobs:
+  benchmark:
+    runs-on: [self-hosted, veriagent-gpu]
+    env:
+      VERIAGENT_DATA: /mnt/veriagent
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -m pip install --no-deps -e .
+      - name: Check local benchmark resources
+        run: python -c "from pathlib import Path; assert Path('/mnt/veriagent/independent/corpus.jsonl').is_file()"
+      - run: python scripts/run_benchmark.py --config config/benchmarks/independent.yaml --split ${{ inputs.split }}

@@ -1,18 +1,21 @@
+import os
+
 import cv2
 import numpy as np
 import pytesseract
 from pytesseract import Output
 
-pytesseract.pytesseract.tesseract_cmd = r"D:\Download\tesseract.exe"
+pytesseract.pytesseract.tesseract_cmd = os.getenv("TESSERACT_CMD") or "tesseract"
+
 
 def blur_region(img, x, y, w, h, ksize=35):
-    roi = img[y:y+h, x:x+w]
+    roi = img[y : y + h, x : x + w]
     blur = cv2.GaussianBlur(roi, (ksize, ksize), 0)
-    img[y:y+h, x:x+w] = blur
+    img[y : y + h, x : x + w] = blur
     return img
 
 
-def blur_truth_label(input_path, output_path):
+def blur_truth_label(input_path, output_path, regions=None):
     """
     模糊文本：TRUE, FALSE, PARTLY TRUE, etc.
     增强：强力模糊大字 FALSE（如粉红色背景）
@@ -39,11 +42,11 @@ def blur_truth_label(input_path, output_path):
 
         txt = word.strip().upper()
 
-        if any(k in txt for k in keywords):
-            x, y, bw, bh = (
-                d["left"][i], d["top"][i], d["width"][i], d["height"][i]
-            )
+        if txt.strip(".,!:") in keywords:
+            x, y, bw, bh = (d["left"][i], d["top"][i], d["width"][i], d["height"][i])
             img = blur_region(img, x, y, bw, bh, ksize=55)
+            if regions is not None:
+                regions.append({"box": [x, y, bw, bh], "reason": "label_text", "version": "v2"})
             found = True
 
     # -----------------------------
@@ -63,8 +66,11 @@ def blur_truth_label(input_path, output_path):
 
         # 大尺寸粉框才模糊
         if w > 100 and h > 60:
+            if regions is not None:
+                regions.append({"box": [x, y, w, h], "reason": "label_background", "version": "v2"})
             img = blur_region(img, x, y, w, h, ksize=101)
             found = True
 
-    cv2.imwrite(output_path, img)
+    if not cv2.imwrite(output_path, img):
+        raise OSError("image write failed")
     return found

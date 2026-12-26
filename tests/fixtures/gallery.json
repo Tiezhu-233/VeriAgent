@@ -1,0 +1,9 @@
+[
+  {
+    "image": "images/marker.png",
+    "reference_id": "gallery-1",
+    "url": "https://museum.example.org/2023/exhibit",
+    "published_at": "2023-04-02",
+    "page_excerpt": "The archive published this same image on 2 April 2023."
+  }
+]

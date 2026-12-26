@@ -1,18 +1,17 @@
-"""
-Agent-based Fact-Checking Module
+"""Optional clients are imported on first use."""
 
-Provides a ReAct-style agent that uses tool calling to autonomously
-search, fetch, and verify claims — replacing the fixed retrieval pipeline
-with an adaptive, multi-turn reasoning loop.
-"""
+from importlib import import_module
 
-from src.agent.tools import ToolExecutor, TOOLS
-from src.agent.agent import FactCheckAgent
-from src.agent.model_client import QwenToolCallingClient
+_EXPORTS = {
+    "FactCheckAgent": "agent",
+    "ToolExecutor": "tools",
+    "TOOLS": "tools",
+    "QwenToolCallingClient": "model_client",
+}
+__all__ = list(_EXPORTS)
 
-__all__ = [
-    "ToolExecutor",
-    "TOOLS",
-    "FactCheckAgent",
-    "QwenToolCallingClient",
-]
+
+def __getattr__(name):
+    if name not in _EXPORTS:
+        raise AttributeError(name)
+    return getattr(import_module("." + _EXPORTS[name], __name__), name)

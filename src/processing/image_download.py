@@ -1,20 +1,20 @@
-import os
-import json
-import requests
 import base64
-import time
-import shutil
-from io import BytesIO
-from PIL import Image
-from src.utils.config_loader import load_config
+import json
 
 # 初始化日志配置
 import logging
+import os
+import time
+from io import BytesIO
 
-logging.basicConfig(
-    level=logging.INFO,
-    format='%(asctime)s - %(levelname)s - %(message)s'
-)
+import requests
+from PIL import Image
+
+from src.data.loaders import identifier
+from src.processing.image_process import image_name
+from src.utils.config_loader import load_config
+
+logging.basicConfig(level=logging.INFO, format="%(asctime)s - %(levelname)s - %(message)s")
 
 
 def ensure_dir(path):
@@ -52,7 +52,7 @@ def download_image(url, save_path, headers):
             try:
                 head, context = url.split(",", 1)
                 img_data = base64.b64decode(context)
-                with open(save_path, 'wb') as f:
+                with open(save_path, "wb") as f:
                     f.write(img_data)
                 return True
             except Exception as e:
@@ -87,11 +87,11 @@ def main():
         return
 
     # 2. 获取路径配置
-    input_file = cfg['paths']['filtered_dataset']
-    image_dir = cfg['paths']['image_dir']
+    input_file = cfg["paths"]["filtered_dataset"]
+    image_dir = cfg["paths"]["image_dir"]
 
     # 爬虫配置
-    user_agent = cfg['crawler'].get('user_agent', "Mozilla/5.0")
+    user_agent = cfg["crawler"].get("user_agent", "Mozilla/5.0")
     headers = {"User-Agent": user_agent}
 
     # 确保输出目录存在
@@ -108,7 +108,8 @@ def main():
     skipped_count = 0
 
     # 3. 读取 JSONL 并处理
-    with open(input_file, 'r', encoding='utf-8') as f:
+    line_num = -1
+    with open(input_file, encoding="utf-8") as f:
         for line_num, line in enumerate(f):
             line = line.strip()
             if not line:
@@ -121,22 +122,22 @@ def main():
                 continue
 
             # 过滤：检查是否有 image_data
-            image_data_list = item.get('image_data', [])
+            image_data_list = item.get("image_data", [])
             if not image_data_list:
                 skipped_count += 1
                 continue
 
-            claim_id = item.get('claim_id', f"unknown_{line_num}")
+            claim_id = identifier(item)
 
             # 遍历该记录下的所有图片
             for idx, img_info in enumerate(image_data_list):
-                src = img_info.get('image_src')
+                src = img_info.get("image_src")
                 if not src:
                     continue
 
                 # 构建文件名: raw_{claim_id}_{index}.png
                 # 注意：image_process.py 里的 repair 逻辑期望文件名包含 raw_ 和 .png
-                filename = f"raw_{claim_id}_{idx}.png"
+                filename = image_name(claim_id, idx)
                 save_path = os.path.join(image_dir, filename)
 
                 # 如果文件已存在，跳过（断点续传）

@@ -1,0 +1,21 @@
+profile: independent
+benchmark:
+  splits:
+    val: data/v2/manifests/val.json
+    test: data/v2/manifests/test.json
+  seed: 42
+  groups: [A, B, C, D_rerank, D_plan, D, E]
+  output: runs/independent
+model:
+  backend: qwen
+  base_model_path: Qwen/Qwen2-VL-7B-Instruct
+retrieval:
+  backend: corpus
+  corpus: data/v2/independent/corpus.jsonl
+  require_date: true
+  exclude_domains: [fullfact.org]
+vision:
+  gallery: data/v2/independent/gallery.json
+agent:
+  top_k_context: 5
+  max_followup_rounds: 1

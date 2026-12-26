@@ -1,0 +1,23 @@
+name: Offline regression
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  offline:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -e ".[dev]"
+      - run: python -m pytest -q tests/test_eval_roundtrip.py
+      - run: python -m pytest -q tests
+      - run: python run_agent_fact_check.py --dry-run --limit 10
+      - run: python run_agent_fact_check.py --config config/profiles/replay.yaml --input tests/fixtures/cases.jsonl --output runs/demo/results.jsonl
+      - run: python evaluate_inference_results.py --manifest tests/fixtures/manifest.json --results runs/demo/results.jsonl --strict
+      - run: python scripts/verify_offline.py
+      - run: python scripts/run_benchmark.py --config config/benchmarks/replay.yaml --split val
+      - run: python examples/replay.py
+      - run: ruff check src/agent src/data src/evaluation src/observability src/services src/api src/vision src/storage tests
+      - run: ruff format --check src/agent src/data src/evaluation src/observability src/services src/api src/vision src/storage tests

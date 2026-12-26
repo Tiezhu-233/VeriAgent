@@ -3,21 +3,21 @@
 # ========================
 paths:
   # 数据根目录
-  data_root: "./data"
+  data_root: "./data/v2"
   # 原始数据集位置
-  raw_dataset: "./data/fullfact_dataset/fullfact_data_full.jsonl"
+  raw_dataset: "./data/v2/fullfact_dataset/fullfact_data_full.jsonl"
   # 转成jsonl后数据集位置
-  processed_dataset: "./data/fullfact_dataset/parsed_full.jsonl"
+  processed_dataset: "./data/v2/fullfact_dataset/parsed_full.jsonl"
   # 图片存放目录
-  image_dir: "./data/blurred_images_full"
+  image_dir: "./data/v2/blurred_images_full"
   #过滤(没有图片)之后数据集位置
-  filtered_dataset: "./data/fullfact_dataset/parsed_full_filtered.jsonl"
+  filtered_dataset: "./data/v2/fullfact_dataset/parsed_full_filtered.jsonl"
   #图片处理后数据集位置
-  image_processed_dataset: "./data/fullfact_dataset/full_fact_image_processed.jsonl"
+  image_processed_dataset: "./data/v2/fullfact_dataset/full_fact_image_processed.jsonl"
   # true/false标签处理后数据集位置
-  label_processed_dataset: "./data/fullfact_dataset/labeled_processed_full.jsonl"
+  label_processed_dataset: "./data/v2/fullfact_dataset/labeled_processed_full.jsonl"
   # LLM推理后数据集位置
-  llm_processed_dataset: "./data/fullfact_dataset/fullfact_with_reasoning.jsonl"
+  llm_processed_dataset: "./data/v2/fullfact_dataset/fullfact_with_reasoning.jsonl"
   # 训练/验证/测试集划分输出目录
   instructblip_data_dir: "./InstructBlip"
 
@@ -30,7 +30,7 @@ paths:
 # ========================
 crawler:
   # 目标 URL 列表文件
-  url_source_file: "./data/all_urls.txt"
+  url_source_file: "./data/v2/all_urls.txt"
   # 请求间隔 (秒)，防止被封 IP
   delay: 1.5
   # 浏览器 User-Agent

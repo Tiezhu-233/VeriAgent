@@ -1,0 +1,11 @@
+services:
+  checks:
+    build: .
+    ports: ["127.0.0.1:8000:8000"]
+    environment:
+      VERIAGENT_API_KEYS: ${VERIAGENT_API_KEYS:?provide a local API token}
+    volumes:
+      - jobs:/app/runs
+      - ./models:/models:ro
+volumes:
+  jobs: {}

@@ -1,0 +1,10 @@
+profile: synthetic
+benchmark:
+  splits: {val: tests/fixtures/benchmark.json}
+  seed: 42
+  groups: [A, B, C, D_rerank, D_plan, D]
+  output: runs/benchmark
+model: {backend: scripted}
+retrieval:
+  backend: replay
+  snapshots: tests/fixtures/responses.json

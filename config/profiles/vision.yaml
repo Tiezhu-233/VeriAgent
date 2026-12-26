@@ -1,0 +1,9 @@
+profile: vision-demo
+input: {image_policy: required}
+model: {backend: scripted}
+retrieval:
+  backend: replay
+  snapshots: tests/fixtures/responses.json
+agent: {vision_lookup: true, force_initial_search: false}
+vision: {gallery: tests/fixtures/gallery.json}
+paths: {input_dataset: tests/fixtures/vision.jsonl}

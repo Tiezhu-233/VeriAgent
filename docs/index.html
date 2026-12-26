@@ -262,6 +262,16 @@
     .footer-inner { display: flex; justify-content: space-between; gap: 18px; flex-wrap: wrap; }
     .footer-inner a { font-weight: 700; }
     @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
+    #case-buttons { display:flex; gap:.5rem; flex-wrap:wrap; margin-bottom:1.25rem; }
+    #case-buttons button { font:inherit; padding:8px 16px; border:1px solid var(--border); background:var(--bg); border-radius:9px; color:var(--fg); cursor:pointer; }
+    #case-buttons [aria-pressed="true"] { color:white; background:var(--primary); border-color:var(--primary); }
+    #case-steps { margin:8px 0; padding-left:1.5em; }
+    #case-steps span { float:right; color:var(--muted); font-variant-numeric:tabular-nums; }
+    #case-reason { color:var(--muted); font-size:.85rem; overflow-wrap:anywhere; }
+    #case-citations summary { color:var(--primary); cursor:pointer; margin-top:.8rem; overflow-wrap:anywhere; }
+    #case-status { font-size:1.45rem; overflow-wrap:anywhere; }
+    #case-picture { margin-top:1rem; border-radius:.5rem; }
+    #replay .card { min-width:0; }
   </style>
 </head>
 <body>
@@ -273,7 +283,8 @@
       <a href="#overview">概览</a>
       <a href="#features">能力</a>
       <a href="#architecture">架构</a>
-      <a href="#demo">演示</a>
+      <a href="#replay">回放</a>
+      <a href="#demo">视频</a>
       <a href="#results">结果</a>
       <a class="nav-cta" href="https://github.com/Tiezhu-233/VeriAgent" target="_blank" rel="noopener">GitHub 仓库</a>
     </nav>
@@ -284,7 +295,7 @@
   <div class="wrap hero-grid">
     <div>
       <span class="eyebrow"><span class="dot"></span> COMP390 Research Project · 实验性系统</span>
-      <h1 class="title">VeriAgent</h1>
+      <h1 class="title">VeriAgent 2.0</h1>
       <p class="subtitle">可解释的多模态事实核查智能体</p>
       <p class="lede">以视觉语言模型为推理核心，融合检索增强生成（RAG）、LoRA 微调与 ReAct 工具调用，对图文声明进行核查，并给出有证据支撑、可追溯的判断。</p>
       <div class="badges">
@@ -326,9 +337,9 @@
 
 <div class="stats">
   <div class="wrap stats-grid">
-    <div class="stat"><div class="stat-num">59.42%</div><div class="stat-label">微调后最佳准确率</div></div>
-    <div class="stat"><div class="stat-num">42.75%</div><div class="stat-label">基线准确率</div></div>
-    <div class="stat"><div class="stat-num">+16.67<span style="font-size:.6em">pp</span></div><div class="stat-label">准确率提升</div></div>
+    <div class="stat"><div class="stat-num">59.42%</div><div class="stat-label">历史 LoRA 最佳准确率</div></div>
+    <div class="stat"><div class="stat-num">42.75%</div><div class="stat-label">历史基线准确率</div></div>
+    <div class="stat"><div class="stat-num">+16.67<span style="font-size:.6em">pp</span></div><div class="stat-label">历史微调提升</div></div>
     <div class="stat"><div class="stat-num">3</div><div class="stat-label">条主要执行路径</div></div>
   </div>
 </div>
@@ -420,6 +431,26 @@
   </div>
 </section>
 
+<section id="replay">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">2.0 · Offline replay</div>
+      <h2>同一条声明，证据变了会怎样？</h2>
+      <p class="sec-desc">切换五个合成案例，查看固定工具响应、模型动作和可回查的引文。耗时来自一次本地回放。页面不连接模型或搜索服务。</p>
+    </div>
+    <div id="case-buttons" role="group" aria-label="核查案例"></div>
+    <div class="grid-3" aria-live="polite">
+      <article class="card"><h3>待核查声明</h3><p id="case-text"></p>
+        <img id="case-picture" hidden width="96" height="96" alt="图库测试图案" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAIAAABt+uBvAAACAUlEQVR4nO2YoU7DUBSGu6YCh8HM8ggIgiMhZAZFwhwCvQeAZ+AFwCJwLEFhEBAsAonEzkACCnMElrB2/0rvbc/tvk+23Xrv1/+cs27w+vGdQTX5gnOAIA0JEiBIgCABggQIEiCodUE2GWU9Io9hx3rkiBJrUZD9Ck5vQhRMkM0Z6YcjSqwVQVYRlh6EaND8/yBTFoqL+ywce4fHC84+3F4HvBclFr/EbIkiSrrQiiYftqV3bpNRwEKbPU3/HBnuHmVxYIpFS5DVLJyAIYqXl2AJsn+1lRSbESUWQZA1CEJyIcrb36El5ajoZG/WrGEz5tNMkAUtjSYh8jjmLULjSKIZMeZDCLJoj9p/iPLO92C+HTV6m+8KR2PeWnm8nkNUOFm31Zn6Hsf8ypL7ib25LLTc1VrNnyNKrH6Tnn+Mm+P1LCZvN1+1unWbY75EUMn6HseRbl95Rzck+UNxyJj3A01agCABgvrYpGd+3uYhyQQNGfN+KLbOr0pPvJydlB7feD4oPf6+fRfk+rrr+dzZL/141fV1v58eJBisnV6qa1YaEiRAkABBAgQJECRAkABBAgQJECRAkABBAgQJECRAkABBAgQJECRAkABBAgQJECRAkABBAgQJECRAkABBAgQJECRAkABBAgQJECRAkABBAgQJECRAkABBAgQJECRAULaYH4ZshmfnqgnNAAAAAElFTkSuQmCC"></article>
+      <article class="card"><h3>执行过程</h3><ol id="case-steps"></ol></article>
+      <article class="card"><h3 id="case-status">核查结果</h3><code id="case-reason"></code><p id="case-summary"></p><div id="case-citations"></div></article>
+    </div>
+    <p class="result-note">2026-12-27 工程自检 · test_qwen.json（0ee1b4a）三种格式的标准标签回填均为 138/138。该数字仅验证数据加载和评分。真实模型准确率、引文语义支持度及多轮收益均未测。</p>
+  </div>
+</section>
+<script src="cases/replay.js"></script>
+<script src="cases/viewer.js"></script>
+
 <section id="demo" class="alt">
   <div class="wrap">
     <div class="sec-head">
@@ -429,7 +460,7 @@
     </div>
     <div class="demo-layout">
       <div class="player-wrap">
-        <video id="demo" controls preload="metadata" playsinline poster="" src="./demo.mp4">
+        <video id="project-video" controls preload="metadata" playsinline poster="" src="./demo.mp4">
           你的浏览器不支持 HTML5 视频，请<a href="./demo.mp4">下载视频</a>观看。
         </video>
       </div>
@@ -460,8 +491,8 @@
   <div class="wrap">
     <div class="sec-head">
       <div class="kicker">Evaluation</div>
-      <h2>实验结果</h2>
-      <p class="sec-desc">在 138 条转换为 Qwen2-VL 对话格式的测试样本上，比较基线模型与微调模型。</p>
+      <h2>历史实验 · LoRA</h2>
+      <p class="sec-desc">旧版 138 条 Qwen 测试样本，评测日期未记录。以下为历史微调结果。普通 RAG 与 2.0 Agent 需要在同一清单和独立语料上另行评测。</p>
     </div>
     <div class="result-grid">
       <div>
@@ -499,24 +530,14 @@
       <p class="sec-desc">环境建议 Python 3.10+；本地运行多模态模型需按 CUDA 版本安装 PyTorch。</p>
     </div>
     <div class="qs-grid">
-      <pre><span class="cmt"># 安装依赖</span>
-<span class="cmd">python</span> -m venv .venv
-.venv\Scripts\activate
-<span class="cmd">pip</span> install -r requirements.txt
-
-<span class="cmt"># 数据流水线</span>
-<span class="cmd">python</span> main.py fetch_urls
-<span class="cmd">python</span> main.py download_images
-<span class="cmd">python</span> main.py process_image</pre>
-      <pre><span class="cmt"># 检索 → 推理</span>
-<span class="cmd">python</span> run_retrieval.py --config config/retrieval_config.yaml
-<span class="cmd">python</span> run_inference_with_context.py --with-images
-
-<span class="cmt"># Agent 事实核查</span>
-<span class="cmd">python</span> run_agent_fact_check.py --limit 10
-
-<span class="cmt"># 评估</span>
-<span class="cmd">python</span> evaluate_inference_results.py --results-dir data/inference_results</pre>
+      <pre><span class="cmt"># 无需密钥或 GPU</span>
+python -m pip install -e ".[dev]"
+python -m pytest -q tests
+python run_agent_fact_check.py --dry-run --limit 10
+python examples/replay.py</pre>
+      <pre><span class="cmt"># 运行并严格评分两条合成案例</span>
+python run_agent_fact_check.py --config config/profiles/replay.yaml --output runs/demo/results.jsonl --resume
+python evaluate_inference_results.py --manifest tests/fixtures/manifest.json --results runs/demo/results.jsonl --strict</pre>
     </div>
   </div>
 </section>
@@ -530,7 +551,7 @@
 
 <script>
   (function () {
-    var video = document.getElementById('demo');
+    var video = document.getElementById('project-video');
 
     function seekTo(seconds) {
       if (!video) return;

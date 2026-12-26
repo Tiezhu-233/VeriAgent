@@ -1,7 +1,17 @@
-# Retrieval module for external search and content extraction
-from .search_api import SearchClient
-from .fetcher import ContentFetcher
-from .reranker import ContentReranker
-from .pipeline import RetrievalPipeline
+"""Optional clients are imported on first use."""
 
-__all__ = ['SearchClient', 'ContentFetcher', 'ContentReranker', 'RetrievalPipeline']
+from importlib import import_module
+
+_EXPORTS = {
+    "SearchClient": "search_api",
+    "ContentFetcher": "fetcher",
+    "ContentReranker": "reranker",
+    "RetrievalPipeline": "pipeline",
+}
+__all__ = list(_EXPORTS)
+
+
+def __getattr__(name):
+    if name not in _EXPORTS:
+        raise AttributeError(name)
+    return getattr(import_module("." + _EXPORTS[name], __name__), name)

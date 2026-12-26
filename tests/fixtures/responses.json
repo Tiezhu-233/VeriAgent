@@ -1,0 +1,137 @@
+{
+  "archive": {
+    "search": {
+      "The archive opened in 2018.": [
+        {
+          "url": "https://archive.example.org/history",
+          "snippet": "Archive history"
+        }
+      ]
+    },
+    "fetch": {
+      "https://archive.example.org/history": {
+        "text": "The archive opened its doors on 3 May 2018.",
+        "published_at": "2020-05-02"
+      }
+    },
+    "model": [
+      {
+        "name": "submit_verdict",
+        "arguments": {
+          "verdict": "True",
+          "justification": "The opening date falls in 2018.",
+          "citations": [
+            {
+              "evidence_id": "ec7d27bb63b1a1efa",
+              "quote": "The archive opened its doors on 3 May 2018."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "missing": {
+    "search": {
+      "The archive opened in 2018.": []
+    },
+    "model": [
+      "True. The archive opened in 2018.",
+      "True. The archive opened in 2018."
+    ]
+  },
+  "timeout": {
+    "search": {
+      "The archive opened in 2018.": {
+        "error": "provider_timeout"
+      }
+    }
+  },
+  "photo": {
+    "model": [
+      {
+        "verdict": "False",
+        "justification": "The photo was public before July 2025. Its capture date and the flood itself remain unverified.",
+        "citations": [
+          {
+            "evidence_id": "e7cdf0ecfa3fa3602",
+            "quote": "The archive published this same image on 2 April 2023."
+          }
+        ]
+      }
+    ]
+  },
+  "six": {
+    "search": {
+      "Local flood statistics": [
+        {
+          "url": "https://news0.example.org/history",
+          "snippet": "Local flood statistics"
+        },
+        {
+          "url": "https://news1.example.org/history",
+          "snippet": "Local flood statistics"
+        },
+        {
+          "url": "https://news2.example.org/history",
+          "snippet": "Local flood statistics"
+        }
+      ],
+      "Official count correction": [
+        {
+          "url": "https://news3.example.org/history",
+          "snippet": "Official flood statistics"
+        },
+        {
+          "url": "https://news4.example.org/history",
+          "snippet": "Official flood statistics"
+        },
+        {
+          "url": "https://records.example.org/report",
+          "snippet": "Official flood statistics"
+        }
+      ]
+    },
+    "fetch": {
+      "https://news0.example.org/history": {
+        "text": "Local flood statistics in district 0 are under review."
+      },
+      "https://news1.example.org/history": {
+        "text": "Local flood statistics in district 1 are under review."
+      },
+      "https://news2.example.org/history": {
+        "text": "Local flood statistics in district 2 are under review."
+      },
+      "https://news3.example.org/history": {
+        "text": "Local flood statistics in district 3 are under review."
+      },
+      "https://news4.example.org/history": {
+        "text": "Local flood statistics in district 4 are under review."
+      },
+      "https://records.example.org/report": {
+        "text": "The official flood statistics contradict the local count.",
+        "stance": "refute"
+      }
+    },
+    "model": [
+      {
+        "name": "needs_more_info",
+        "arguments": {
+          "missing_fact": "official count",
+          "queries": [
+            "Official count correction"
+          ]
+        }
+      },
+      {
+        "verdict": "False",
+        "justification": "The official count differs.",
+        "citations": [
+          {
+            "evidence_id": "e46d2c5df171d4678",
+            "quote": "The official flood statistics contradict the local count."
+          }
+        ]
+      }
+    ]
+  }
+}

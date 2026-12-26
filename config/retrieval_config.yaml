@@ -5,19 +5,17 @@
 # 搜索阶段配置
 search:
   # 启用的搜索引擎列表（按顺序调用）
-  # 可选: tavily, duckduckgo, google, bing, serpapi, mock
+  # 可选: tavily, duckduckgo, google, bing, serpapi
   # 推荐顺序: tavily 主检索 + duckduckgo 兜底
   engines: ["tavily", "duckduckgo"]
 
   # Tavily 配置（推荐）
   tavily:
-    api_key: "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"
+    api_key: "${TAVILY_API_KEY}"
     search_depth: "advanced"   # basic | advanced
     topic: "general"           # general | news
     include_answer: false
     include_raw_content: false
-    max_retries: 4
-    base_backoff: 1.5
     timeout: 30
 
   # DuckDuckGo 配置（免费，无需 API Key）
@@ -26,13 +24,13 @@ search:
 
   # SerpAPI 配置（可选）
   serpapi:
-    api_key: "7ee72f909ead4b79fd59036eea6241e985235e28570f1e5562829505ee6252cc"
+    api_key: "${SERPAPI_API_KEY}"
     engine: "google"  # 可选: google, bing, yahoo
 
   # Google Custom Search API 配置（可选）
   google:
     api_key: "${GOOGLE_API_KEY}"
-    cx: "${GOOGLE_CX}"  # 自定义搜索引擎 ID
+    cx: "${GOOGLE_CX}"
 
   # Bing Web Search API 配置（可选）
   bing:
@@ -58,7 +56,7 @@ fetch:
 
 # 重排序阶段配置
 rerank:
-  # 重排序策略：bm25, embedding, hybrid, llm
+  # 重排序策略：bm25, embedding, hybrid
   strategy: "hybrid"
 
   # 综合评分权重（主要用于 hybrid）
@@ -99,13 +97,13 @@ llm_rerank:
 # 输出配置
 output:
   # 输出目录
-  output_dir: "./data/retrieval_results"
+  output_dir: "./runs/retrieval"
   # 输出格式
   format: "jsonl"
   # 是否保存原始搜索结果
   save_raw_results: true
   # 是否保存完整抓取内容
-  save_full_content: false
+  save_full_content: true
 
 # 运行时配置
 run:
@@ -121,3 +119,6 @@ run:
   resume: true
   # 批处理大小
   batch_size: 10
+
+budget:
+  max_fetch_attempts: 20

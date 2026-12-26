@@ -1,0 +1,22 @@
+profile: replay
+input: {format: auto, image_policy: optional}
+agent:
+  verdict_prompt_style: react_rag
+  max_turns: 10
+  max_searches: 8
+  top_k_context: 5
+  max_followup_rounds: 1
+budget:
+  max_model_calls: 10
+  max_search_attempts: 12
+  max_fetch_attempts: 5
+  deadline_s: 90
+  max_input_tokens_per_call: 4096
+  max_output_tokens_per_call: 1024
+model: {backend: scripted}
+retrieval:
+  backend: replay
+  snapshots: tests/fixtures/responses.json
+  on_cache_miss: fail
+trace: {enabled: true, store_raw_content: false}
+paths: {input_dataset: tests/fixtures/cases.jsonl, reference_dataset: tests/fixtures/references.jsonl}

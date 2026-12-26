@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "veriagent"
+version = "2.0.0"
+requires-python = ">=3.10"
+dependencies = ["PyYAML>=6", "pydantic>=2.9,<3"]
+
+[project.optional-dependencies]
+retrieval = ["requests>=2.31", "beautifulsoup4>=4.12"]
+embedding = ["sentence-transformers>=2.2"]
+local-vlm = ["torch>=2.2", "transformers>=4.46,<5", "peft", "accelerate", "qwen-vl-utils", "Pillow>=10", "torchvision"]
+remote = ["openai>=1.30"]
+vision = ["Pillow>=10", "pytesseract>=0.3.10", "opencv-python-headless", "numpy"]
+api = ["fastapi>=0.115", "uvicorn", "python-multipart", "Pillow>=10"]
+data = ["veriagent[retrieval,remote,vision]", "tqdm", "python-dotenv", "pywin32; sys_platform == 'win32'"]
+metrics = ["nltk", "rouge-score"]
+dev = ["veriagent[retrieval,api]", "pytest>=8", "httpx>=0.27", "ruff"]
+
+[tool.setuptools.packages.find]
+include = ["src", "src.*"]
+exclude = ["src.query_gen.*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I", "UP"]

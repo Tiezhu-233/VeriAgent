@@ -1,0 +1,16 @@
+profile: local
+model:
+  backend: qwen
+  base_model_path: Qwen/Qwen2-VL-7B-Instruct
+  lora_adapter_path: null
+input:
+  image_policy: optional
+agent:
+  verdict_prompt_style: single_rag
+search:
+  engines: [duckduckgo]
+retrieval:
+  backend: online
+  exclude_domains: [fullfact.org]
+query_engine:
+  enabled: false
